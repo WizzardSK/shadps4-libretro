@@ -2,7 +2,7 @@
 
 What changed in the libretro core of this fork, newest first. Changes that come with a merge of upstream shadPS4 are in upstream's own history; a merge is noted here with the upstream commit it brought in.
 
-## Unreleased
+## October 2026
 
 - Linux and macOS: a crash on a thread that is not the game's (RetroArch's own, a driver's) is no longer the emulator's: it goes to the signal handler there was before the core's, so the system's crash report names it, where the core logged it as an unhandled signal and shut the emulator down. When the core takes its handlers out, the ones there were before come back instead of the defaults, so later crashes are reported again (sco8487).
 - With PKG Content at Run from PKG, a game that asks for the size of a file it has open (fstat) gets it: since the last merge of upstream, the emulator answers fstat only for a file with an inode, and a file read out of a PKG had none, so the game got an error. Horizon Chase Turbo, a Unity game, stopped at start with an access violation right after opening its `global-metadata.dat`; it now reaches its menu as it does from an installed game.
