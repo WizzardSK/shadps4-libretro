@@ -483,8 +483,13 @@ s32 PS4_SYSV_ABI posix_sysctlbyname(const char* name, void* oldp, size_t* oldlen
     const std::string_view name_view{name};
 
     if (name_view == "machdep.tsc_freq") {
+#if defined(__x86_64__) || defined(_M_X64)
         const u64 freq =
             Libraries::Kernel::sceKernelIsNeoMode() ? 2'133'000'000ULL : 1'594'000'000ULL;
+#else
+        // The ARM build (FEX): the host counter's, as RDTSC there is not scaled
+        const u64 freq = Libraries::Kernel::sceKernelGetTscFrequency();
+#endif
         return CopyOutSysctl(oldp, oldlenp, &freq, sizeof(freq));
     }
 
@@ -728,8 +733,13 @@ s32 PS4_SYSV_ABI posix_sysctl(const s32* name, u32 namelen, void* oldp, size_t* 
     if (name[0] == CTL_MACHDEP) {
         switch (name[1]) {
         case CPU_TSC_FREQ: {
+#if defined(__x86_64__) || defined(_M_X64)
             const u64 freq =
                 Libraries::Kernel::sceKernelIsNeoMode() ? 2'133'000'000ULL : 1'594'000'000ULL;
+#else
+            // The ARM build (FEX): the host counter's, as RDTSC there is not scaled
+            const u64 freq = Libraries::Kernel::sceKernelGetTscFrequency();
+#endif
             return CopyOutSysctl(oldp, oldlenp, &freq, sizeof(freq));
         }
         case CPU_FREQ: {
