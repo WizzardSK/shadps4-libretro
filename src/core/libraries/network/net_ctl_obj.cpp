@@ -4,11 +4,11 @@
 #include <algorithm>
 #include "common/logging/log.h"
 #include "core/emulator_settings.h"
+#include "core/guest_call.h"
 #include "core/libraries/error_codes.h"
 #include "core/libraries/network/net_ctl_codes.h"
 #include "core/libraries/network/net_ctl_obj.h"
 #include "core/tls.h"
-#include "core/guest_call.h"
 
 namespace Libraries::NetCtl {
 

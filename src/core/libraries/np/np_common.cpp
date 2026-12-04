@@ -6,6 +6,7 @@
 #include <cstring>
 #include <fmt/format.h>
 #include "common/logging/log.h"
+#include "core/guest_call.h"
 #include "core/libraries/error_codes.h"
 #include "core/libraries/kernel/kernel.h"
 #include "core/libraries/kernel/process.h"
@@ -68,7 +69,7 @@ void* PS4_SYSV_ABI NpCalloutThreadMain(void* arg) {
                 ctx->head = entry->next;
                 sceNpMutexUnlock(mutex);
                 if (entry->handler != nullptr) {
-                    entry->handler(entry->arg);
+                    Core::CallGuest(entry->handler, entry->arg);
                 }
                 sceNpMutexLock(mutex);
                 continue;

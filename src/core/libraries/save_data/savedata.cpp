@@ -20,6 +20,7 @@
 #include "core/emulator_settings.h"
 #include "core/file_format/psf.h"
 #include "core/file_sys/fs.h"
+#include "core/guest_call.h"
 #include "core/libraries/error_codes.h"
 #include "core/libraries/libs.h"
 #include "core/libraries/save_data/savedata.h"
@@ -29,7 +30,6 @@
 #include "save_backup.h"
 #include "save_instance.h"
 #include "save_memory.h"
-#include "core/guest_call.h"
 
 namespace fs = std::filesystem;
 namespace chrono = std::chrono;
