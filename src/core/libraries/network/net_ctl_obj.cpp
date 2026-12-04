@@ -8,6 +8,7 @@
 #include "core/libraries/network/net_ctl_codes.h"
 #include "core/libraries/network/net_ctl_obj.h"
 #include "core/tls.h"
+#include "core/guest_call.h"
 
 namespace Libraries::NetCtl {
 
@@ -83,7 +84,7 @@ void NetCtlInternal::CheckCallback() {
     for (auto& entry : callbacks) {
         if (entry.func != nullptr && entry.last_event != event) {
             entry.last_event = event;
-            entry.func(event, entry.arg);
+            Core::CallGuest(entry.func, event, entry.arg);
         }
     }
 }
@@ -96,7 +97,7 @@ void NetCtlInternal::CheckNpToolkitCallback() {
     for (auto& entry : nptool_callbacks) {
         if (entry.func != nullptr && entry.last_event != event) {
             entry.last_event = event;
-            entry.func(event, entry.arg);
+            Core::CallGuest(entry.func, event, entry.arg);
         }
     }
 }

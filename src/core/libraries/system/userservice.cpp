@@ -9,6 +9,7 @@
 #include <queue>
 #include "common/singleton.h"
 #include "core/emulator_settings.h"
+#include "core/guest_call.h"
 #include "core/libraries/libs.h"
 #include "core/libraries/np/np_handler/np_handler.h"
 #include "core/libraries/np/np_manager.h"
@@ -137,7 +138,7 @@ void AddUserServiceEvent(const OrbisUserServiceEvent e) {
     }
     for (const auto& cb : callbacks) {
         if (cb.func != nullptr) {
-            cb.func(&e, cb.userdata);
+            Core::CallGuest(cb.func, &e, cb.userdata);
         }
     }
 }

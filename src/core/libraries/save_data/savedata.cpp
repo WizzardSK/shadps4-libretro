@@ -29,6 +29,7 @@
 #include "save_backup.h"
 #include "save_instance.h"
 #include "save_memory.h"
+#include "core/guest_call.h"
 
 namespace fs = std::filesystem;
 namespace chrono = std::chrono;
@@ -335,7 +336,7 @@ void DispatchBackupEvent(const Backup::BackupRequest& request) {
     SCOPE_EXIT {
         g_in_backup_callback = was_in_callback;
     };
-    g_event_callback(&event, g_event_userdata);
+    Core::CallGuest(g_event_callback, &event, g_event_userdata);
 }
 
 static bool g_initialized = false;
