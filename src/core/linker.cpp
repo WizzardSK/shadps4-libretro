@@ -109,9 +109,9 @@ static std::optional<GuestExecutionRange> QueryGuestExecutableMemory(void* conte
     VAddr range_start{};
     VAddr range_end{};
     u32 protection{};
+    // Writable code (a module's segments) is refused or made read-only by the seal below
     if (memory->QueryProtection(address, &range_start, &range_end, &protection) != ORBIS_OK ||
-        (protection & static_cast<u32>(MemoryProt::CpuExec)) == 0 ||
-        (protection & static_cast<u32>(MemoryProt::CpuWrite)) != 0) {
+        (protection & static_cast<u32>(MemoryProt::CpuExec)) == 0) {
         return std::nullopt;
     }
     const auto begin = static_cast<std::uintptr_t>(range_start);
@@ -236,8 +236,8 @@ std::optional<GuestExecutionRange> QueryGuestMemoryRange(MemoryManager& memory,
     if (memory.QueryProtection(address, &range_start, &range_end, &protection) != ORBIS_OK) {
         return std::nullopt;
     }
-    if (executable && ((protection & static_cast<u32>(MemoryProt::CpuExec)) == 0 ||
-                       (protection & static_cast<u32>(MemoryProt::CpuWrite)) != 0)) {
+    // Writable code (a module's segments) is refused or made read-only by the seal below
+    if (executable && (protection & static_cast<u32>(MemoryProt::CpuExec)) == 0) {
         return std::nullopt;
     }
     if (writable && ((protection & static_cast<u32>(MemoryProt::CpuWrite)) == 0 ||

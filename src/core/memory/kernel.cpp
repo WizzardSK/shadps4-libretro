@@ -438,8 +438,12 @@ s32 MemoryManager::SealGuestExecutable(VAddr addr, u64 size) {
         if (!found || entry->IsFree() || entry->end <= cursor) {
             return ORBIS_KERNEL_ERROR_EACCES;
         }
+        // A module's segments are mapped writable for loading it (VmObjectType::Self); its code
+        // is never written after that, so it is sealed as any other executable memory
         const MemoryProt prot = entry->max_protection & entry->protection;
-        if (False(prot & MemoryProt::CpuExec) || True(prot & MemoryProt::CpuWrite)) {
+        const bool module = entry->object && entry->object->type == VmObjectType::Self;
+        if (False(prot & MemoryProt::CpuExec) ||
+            (True(prot & MemoryProt::CpuWrite) && !module)) {
             return ORBIS_KERNEL_ERROR_EACCES;
         }
         cursor = std::min(end, entry->end);
