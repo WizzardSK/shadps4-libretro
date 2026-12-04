@@ -24,8 +24,6 @@ static constexpr u32 ORBIS_FPUCW = 0x037f;
 
 NativeThread::NativeThread() : native_handle{0} {}
 
-NativeThread::~NativeThread() {}
-
 int NativeThread::Create(ThreadFunc func, void* arg) {
 #ifndef _WIN64
     pthread_t* pthr = reinterpret_cast<pthread_t*>(&native_handle);

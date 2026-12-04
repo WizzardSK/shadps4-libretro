@@ -19,7 +19,9 @@ using ThreadFunc = void* (*)(void*);
 class NativeThread {
 public:
     NativeThread();
-    ~NativeThread();
+    // Trivial: ExitThread keeps a copy on the stack across pthread_exit, whose forced unwind
+    // would otherwise have to run a cleanup for it, which aborts with the static libgcc
+    ~NativeThread() = default;
 
     int Create(ThreadFunc func, void* arg);
     void Exit();
