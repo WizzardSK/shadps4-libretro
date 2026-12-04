@@ -33,6 +33,18 @@ struct UTF {
 };
 } // namespace fmt
 
+#ifdef LIBRETRO
+// Through fmt's own string_view: fmt formats std::string_view only when it knew of it when
+// fmt/base.h was read, which in some files of the ARM build (libc++) it did not.
+template <>
+struct fmt::formatter<fmt::UTF<std::string_view>, char> : formatter<fmt::string_view> {
+    template <typename FormatContext>
+    auto format(const UTF<std::string_view>& wrapper, FormatContext& ctx) const {
+        return formatter<fmt::string_view>::format(
+            fmt::string_view{wrapper.data.data(), wrapper.data.size()}, ctx);
+    }
+};
+#else
 template <>
 struct fmt::formatter<fmt::UTF<std::string_view>, char> : formatter<std::string_view> {
     template <typename FormatContext>
@@ -40,3 +52,4 @@ struct fmt::formatter<fmt::UTF<std::string_view>, char> : formatter<std::string_
         return formatter<std::string_view>::format(wrapper.data, ctx);
     }
 };
+#endif
