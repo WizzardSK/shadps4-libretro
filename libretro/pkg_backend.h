@@ -37,8 +37,8 @@ public:
         return Core::FileSys::MmapPolicy::Copy;
     }
 
-    bool Map(u8* addr, u64 size, u64 offset, u32 raw_prot,
-             const Core::FileSys::FileMapContext& ctx) override;
+    bool Map(VAddr addr, u64 size, u64 offset, Core::MemoryMapFlags flags,
+             Core::MemoryProt raw_prot) override;
 
     bool IsReadOnly() const override {
         return true;

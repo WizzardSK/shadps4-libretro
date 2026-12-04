@@ -8,6 +8,7 @@
 
 #include "common/logging/log.h"
 #include "common/path_util.h"
+#include "core/memory/kernel.h"
 #include "pkg_backend.h"
 
 namespace Libretro {
@@ -125,14 +126,28 @@ void PkgFile::Stat(Core::FileSys::FileStat& out) {
     NodeStat(reader->Path(), node, out);
 }
 
-bool PkgFile::Map(u8* addr, u64 size, u64 offset, u32 raw_prot,
-                  const Core::FileSys::FileMapContext& ctx) {
-    ctx.map_anonymous(addr, size);
-    const u64 read = reader->Read(*node, offset, size, addr);
+bool PkgFile::Map(VAddr addr, u64 size, u64 offset, Core::MemoryMapFlags flags,
+                  Core::MemoryProt raw_prot) {
+    // As a .zar's files: writable anonymous pages filled from the PKG, then the protection
+    // asked for
+    auto& address_space = Core::Memory::Instance()->GetAddressSpace();
+    address_space.Map(addr, size);
+    u8* dst = reinterpret_cast<u8*>(addr);
+    const u64 read = reader->Read(*node, offset, size, dst);
     if (read < size) {
-        std::memset(addr + read, 0, size - read);
+        std::memset(dst + read, 0, size - read);
     }
-    ctx.protect(addr, size, raw_prot);
+    Core::MemoryPermission perms{};
+    if (True(raw_prot & Core::MemoryProt::CpuRead)) {
+        perms |= Core::MemoryPermission::Read;
+    }
+    if (True(raw_prot & Core::MemoryProt::CpuWrite)) {
+        perms |= Core::MemoryPermission::Write;
+    }
+    if (True(raw_prot & Core::MemoryProt::CpuExec)) {
+        perms |= Core::MemoryPermission::Execute;
+    }
+    address_space.Protect(addr, size, perms);
     return true;
 }
 
