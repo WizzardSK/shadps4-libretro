@@ -4,7 +4,9 @@
 // SPDX-FileCopyrightText: 2001 Jason Evans <jasone@freebsd.org>
 // SPDX-License-Identifier: BSD-2-Clause
 
+#if defined(__x86_64__) || defined(_M_X64)
 #include <xmmintrin.h>
+#endif
 #include "common/assert.h"
 #include "common/sx_lock.h"
 
@@ -62,7 +64,12 @@ void SxLock::xlock_hard(u64 tid) {
                 if (!(x & Shared) || !Sharers()) {
                     break;
                 }
+#if defined(__x86_64__) || defined(_M_X64)
                 _mm_pause();
+#elif defined(__aarch64__)
+                // The ARM build of the libretro core (FEX)
+                __asm__ volatile("yield");
+#endif
             }
             if (i != ASX_LOOPS) {
                 continue;

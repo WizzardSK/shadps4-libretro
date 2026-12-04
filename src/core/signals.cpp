@@ -325,7 +325,7 @@ void SignalHandler(int sig, siginfo_t* info, void* raw_context) {
             // The game's threads and their stacks, for a fault in a scan of them (a GC)
             for (const auto* t : Libraries::Kernel::ThrState::Instance()->threads) {
                 const auto base = reinterpret_cast<u64>(t->attr.stackaddr_attr);
-                LOG_CRITICAL(Debug, "thread '{}': stack {:#x}-{:#x}", t->name, base,
+                LOG_CRITICAL(Debug, "thread '{}': stack {:#x}-{:#x}", t->GetName(), base,
                              base + t->attr.stacksize_attr);
             }
 #endif
