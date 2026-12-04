@@ -1,6 +1,8 @@
 .github/ISSUE_TEMPLATE
 .github/shadps4.png
 .github/workflows/build.yml
+.github/workflows/canary-merge.js
+.github/workflows/canary.yml
 .github/workflows/scripts
 CMakePresets.json
 CMakeSettings.json

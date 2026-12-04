@@ -142,7 +142,8 @@ class MemoryManager;
 class Module {
 public:
     explicit Module(Core::MemoryManager* memory, const std::filesystem::path& file,
-                    std::unique_ptr<Core::FileSys::IFile> handle, u32& max_tls_index, s32 id);
+                    std::unique_ptr<Core::FileSys::IFile> handle, u32& max_tls_index, s32 id,
+                    bool is_dynamic);
     ~Module();
 
     VAddr GetBaseAddress() const noexcept {
@@ -217,7 +218,7 @@ public:
     }
 
     s32 Start(u64 args, const void* argp, void* param);
-    void LoadModuleToMemory(u32& max_tls_index);
+    void LoadModuleToMemory(u32& max_tls_index, bool is_dynamic);
     void LoadDynamicInfo();
     void LoadSymbols();
 
@@ -238,6 +239,8 @@ public:
     VAddr base_virtual_addr{};
     VAddr proc_param_virtual_addr{};
     VAddr module_param_virtual_addr{};
+    std::string interpreter_path{};
+    std::string comment{};
     VAddr eh_frame_hdr_addr{};
     VAddr eh_frame_addr{};
     u32 eh_frame_hdr_size{};

@@ -18,6 +18,9 @@ endif()
 set(FONT_LIST
     NotoSansArabic-Regular.ttf
     NotoSansCJK-Regular.ttc
+    NotoSans-Bold.ttf
+    NotoSans-Light.ttf
+    NotoSans-Medium.ttf
     NotoSans-Regular.ttf
     NotoSansSymbols2-Regular.ttf
     NotoSansThai-Regular.ttf

@@ -2,6 +2,10 @@
 
 What changed in the libretro core of this fork, newest first. Changes that come with a merge of upstream shadPS4 are in upstream's own history; a merge is noted here with the upstream commit it brought in.
 
+## December 2026
+
+- Merged upstream shadPS4 up to e771049b (172 commits): among others upstream's rewrite of the memory manager, libSceAudiodec (MP3, AAC), libSceJpegDec, an FFmpeg decoder for AJM, ngs2 sampler and mastering voices, AudioOut mastering and the pad speaker, libSceNpEntitlementAccess, more system fonts, and shader recompiler and texture cache fixes. On ARM the core's checks of the game's memory for the x86-64 translator are carried over to the new memory manager. Not yet tried on a game after the merge.
+
 ## October 2026
 
 - Linux and macOS: a crash on a thread that is not the game's (RetroArch's own, a driver's) is no longer the emulator's: it goes to the signal handler there was before the core's, so the system's crash report names it, where the core logged it as an unhandled signal and shut the emulator down. When the core takes its handlers out, the ones there were before come back instead of the defaults, so later crashes are reported again (sco8487).
