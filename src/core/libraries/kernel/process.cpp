@@ -45,7 +45,10 @@ s32 PS4_SYSV_ABI sceKernelSwitchToNeoMode(u32 flags) {
         return ORBIS_KERNEL_ERROR_ENODEV;
     }
     g_neo_mode = 1;
+#if defined(__x86_64__) || defined(_M_X64)
+    // The ARM build (FEX) has no cpu_patches: FEX answers the game's RDTSC itself
     Core::UpdateGuestTscMultiplier();
+#endif
     return 0;
 }
 
