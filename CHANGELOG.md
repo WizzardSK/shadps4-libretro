@@ -4,7 +4,7 @@ What changed in the libretro core of this fork, newest first. Changes that come 
 
 ## December 2026
 
-- Merged upstream shadPS4 up to e771049b (172 commits): among others upstream's rewrite of the memory manager, libSceAudiodec (MP3, AAC), libSceJpegDec, an FFmpeg decoder for AJM, ngs2 sampler and mastering voices, AudioOut mastering and the pad speaker, libSceNpEntitlementAccess, more system fonts, and shader recompiler and texture cache fixes. On ARM the core's checks of the game's memory for the x86-64 translator are carried over to the new memory manager. Not yet tried on a game after the merge.
+- Merged upstream shadPS4 up to e771049b (172 commits): among others upstream's rewrite of the memory manager, libSceAudiodec (MP3, AAC), libSceJpegDec, an FFmpeg decoder for AJM, ngs2 sampler and mastering voices, AudioOut mastering and the pad speaker, libSceNpEntitlementAccess, more system fonts, and shader recompiler and texture cache fixes. On ARM the core's checks of the game's memory for the x86-64 translator are carried over to the new memory manager. Horizon Chase Turbo, from its PKG, plays its races on ARM (FEX) after the merge.
 
 ## October 2026
 
