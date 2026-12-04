@@ -37,6 +37,11 @@ static std::chrono::steady_clock::time_point initial_uptime;
 static std::unique_ptr<Common::NativeClock> clock;
 
 u64 PS4_SYSV_ABI sceKernelGetTscFrequency() {
+#if !defined(__x86_64__) && !defined(_M_X64)
+    // The ARM build (FEX): the game's RDTSC gives the host's counter, not scaled to the
+    // console's frequency (that is cpu_patches, x86-64 only), so the frequency is the host's
+    return clock->GetTscFrequency();
+#endif
     u64 freq = 0;
     size_t size = sizeof(freq);
     if (posix_sysctlbyname("machdep.tsc_freq", &freq, &size, nullptr, 0) == 0 && freq != 0) {
@@ -68,7 +73,11 @@ u64 PS4_SYSV_ABI sceKernelGetProcessTimeCounterFrequency() {
 }
 
 u64 PS4_SYSV_ABI sceKernelReadTsc() {
+#if defined(__x86_64__) || defined(_M_X64)
     return Core::ScaleHostTsc(clock->GetUptime());
+#else
+    return clock->GetUptime();
+#endif
 }
 
 static s32 posix_nanosleep_impl(const OrbisKernelTimespec* rqtp, OrbisKernelTimespec* rmtp,
