@@ -334,12 +334,21 @@ jobs:
         for dir in artifacts/*/; do
           (cd "$dir" && zip -9 "../../$(basename "$dir").zip" *)
         done
-        ls -la *.zip
+        # the core itself too, named <core>_<os>-<arch>, for launchers that fetch it
+        # without unzipping (gameflix); the .info is the same on every platform
+        for dir in artifacts/*/; do
+          plat=$(basename "$dir"); plat=${plat#shadps4_libretro-}
+          for f in "$dir"shadps4_libretro.so "$dir"shadps4_libretro.dll; do
+            [ -f "$f" ] && cp "$f" "shadps4_libretro_${plat}.${f##*.}"
+          done
+          cp "$dir"shadps4_libretro.info .
+        done
+        ls -la *.zip shadps4_libretro_* shadps4_libretro.info
 
     - name: Move the tag and replace the files
       run: |
         gh api -X PATCH "repos/$GH_REPO/git/refs/tags/$TAG" -f sha="$GITHUB_SHA" -F force=true
-        gh release upload "$TAG" --clobber *.zip
+        gh release upload "$TAG" --clobber *.zip shadps4_libretro_* shadps4_libretro.info
 
     - name: Name the build in the release notes
       run: |

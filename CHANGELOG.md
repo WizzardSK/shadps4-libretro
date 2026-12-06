@@ -4,6 +4,7 @@ What changed in the libretro core of this fork, newest first. Changes that come 
 
 ## December 2026
 
+- The test build release also has the core files on their own, `shadps4_libretro_linux-x86_64.so`, `shadps4_libretro_linux-aarch64.so` and `shadps4_libretro_windows-x86_64.dll`, with `shadps4_libretro.info`, beside the zips, for launchers that download a core without unzipping it (gameflix).
 - Merged upstream shadPS4 up to e771049b (172 commits): among others upstream's rewrite of the memory manager, libSceAudiodec (MP3, AAC), libSceJpegDec, an FFmpeg decoder for AJM, ngs2 sampler and mastering voices, AudioOut mastering and the pad speaker, libSceNpEntitlementAccess, more system fonts, and shader recompiler and texture cache fixes. On ARM the core's checks of the game's memory for the x86-64 translator are carried over to the new memory manager. Horizon Chase Turbo, from its PKG, plays its races on ARM (FEX) after the merge.
 
 ## October 2026
