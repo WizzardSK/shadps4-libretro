@@ -8,9 +8,10 @@
 # CI's runners have and the sources count on (a bare image has GCC 13's, where a header
 # the sources use without including it is not pulled in). The core then needs glibc 2.39.
 #
-# Windows x64: cross-built on Linux, see the job. Not here: Linux aarch64, macOS and
-# Android - the emulator runs the game's x86-64 code directly on the
-# host CPU and has no other backend.
+# Linux aarch64: the emulator built for ARM, with FEXCore running the game's x86-64
+# code (ENABLE_FEX_GUEST_CPU), as in the project's own GitHub CI.
+#
+# Windows x64: cross-built on Linux, see the job. Not here: macOS and Android.
 
 ##############################################################################
 ################################# BOILERPLATE ################################
@@ -85,6 +86,46 @@ libretro-build-linux-x64:
   extends:
     - .libretro-linux-cmake-x86_64
     - .core-defs-linux
+
+# Linux aarch64
+#
+# The game's x86-64 code runs through FEXCore, built first from the revision and
+# patch .ci/build-fex.sh names (static libraries, linked into the core). FEX's
+# source and build are cached between pipelines and change only with that
+# script or its files under .ci/fex.
+libretro-build-linux-aarch64:
+  extends:
+    - .libretro-linux-cmake-aarch64
+    - .core-defs-linux
+  cache:
+    key:
+      files:
+        - .ci/build-fex.sh
+        - .ci/fex/fexcore-only.patch
+      prefix: fex-aarch64
+    paths:
+      - .fex-src/
+      - .fex-build/
+  script:
+    - if [ ! -f .fex-build/.built ]; then
+        CC=clang-19 CXX=clang++-19 .ci/build-fex.sh "$CI_PROJECT_DIR/.fex-src" "$CI_PROJECT_DIR/.fex-build"
+        && touch .fex-build/.built;
+      fi
+    - "$(find .fex-build -name fexcore-smoke -type f -perm -u+x | head -1)"
+    - cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+      -DENABLE_DISCORD_RPC=OFF -DENABLE_UPDATER=OFF
+      -DCMAKE_C_COMPILER=clang-19 -DCMAKE_CXX_COMPILER=clang++-19
+      -DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=mold
+      -DCMAKE_SHARED_LINKER_FLAGS=-fuse-ld=mold
+      -DCMAKE_MODULE_LINKER_FLAGS=-fuse-ld=mold
+      -DENABLE_FEX_GUEST_CPU=ON
+      -DFEXCORE_GUEST_CPU_SOURCE_DIR="$CI_PROJECT_DIR/.fex-src"
+      -DFEXCORE_GUEST_CPU_BUILD_DIR="$CI_PROJECT_DIR/.fex-build"
+    - cmake --build build -- -j $NUMPROC
+    - mv "$(find build -name "$LIBNAME" | head -1)" "$LIBNAME"
+    - strip --strip-unneeded "$LIBNAME"
+    # The frontend loads the core with dlopen: no static TLS
+    - "! readelf -dW \"$LIBNAME\" | grep -q STATIC_TLS"
 
 # Windows 64-bit
 #

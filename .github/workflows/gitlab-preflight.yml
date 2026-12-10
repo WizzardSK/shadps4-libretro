@@ -58,3 +58,61 @@ jobs:
       with:
         name: shadps4_libretro-buildbot-linux-x64
         path: shadps4_libretro.so
+
+  linux-aarch64:
+    name: libretro-build-linux-aarch64
+    runs-on: ubuntu-24.04-arm
+    steps:
+    - uses: actions/checkout@v6
+      with:
+        submodules: recursive
+        fetch-depth: 0
+
+    - name: Replay the job in ubuntu:24.04
+      run: |
+        docker run --rm -v "$PWD":/src -w /src \
+          -e DEBIAN_FRONTEND=noninteractive -e CORENAME=shadps4 -e LIBNAME=shadps4_libretro.so \
+          -e CI_PROJECT_DIR=/src \
+          ubuntu:24.04 bash -euxc '
+            export NUMPROC=$(($(nproc)/5)); [ "$NUMPROC" -ge 1 ] || NUMPROC=$(nproc)
+            git config --global --add safe.directory "*" || true
+            apt-get update -qq
+            apt-get install -y --no-install-recommends \
+              ca-certificates wget gnupg git cmake ninja-build pkg-config build-essential binutils
+            git config --global --add safe.directory "*"
+            wget -qO- https://apt.llvm.org/llvm-snapshot.gpg.key > /etc/apt/trusted.gpg.d/apt.llvm.org.asc
+            echo "deb http://apt.llvm.org/noble/ llvm-toolchain-noble-19 main" > /etc/apt/sources.list.d/llvm-19.list
+            apt-get update -qq
+            apt-get install -y --no-install-recommends \
+              clang-19 clang-tools-19 mold libstdc++-14-dev \
+              libgles2-mesa-dev libasound2-dev libpulse-dev libopenal-dev \
+              libudev-dev \
+              libegl1-mesa-dev \
+              libgl1-mesa-dev libdbus-1-dev uuid-dev \
+              python3 nasm zlib1g-dev
+            if [ ! -f .fex-build/.built ]; then
+              CC=clang-19 CXX=clang++-19 .ci/build-fex.sh "$CI_PROJECT_DIR/.fex-src" "$CI_PROJECT_DIR/.fex-build" \
+              && touch .fex-build/.built
+            fi
+            "$(find .fex-build -name fexcore-smoke -type f -perm -u+x | head -1)"
+            cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
+              -DENABLE_DISCORD_RPC=OFF -DENABLE_UPDATER=OFF \
+              -DCMAKE_C_COMPILER=clang-19 -DCMAKE_CXX_COMPILER=clang++-19 \
+              -DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=mold \
+              -DCMAKE_SHARED_LINKER_FLAGS=-fuse-ld=mold \
+              -DCMAKE_MODULE_LINKER_FLAGS=-fuse-ld=mold \
+              -DENABLE_FEX_GUEST_CPU=ON \
+              -DFEXCORE_GUEST_CPU_SOURCE_DIR="$CI_PROJECT_DIR/.fex-src" \
+              -DFEXCORE_GUEST_CPU_BUILD_DIR="$CI_PROJECT_DIR/.fex-build"
+            cmake --build build -- -j $NUMPROC
+            mv "$(find build -name "$LIBNAME" | head -1)" "$LIBNAME"
+            strip --strip-unneeded "$LIBNAME"
+            ! readelf -dW "$LIBNAME" | grep -q STATIC_TLS
+            ls -la "$LIBNAME"
+            nm -D --defined-only "$LIBNAME" | grep " retro_"
+          '
+
+    - uses: actions/upload-artifact@v7
+      with:
+        name: shadps4_libretro-buildbot-linux-aarch64
+        path: shadps4_libretro.so
