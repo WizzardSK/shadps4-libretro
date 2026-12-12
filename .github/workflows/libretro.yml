@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       platforms:
-        description: "Platforms to build, comma separated (linux, windows, arm64; box64core for the aarch64 core through box64)"
+        description: "Platforms to build, comma separated (linux, windows, arm64, android; box64core for the aarch64 core through box64)"
         default: "linux,windows,arm64"
 
 concurrency:
@@ -200,6 +200,61 @@ jobs:
       with:
         name: symbols-linux-aarch64
         path: symbols/
+
+  # The Android core (arm64-v8a) with the game's code run through FEXCore, built with the
+  # NDK: FEX's static libraries first, then the core.
+  android-arm64:
+    name: Android arm64-v8a
+    if: contains(inputs.platforms, 'android')
+    runs-on: ubuntu-24.04
+    env:
+      ANDROID_API: 29
+    steps:
+    - uses: actions/checkout@v6
+      with:
+        submodules: recursive
+
+    - name: Install dependencies
+      run: sudo apt-get update && sudo apt install -y ninja-build
+
+    - name: Cache CMake Build
+      uses: hendrikmuhs/ccache-action@v1.2.21
+      with:
+        append-timestamp: false
+        key: libretro-android-arm64-${{ hashFiles('**/CMakeLists.txt', 'cmake/**', '.ci/build-fex.sh') }}
+
+    - name: Build FEX
+      run: |
+        NDK=$ANDROID_NDK_LATEST_HOME
+        echo "NDK: $NDK"
+        export FEX_CMAKE_ARGS="-DCMAKE_TOOLCHAIN_FILE=$NDK/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-$ANDROID_API"
+        CC=$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/clang CXX=$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ \
+          .ci/build-fex.sh ${{github.workspace}}/fex ${{github.workspace}}/fex-build
+
+    - name: Configure CMake
+      run: |
+        NDK=$ANDROID_NDK_LATEST_HOME
+        cmake --fresh -B ${{github.workspace}}/build -G Ninja -DENABLE_LIBRETRO=ON -DENABLE_DISCORD_RPC=OFF -DENABLE_UPDATER=OFF -DCMAKE_BUILD_TYPE=${{env.BUILD_TYPE}} \
+          -DCMAKE_TOOLCHAIN_FILE=$NDK/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-$ANDROID_API \
+          -DCMAKE_C_COMPILER_LAUNCHER=ccache -DCMAKE_CXX_COMPILER_LAUNCHER=ccache \
+          -DENABLE_FEX_GUEST_CPU=ON -DFEXCORE_GUEST_CPU_SOURCE_DIR=${{github.workspace}}/fex -DFEXCORE_GUEST_CPU_BUILD_DIR=${{github.workspace}}/fex-build
+
+    # -k 0: every file that does not compile yet, not just the first
+    - name: Build
+      run: cmake --build ${{github.workspace}}/build --config ${{env.BUILD_TYPE}} --parallel $(nproc) -- -k 0
+
+    - name: Collect
+      run: |
+        mkdir out
+        cp "$(find build -name 'shadps4_libretro*.so' | head -1)" out/shadps4_libretro_android.so
+        cp libretro/shadps4_libretro.info out/
+        $ANDROID_NDK_LATEST_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded out/shadps4_libretro_android.so
+        ls -la out
+
+    - uses: actions/upload-artifact@v7
+      with:
+        name: shadps4_libretro-android-arm64-v8a
+        path: out/
 
   # box64, which the aarch64 core starts the x86-64 emulator's process through.
   box64:

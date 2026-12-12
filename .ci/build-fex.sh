@@ -49,5 +49,6 @@ cmake -S "$SOURCE" -B "$BUILD" -G Ninja \
     -DENABLE_VIXL_SIMULATOR=OFF \
     -DENABLE_ZYDIS=OFF \
     -DENABLE_FEXCORE_PROFILER=OFF \
-    -DCMAKE_POSITION_INDEPENDENT_CODE=ON
+    -DCMAKE_POSITION_INDEPENDENT_CODE=ON \
+    ${FEX_CMAKE_ARGS:-}
 cmake --build "$BUILD" --target fexcore-smoke --parallel
