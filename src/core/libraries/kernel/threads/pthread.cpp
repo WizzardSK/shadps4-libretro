@@ -754,7 +754,7 @@ void InterruptPthreadForCancellation(Pthread* thread) noexcept {
     }
 #else
     const auto native_thread =
-        reinterpret_cast<pthread_t>(thread->GetHostContext()->native_thr->GetHandle());
+        (pthread_t)(thread->GetHostContext()->native_thr->GetHandle());
     const int result = pthread_kill(native_thread, HostPthreadCancelSignal());
     if (result != 0) {
         LOG_ERROR(Lib_Kernel, "Failed to deliver pthread cancellation signal: {}", result);
@@ -1043,7 +1043,7 @@ void Pthread::WakeForSignal() {
                                  ExceptionHandler, nullptr, nullptr, nullptr);
     ASSERT(res == 0);
 #else
-    pthread_kill(reinterpret_cast<pthread_t>(ctx->native_thr->GetHandle()), SIGUSR1);
+    pthread_kill((pthread_t)(ctx->native_thr->GetHandle()), SIGUSR1);
 #endif
 }
 
@@ -1320,7 +1320,7 @@ int PS4_SYSV_ABI posix_pthread_suspend_user_context_np(PthreadT thread) {
 #ifdef __APPLE__
     if (thread->GetHostContext()->native_thr && thread != g_curthread) {
         pthread_t pthr =
-            reinterpret_cast<pthread_t>(thread->GetHostContext()->native_thr->GetHandle());
+            (pthread_t)(thread->GetHostContext()->native_thr->GetHandle());
         if (pthr) {
             mach_port_t mach_th = pthread_mach_thread_np(pthr);
             thread_suspend(mach_th);
@@ -1336,7 +1336,7 @@ int PS4_SYSV_ABI posix_pthread_suspend_user_context_np(PthreadT thread) {
 #else
     if (thread->GetHostContext()->native_thr && thread != g_curthread) {
         pthread_t pthr =
-            reinterpret_cast<pthread_t>(thread->GetHostContext()->native_thr->GetHandle());
+            (pthread_t)(thread->GetHostContext()->native_thr->GetHandle());
         if (pthr) {
             pthread_kill(pthr, SIGSLEEP);
             for (int i = 0; i < 1000 && !thread->IsSuspendedInSignal(); ++i) {
@@ -1363,7 +1363,7 @@ int PS4_SYSV_ABI posix_pthread_resume_user_context_np(PthreadT thread) {
 #ifdef __APPLE__
     if (thread->GetHostContext()->native_thr && thread != g_curthread) {
         pthread_t pthr =
-            reinterpret_cast<pthread_t>(thread->GetHostContext()->native_thr->GetHandle());
+            (pthread_t)(thread->GetHostContext()->native_thr->GetHandle());
         if (pthr) {
             mach_port_t mach_th = pthread_mach_thread_np(pthr);
             thread_resume(mach_th);
@@ -1379,7 +1379,7 @@ int PS4_SYSV_ABI posix_pthread_resume_user_context_np(PthreadT thread) {
 #else
     if (thread->GetHostContext()->native_thr && thread != g_curthread) {
         pthread_t pthr =
-            reinterpret_cast<pthread_t>(thread->GetHostContext()->native_thr->GetHandle());
+            (pthread_t)(thread->GetHostContext()->native_thr->GetHandle());
         if (pthr) {
             pthread_kill(pthr, SIGSLEEP);
         }
@@ -1419,7 +1419,7 @@ int PS4_SYSV_ABI posix_pthread_get_user_context_np(PthreadT thread, Ucontext* ct
 #ifdef __APPLE__
         if (thread->GetHostContext()->native_thr) {
             pthread_t pthr =
-                reinterpret_cast<pthread_t>(thread->GetHostContext()->native_thr->GetHandle());
+                (pthread_t)(thread->GetHostContext()->native_thr->GetHandle());
             if (pthr) {
                 mach_port_t mach_th = pthread_mach_thread_np(pthr);
                 x86_thread_state64_t state;
