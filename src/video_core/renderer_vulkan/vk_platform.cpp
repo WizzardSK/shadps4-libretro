@@ -16,6 +16,9 @@
 #endif
 
 #include <vector>
+#if defined(__ANDROID__)
+#include <dlfcn.h>
+#endif
 #include <fmt/ranges.h>
 
 #include "common/assert.h"
@@ -272,9 +275,34 @@ vk::UniqueInstance CreateInstance(Frontend::WindowSystemType window_type, bool e
     setenv("VK_DRIVER_FILES", icd_path.c_str(), true);
 #endif
 
+#if defined(__ANDROID__) && defined(LIBRETRO)
+    // A Vulkan driver of its own (libretro/libretro_core.cpp, UseVulkanDriver): loaded
+    // directly, past the system's Vulkan loader, which offers only the system driver's version.
+    PFN_vkGetInstanceProcAddr driver_get_proc = nullptr;
+    if (const char* driver_path = std::getenv("SHADPS4_VULKAN_DRIVER")) {
+        if (void* driver = dlopen(driver_path, RTLD_NOW | RTLD_LOCAL)) {
+            driver_get_proc = reinterpret_cast<PFN_vkGetInstanceProcAddr>(
+                dlsym(driver, "vk_icdGetInstanceProcAddr"));
+            if (!driver_get_proc) {
+                driver_get_proc = reinterpret_cast<PFN_vkGetInstanceProcAddr>(
+                    dlsym(driver, "vkGetInstanceProcAddr"));
+            }
+            LOG_INFO(Render_Vulkan, "Vulkan driver {}: {}", driver_path,
+                     driver_get_proc ? "loaded" : "has no vkGetInstanceProcAddr");
+        } else {
+            LOG_ERROR(Render_Vulkan, "Vulkan driver {} could not be loaded: {}", driver_path,
+                      dlerror());
+        }
+    }
+    static vk::detail::DynamicLoader dl;
+    VULKAN_HPP_DEFAULT_DISPATCHER.init(
+        driver_get_proc ? driver_get_proc
+                        : dl.getProcAddress<PFN_vkGetInstanceProcAddr>("vkGetInstanceProcAddr"));
+#else
     static vk::detail::DynamicLoader dl;
     VULKAN_HPP_DEFAULT_DISPATCHER.init(
         dl.getProcAddress<PFN_vkGetInstanceProcAddr>("vkGetInstanceProcAddr"));
+#endif
 
     const auto [available_version_result, available_version] =
         VULKAN_HPP_DEFAULT_DISPATCHER.vkEnumerateInstanceVersion

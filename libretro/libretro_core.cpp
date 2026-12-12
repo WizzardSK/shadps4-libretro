@@ -674,6 +674,42 @@ int LauncherDescriptor() {
 #endif
 
 #if defined(__ANDROID__)
+// The emulator needs Vulkan 1.3, which the system driver of many phones has not (Adreno 6xx
+// with Android 12: 1.1). A Vulkan driver put in shadPS4/drivers/ (Mesa's Turnip,
+// libvulkan_freedreno.so, for Adreno) is used instead: copied into the app's own storage,
+// as the shared storage is mounted without the right to run code, and named to the emulator
+// (vk_platform.cpp) by SHADPS4_VULKAN_DRIVER.
+void UseVulkanDriver() {
+    unsetenv("SHADPS4_VULKAN_DRIVER");
+    const std::filesystem::path drivers = SystemDirectory() + "/drivers";
+    std::error_code ec;
+    std::filesystem::path driver;
+    for (const auto& entry : std::filesystem::directory_iterator(drivers, ec)) {
+        if (entry.is_regular_file(ec) && entry.path().extension() == ".so") {
+            driver = entry.path();
+            break;
+        }
+    }
+    if (driver.empty()) {
+        Log(RETRO_LOG_INFO, "No Vulkan driver in %s: the system's is used", drivers.c_str());
+        return;
+    }
+    // The core's folder is the app's own (…/com.retroarch/cores): the copy goes next to it.
+    const std::filesystem::path own =
+        std::filesystem::path(ModulePath()).parent_path().parent_path() / "shadps4_driver";
+    std::filesystem::create_directories(own, ec);
+    const std::filesystem::path copy = own / driver.filename();
+    std::filesystem::copy_file(driver, copy, std::filesystem::copy_options::overwrite_existing,
+                               ec);
+    if (ec) {
+        Log(RETRO_LOG_ERROR, "The Vulkan driver %s could not be copied to %s: %s",
+            driver.c_str(), copy.c_str(), ec.message().c_str());
+        return;
+    }
+    Log(RETRO_LOG_INFO, "Vulkan driver: %s (from %s)", copy.c_str(), driver.c_str());
+    setenv("SHADPS4_VULKAN_DRIVER", copy.c_str(), 1);
+}
+
 // Android runs nothing an app wrote itself, a file in memory included: the emulator runs in a
 // thread of the frontend's process, entered where the launcher enters it elsewhere (host.cpp).
 // Its address space is the frontend's then, and the emulator's own ends end the frontend's
@@ -701,6 +737,7 @@ bool StartEmulator(const std::string& argument) {
         mkdir(temporary.c_str(), 0700);
         setenv("TMPDIR", temporary.c_str(), 1);
     }
+    UseVulkanDriver();
     pthread_attr_t attributes;
     pthread_attr_init(&attributes);
     // The stack an executable's main thread has, which the emulator's main thread expects
@@ -1266,6 +1303,11 @@ RETRO_API bool retro_load_game(const struct retro_game_info* game) {
     }
     shared->options.gpu_frames = gpu_frames ? 1 : 0;
 #else
+#ifdef __ANDROID__
+    // The emulator's Vulkan driver there can be another than the frontend's (a Turnip driver,
+    // StartEmulator): its images could not be handed over, the picture comes through memory.
+    shared->options.gpu_frames = 0;
+#endif
     if (shared->options.gpu_frames != 0 && Libretro::GpuFrames::Request(environ_cb, log_cb)) {
         gpu_frames = true;
         Libretro::GpuFrames::SetShared(shared);
