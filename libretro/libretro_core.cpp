@@ -693,6 +693,14 @@ void* EmulatorThread(void* argument) {
 }
 
 bool StartEmulator(const std::string& argument) {
+    // The C++ library's temporary folder there is /data/local/tmp, which an app may not write
+    // (the emulator puts a game's trophies there while it reads them): one in shadPS4/ instead.
+    const char* tmpdir = getenv("TMPDIR");
+    if (!tmpdir || !*tmpdir || access(tmpdir, W_OK) != 0) {
+        const std::string temporary = SystemDirectory() + "/tmp";
+        mkdir(temporary.c_str(), 0700);
+        setenv("TMPDIR", temporary.c_str(), 1);
+    }
     pthread_attr_t attributes;
     pthread_attr_init(&attributes);
     // The stack an executable's main thread has, which the emulator's main thread expects

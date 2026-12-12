@@ -1,6 +1,8 @@
 // SPDX-FileCopyrightText: Copyright 2024-2026 shadPS4 Emulator Project
 // SPDX-License-Identifier: GPL-2.0-or-later
 
+#include <cerrno>
+#include <cstdio>
 #include <map>
 #include <span>
 #include <vector>
@@ -723,9 +725,41 @@ struct AddressSpace::Impl {
         // so its memory is where the console has it. Nothing of this process may be there.
         map_flags = (map_flags & ~MAP_FIXED) | MAP_FIXED_NOREPLACE;
 #endif
-        const auto virtual_base =
+        auto virtual_base =
             reinterpret_cast<u8*>(mmap(reinterpret_cast<void*>(SYSTEM_MANAGED_MIN), virtual_size,
                                        protection_flags, map_flags, -1, 0));
+#ifdef SHADPS4_ENABLE_FEX_GUEST_CPU
+        // A kernel older than 4.17 (many Android phones) does not know MAP_FIXED_NOREPLACE and
+        // takes the address as a hint, putting the range elsewhere. There the range is looked
+        // up in /proc/self/maps instead, and taken with MAP_FIXED only if nothing is in it.
+        if (virtual_base != MAP_FAILED &&
+            virtual_base != reinterpret_cast<u8*>(SYSTEM_MANAGED_MIN)) {
+            munmap(virtual_base, virtual_size);
+            virtual_base = reinterpret_cast<u8*>(MAP_FAILED);
+            errno = EEXIST;
+            const VAddr range_end = SYSTEM_MANAGED_MIN + virtual_size;
+            bool occupied = false;
+            if (FILE* maps = std::fopen("/proc/self/maps", "r")) {
+                char line[512];
+                while (std::fgets(line, sizeof(line), maps)) {
+                    unsigned long long start = 0, end = 0;
+                    if (std::sscanf(line, "%llx-%llx", &start, &end) == 2 &&
+                        start < range_end && end > SYSTEM_MANAGED_MIN) {
+                        LOG_CRITICAL(Kernel_Vmm, "In the console's range already: {}", line);
+                        occupied = true;
+                    }
+                }
+                std::fclose(maps);
+            } else {
+                occupied = true;
+            }
+            if (!occupied) {
+                virtual_base = reinterpret_cast<u8*>(
+                    mmap(reinterpret_cast<void*>(SYSTEM_MANAGED_MIN), virtual_size,
+                         protection_flags, (map_flags & ~MAP_FIXED_NOREPLACE) | MAP_FIXED, -1, 0));
+            }
+        }
+#endif
         system_managed_base = virtual_base;
         system_reserved_base = reinterpret_cast<u8*>(SYSTEM_RESERVED_MIN);
         user_base = reinterpret_cast<u8*>(USER_MIN);
