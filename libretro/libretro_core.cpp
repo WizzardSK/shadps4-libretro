@@ -56,6 +56,7 @@
 #include <csignal>
 #include <dlfcn.h>
 #include <fcntl.h>
+#include <pthread.h>
 #include <spawn.h>
 #include <sys/mman.h>
 #include <sys/socket.h>
@@ -646,6 +647,7 @@ void DestroyShared() {
     }
 }
 
+#ifndef __ANDROID__
 // The launcher as a file in memory, opened only for reading - a file open for writing cannot
 // be run.
 int LauncherDescriptor() {
@@ -669,10 +671,52 @@ int LauncherDescriptor() {
     close(fd);
     return read_only;
 }
+#endif
+
+#if defined(__ANDROID__)
+// Android runs nothing an app wrote itself, a file in memory included: the emulator runs in a
+// thread of the frontend's process, entered where the launcher enters it elsewhere (host.cpp).
+// Its address space is the frontend's then, and the emulator's own ends end the frontend's
+// process too: the emulator quits with quick_exit, when content is closed as well.
+extern "C" int retro_host_main(const char* argument);
+
+std::atomic<bool> emulator_thread_running{false};
+std::atomic<bool> emulator_thread_ended{false};
+std::atomic<int> emulator_thread_code{0};
+
+void* EmulatorThread(void* argument) {
+    auto* shared_argument = static_cast<std::string*>(argument);
+    emulator_thread_code.store(retro_host_main(shared_argument->c_str()));
+    delete shared_argument;
+    emulator_thread_ended.store(true, std::memory_order_release);
+    return nullptr;
+}
+
+bool StartEmulator(const std::string& argument) {
+    pthread_attr_t attributes;
+    pthread_attr_init(&attributes);
+    // The stack an executable's main thread has, which the emulator's main thread expects
+    pthread_attr_setstacksize(&attributes, 8 * 1024 * 1024);
+    pthread_attr_setdetachstate(&attributes, PTHREAD_CREATE_DETACHED);
+    auto* shared_argument = new std::string(argument);
+    emulator_thread_ended.store(false);
+    pthread_t thread;
+    const int result = pthread_create(&thread, &attributes, EmulatorThread, shared_argument);
+    pthread_attr_destroy(&attributes);
+    if (result != 0) {
+        delete shared_argument;
+        Log(RETRO_LOG_ERROR, "The emulator's thread could not be started: %s",
+            std::strerror(result));
+        return false;
+    }
+    Log(RETRO_LOG_INFO, "The emulator runs in a thread of the frontend's process");
+    emulator_thread_running = true;
+    return true;
+}
 
 // With the FEXCore backend the aarch64 emulator runs the game's code itself, in a process of
 // this core's own kind as on x86-64
-#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+#elif defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
 #ifdef LIBRETRO_X86_64_PARTS
 // box64 and the x86-64 build of the core, carried in this one (CMakeLists.txt)
 extern "C" const unsigned char g_part_box64[], g_part_box64_end[];
@@ -813,6 +857,29 @@ bool StartEmulator(const std::string& argument) {
 }
 #endif
 
+#if defined(__ANDROID__)
+// The emulator's thread returns only when it could not start the game; a crash ends the
+// frontend's process with it.
+bool EmulatorEnded(int& code, bool& crashed) {
+    if (!emulator_thread_running || !emulator_thread_ended.load(std::memory_order_acquire)) {
+        return false;
+    }
+    emulator_thread_running = false;
+    crashed = false;
+    code = emulator_thread_code.load();
+    return true;
+}
+
+// The emulator ends itself on the quit flag, and the process with it.
+void StopEmulator() {
+    for (int i = 0; i < 300 && emulator_thread_running &&
+                    !emulator_thread_ended.load(std::memory_order_acquire);
+         ++i) {
+        usleep(10 * 1000);
+    }
+    emulator_thread_running = false;
+}
+#else
 // Whether the emulator's process has ended, with what, and whether it was killed rather than
 // ended by itself: a process that ends by itself leaves the status it exited with, one that is
 // killed leaves the signal that killed it.
@@ -847,6 +914,7 @@ void StopEmulator() {
     waitpid(emulator_pid, &status, 0);
     emulator_pid = -1;
 }
+#endif
 
 #endif
 
@@ -1226,7 +1294,7 @@ RETRO_API bool retro_load_game(const struct retro_game_info* game) {
         Common::g_scm_rev, user_dir.c_str());
     Log(RETRO_LOG_INFO, "Starting %s", boot_path.c_str());
     const bool started = StartEmulator(argument);
-#ifndef _WIN32
+#if !defined(_WIN32) && !defined(__ANDROID__)
     // The emulator has its end now, or was not started.
     if (gpu_socket_emulator >= 0) {
         close(gpu_socket_emulator);
