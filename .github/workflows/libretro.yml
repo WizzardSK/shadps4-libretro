@@ -223,7 +223,18 @@ jobs:
         append-timestamp: false
         key: libretro-android-arm64-${{ hashFiles('**/CMakeLists.txt', 'cmake/**', '.ci/build-fex.sh') }}
 
+    - name: Cache FEX
+      id: fex-cache
+      uses: actions/cache@v4
+      with:
+        path: |
+          fex
+          fex-build
+          android-stubs
+        key: fex-android-${{ hashFiles('.ci/build-fex.sh', '.ci/fex/**') }}
+
     - name: Build FEX
+      if: steps.fex-cache.outputs.cache-hit != 'true'
       run: |
         NDK=$ANDROID_NDK_LATEST_HOME
         echo "NDK: $NDK"
@@ -235,13 +246,43 @@ jobs:
         CC=$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/clang CXX=$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ \
           .ci/build-fex.sh ${{github.workspace}}/fex ${{github.workspace}}/fex-build
 
+    # The tools the build runs on the build machine, as .ci/build-windows-cross.sh builds them
+    - name: Host tools
+      run: |
+        HOST=${{github.workspace}}/host
+        cmake -S externals/glslang -B $HOST/glslang -G Ninja -DCMAKE_BUILD_TYPE=Release -DENABLE_OPT=OFF -DGLSLANG_TESTS=OFF -DBUILD_SHARED_LIBS=OFF
+        cmake --build $HOST/glslang --target glslang-standalone -- -j $(nproc)
+        echo "HOST_GLSLANG=$(find $HOST/glslang -type f \( -name glslang -o -name glslangValidator \) -perm -u+x | head -1)" >> $GITHUB_ENV
+        clang++ -O1 -o $HOST/font-embed externals/imgui/misc/fonts/binary_to_compressed_c.cpp
+        mkdir -p $HOST/protoc-src
+        cat > $HOST/protoc-src/CMakeLists.txt <<PROTOC_EOF
+        cmake_minimum_required(VERSION 3.24)
+        project(host_protoc C CXX)
+        set(CMAKE_CXX_STANDARD 17)
+        set(ABSL_PROPAGATE_CXX_STD ON)
+        add_subdirectory("$PWD/externals/abseil-cpp" abseil EXCLUDE_FROM_ALL)
+        set(protobuf_BUILD_TESTS OFF CACHE INTERNAL "")
+        set(protobuf_BUILD_EXAMPLES OFF CACHE INTERNAL "")
+        set(protobuf_BUILD_PROTOC_BINARIES ON CACHE INTERNAL "")
+        set(protobuf_INSTALL OFF CACHE INTERNAL "")
+        set(protobuf_WITH_ZLIB OFF CACHE INTERNAL "")
+        set(protobuf_BUILD_SHARED_LIBS OFF CACHE INTERNAL "")
+        set(protobuf_LOCAL_DEPENDENCIES_ONLY ON CACHE INTERNAL "")
+        set(protobuf_FORCE_FETCH_DEPENDENCIES OFF CACHE INTERNAL "")
+        add_subdirectory("$PWD/externals/protobuf" protobuf)
+        PROTOC_EOF
+        cmake -S $HOST/protoc-src -B $HOST/protoc -G Ninja -DCMAKE_BUILD_TYPE=Release
+        cmake --build $HOST/protoc --target protoc -- -j $(nproc)
+        echo "HOST_PROTOC=$(find $HOST/protoc -type f -name 'protoc*' -perm -u+x | head -1)" >> $GITHUB_ENV
+
     - name: Configure CMake
       run: |
         NDK=$ANDROID_NDK_LATEST_HOME
         cmake --fresh -B ${{github.workspace}}/build -G Ninja -DENABLE_LIBRETRO=ON -DENABLE_DISCORD_RPC=OFF -DENABLE_UPDATER=OFF -DCMAKE_BUILD_TYPE=${{env.BUILD_TYPE}} \
           -DCMAKE_TOOLCHAIN_FILE=$NDK/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-$ANDROID_API \
           -DCMAKE_C_COMPILER_LAUNCHER=ccache -DCMAKE_CXX_COMPILER_LAUNCHER=ccache \
-          -DENABLE_FEX_GUEST_CPU=ON -DFEXCORE_GUEST_CPU_SOURCE_DIR=${{github.workspace}}/fex -DFEXCORE_GUEST_CPU_BUILD_DIR=${{github.workspace}}/fex-build
+          -DENABLE_FEX_GUEST_CPU=ON -DFEXCORE_GUEST_CPU_SOURCE_DIR=${{github.workspace}}/fex -DFEXCORE_GUEST_CPU_BUILD_DIR=${{github.workspace}}/fex-build \\
+          -DSHADPS4_HOST_GLSLANG=$HOST_GLSLANG -DSHADPS4_HOST_FONT_EMBED=${{github.workspace}}/host/font-embed -DSHADPS4_HOST_PROTOC=$HOST_PROTOC
 
     # -k 0: every file that does not compile yet, not just the first
     - name: Build
