@@ -22,6 +22,9 @@ git -C "$SOURCE" submodule update --init --depth 1 --jobs 8 -- \
     External/range-v3 Source/Common/cpp-optparse
 # FEXCore and an embedding smoke executable only (BUILD_FEXCORE_ONLY)
 git -C "$SOURCE" apply "$HERE/fex/fexcore-only.patch"
+# Android is Linux to FEX (its check knows only Linux and Windows)
+sed -i 's|elseif (NOT (WIN32 OR CMAKE_SYSTEM_NAME STREQUAL "Linux"))|elseif (NOT (WIN32 OR CMAKE_SYSTEM_NAME STREQUAL "Linux" OR CMAKE_SYSTEM_NAME STREQUAL "Android"))|' \
+    "$SOURCE/CMakeLists.txt"
 # rpmalloc's thread heap with the default TLS model: its initial-exec one needs static TLS,
 # which a module the frontend loads with dlopen does not get ("cannot allocate memory in
 # static TLS block")
