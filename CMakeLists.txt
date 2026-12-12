@@ -1497,6 +1497,10 @@ if (ENABLE_LIBRETRO)
     )
     set_target_properties(shadps4 PROPERTIES PREFIX "" OUTPUT_NAME "shadps4_libretro")
     add_compile_definitions(LIBRETRO)
+    if (ANDROID)
+        # glibc symbols of the downloaded FFmpeg, answered by bionic's
+        target_sources(shadps4 PRIVATE libretro/android_glibc_shims.c)
+    endif()
     if (UNIX AND NOT APPLE)
         # Only retro_* is exported and the core's own symbols bind inside it:
         # a frontend that carries SDL itself must not get tied to the core's.
