@@ -7,6 +7,10 @@
 #include <SDL3/SDL_properties.h>
 #include <SDL3/SDL_timer.h>
 #include <SDL3/SDL_video.h>
+#if defined(LIBRETRO) && defined(__ANDROID__)
+#define SDL_MAIN_HANDLED // SDL_SetMainReady only; the frontend has the main
+#include <SDL3/SDL_main.h>
+#endif
 #include <cmrc/cmrc.hpp>
 #include <stb_image.h>
 
@@ -101,10 +105,17 @@ WindowSDL::WindowSDL(s32 width_, s32 height_, Input::GameControllers* controller
     if (!SDL_SetHint(SDL_HINT_APP_NAME, "shadPS4")) {
         UNREACHABLE_MSG("Failed to set SDL window hint: {}", SDL_GetError());
     }
-#if defined(LIBRETRO) && defined(SDL_PLATFORM_LINUX)
+#if defined(LIBRETRO) && (defined(SDL_PLATFORM_LINUX) || defined(SDL_PLATFORM_ANDROID))
     // The hidden window of the core is on a video driver without a display server: SDL is
     // built without the X11 and Wayland ones there (externals/CMakeLists.txt).
     SDL_SetHint(SDL_HINT_VIDEO_DRIVER, "offscreen,dummy");
+#endif
+#if defined(LIBRETRO) && defined(SDL_PLATFORM_ANDROID)
+    // In the frontend's process SDL was not started by its own Java activity, so its Android
+    // drivers, which need that, are left out: the window's driver is above, and the sound
+    // goes to no device anyway (sdl_audio_out.cpp).
+    SDL_SetMainReady();
+    SDL_SetHint(SDL_HINT_AUDIO_DRIVER, "dummy");
 #endif
     if (!SDL_Init(SDL_INIT_VIDEO)) {
         UNREACHABLE_MSG("Failed to initialize SDL video subsystem: {}", SDL_GetError());
@@ -130,7 +141,7 @@ WindowSDL::WindowSDL(s32 width_, s32 height_, Input::GameControllers* controller
     // the size of the picture, ImGui's platform layer and the event loop. It is not a Vulkan
     // window: no surface is made for it (vk_swapchain.cpp), and a video driver without a
     // display server could not make it one.
-#if defined(SDL_PLATFORM_LINUX)
+#if defined(SDL_PLATFORM_LINUX) || defined(SDL_PLATFORM_ANDROID)
     SDL_SetNumberProperty(props, "flags", SDL_WINDOW_HIDDEN);
 #else
     SDL_SetNumberProperty(props, "flags", SDL_WINDOW_VULKAN | SDL_WINDOW_HIDDEN);
