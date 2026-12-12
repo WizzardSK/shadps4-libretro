@@ -45,7 +45,12 @@ constexpr VAddr USER_MIN = 0x7000000000ULL;
 constexpr VAddr SYSTEM_RESERVED_MAX = 0xFFFFFFFFFULL;
 constexpr VAddr USER_MIN = 0x1000000000ULL;
 #endif
-#if defined(__linux__)
+#if defined(__ANDROID__)
+// Android's kernels mostly give an app 39 bits of address space (up to 0x7FFFFFFFFF), with the
+// app's own libraries near its top: the user range ends at a quarter of it. 192 GB of the
+// console's ranges; games that map above it are not run.
+constexpr VAddr USER_MAX = 0x3FFFFFFFFFULL;
+#elif defined(__linux__)
 // Linux maps the shadPS4 executable around here, so limit the user maximum
 constexpr VAddr USER_MAX = 0x54FFFFFFFFFFULL;
 #elif defined(__FreeBSD__)
@@ -738,7 +743,8 @@ struct AddressSpace::Impl {
 #endif
         if (system_managed_base == MAP_FAILED || system_reserved_base == MAP_FAILED ||
             user_base == MAP_FAILED) {
-            LOG_CRITICAL(Kernel_Vmm, "mmap failed: {}", strerror(errno));
+            LOG_CRITICAL(Kernel_Vmm, "mmap failed: {} (the console's range {:#x} - {:#x})",
+                         strerror(errno), SYSTEM_MANAGED_MIN, USER_MAX);
             throw std::bad_alloc{};
         }
 
