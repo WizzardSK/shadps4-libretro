@@ -120,6 +120,11 @@ void Setup(std::string_view shadps4_filename) {
         auto& logger = ALL_LOGGERS[i];
         logger = std::make_unique<spdlog::logger>(std::string(NameOf(log_class)));
         logger->set_level(spdlog::level::trace);
+#ifdef __ANDROID__
+        // The libretro core's emulator runs in the frontend's process there, which a crash
+        // ends with it: each line is written at once, or the log would end empty.
+        logger->flush_on(spdlog::level::trace);
+#endif
     }
 
     // Setup console
@@ -179,6 +184,13 @@ void Flush() {
 
 void UpdateSinks() {
     std::initializer_list<spdlog::sink_ptr> sinks{g_console_sink, g_shad_file_sink};
+#ifdef __ANDROID__
+    // written at once (Setup)
+    for (auto& logger : ALL_LOGGERS) {
+        logger->sinks() = sinks;
+    }
+    return;
+#endif
 
     std::initializer_list<spdlog::sink_ptr> async_sink{std::make_shared<spdlog::sinks::async_sink>(
         spdlog::sinks::async_sink::config{.sinks = sinks})};
@@ -237,6 +249,10 @@ void UpdateLogLevels(std::string_view log_filter) {
 }
 
 void UpdateLogFlushLevel(std::string_view log_flush_level) {
+#ifdef __ANDROID__
+    // every line (Setup)
+    return;
+#endif
     if (!log_flush_level.empty()) {
         for (auto& logger : ALL_LOGGERS) {
             logger->flush_on(spdlog::level_from_str(log_flush_level.data()));
