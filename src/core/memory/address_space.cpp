@@ -35,7 +35,14 @@ asm(".zerofill USER_AREA,USER_AREA,__USER_AREA,0x5F9000000000");
 namespace Core {
 
 // Constants used for mapping address space.
+#if defined(__ANDROID__)
+// Android's runtime (ART) keeps its heaps, boot image and JIT cache in the low 4 GB of every
+// app, the frontend's too (seen from 0x2000000 to 0xEBAD7000): the system managed range starts
+// above them, which leaves it 28 of its 32 GB.
+constexpr VAddr SYSTEM_MANAGED_MIN = 0x100000000ULL;
+#else
 constexpr VAddr SYSTEM_MANAGED_MIN = 0x400000ULL;
+#endif
 constexpr VAddr SYSTEM_MANAGED_MAX = 0x7FFFFBFFFULL;
 constexpr VAddr SYSTEM_RESERVED_MIN = 0x7FFFFC000ULL;
 #if defined(__APPLE__) && defined(ARCH_X86_64)
