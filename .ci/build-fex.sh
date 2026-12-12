@@ -25,6 +25,12 @@ git -C "$SOURCE" apply "$HERE/fex/fexcore-only.patch"
 # Android is Linux to FEX (its check knows only Linux and Windows)
 sed -i 's|elseif (NOT (WIN32 OR CMAKE_SYSTEM_NAME STREQUAL "Linux"))|elseif (NOT (WIN32 OR CMAKE_SYSTEM_NAME STREQUAL "Linux" OR CMAKE_SYSTEM_NAME STREQUAL "Android"))|' \
     "$SOURCE/CMakeLists.txt"
+if [ -n "${FEX_ANDROID:-}" ]; then
+    # libc++'s std::function assignment is not noexcept even where it does not allocate:
+    # fextl::move_only_function's check that it does not, dropped (it allocates with malloc)
+    sed -i '/static_assert(noexcept(internal = std::move(wrapped_lambda))/,/"fextl::move_only_function");/d' \
+        "$SOURCE/FEXCore/include/FEXCore/fextl/functional.h"
+fi
 # rpmalloc's thread heap with the default TLS model: its initial-exec one needs static TLS,
 # which a module the frontend loads with dlopen does not get ("cannot allocate memory in
 # static TLS block")
