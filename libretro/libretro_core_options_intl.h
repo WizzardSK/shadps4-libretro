@@ -39,15 +39,15 @@ extern "C" {
 */
 /* RETRO_LANGUAGE_AR */
 
-#define CATEGORY_SYSTEM_LABEL_AR NULL
+#define CATEGORY_SYSTEM_LABEL_AR "نظام"
 #define CATEGORY_SYSTEM_INFO_0_AR NULL
-#define CATEGORY_VIDEO_LABEL_AR NULL
+#define CATEGORY_VIDEO_LABEL_AR "الفيديو"
 #define CATEGORY_VIDEO_INFO_0_AR NULL
-#define CATEGORY_AUDIO_LABEL_AR NULL
+#define CATEGORY_AUDIO_LABEL_AR "الصوت"
 #define CATEGORY_AUDIO_INFO_0_AR NULL
 #define CATEGORY_TROPHIES_LABEL_AR NULL
 #define CATEGORY_TROPHIES_INFO_0_AR NULL
-#define CATEGORY_LOGGING_LABEL_AR NULL
+#define CATEGORY_LOGGING_LABEL_AR "تسجيل الدخول"
 #define CATEGORY_LOGGING_INFO_0_AR NULL
 #define SHADPS4_NEO_MODE_LABEL_AR NULL
 #define SHADPS4_NEO_MODE_INFO_0_AR NULL
@@ -62,12 +62,12 @@ extern "C" {
 #define OPTION_VAL_12_AR NULL
 #define OPTION_VAL_22_AR NULL
 #define OPTION_VAL_2_AR NULL
-#define OPTION_VAL_4_AR NULL
+#define OPTION_VAL_4_AR "German - Deutsch"
 #define OPTION_VAL_25_AR NULL
 #define OPTION_VAL_24_AR NULL
 #define OPTION_VAL_29_AR NULL
-#define OPTION_VAL_5_AR NULL
-#define OPTION_VAL_0_AR NULL
+#define OPTION_VAL_5_AR "Italian - Italiano"
+#define OPTION_VAL_0_AR "Japanese - 日本語"
 #define OPTION_VAL_9_AR NULL
 #define OPTION_VAL_15_AR NULL
 #define OPTION_VAL_16_AR NULL
@@ -88,7 +88,7 @@ extern "C" {
 #define SHADPS4_DEV_KIT_INFO_0_AR NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_AR NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_AR NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_AR NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_AR "لاشيء"
 #define OPTION_VAL_512_AR NULL
 #define OPTION_VAL_1024_AR NULL
 #define OPTION_VAL_2048_AR NULL
@@ -102,12 +102,22 @@ extern "C" {
 #define OPTION_VAL_CIRCLE_AR NULL
 #define SHADPS4_NETWORK_LABEL_AR NULL
 #define SHADPS4_NETWORK_INFO_0_AR NULL
+#define SHADPS4_PKG_CONTENT_LABEL_AR NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_AR NULL
+#define OPTION_VAL_RUN_AR NULL
+#define OPTION_VAL_INSTALL_AR NULL
 #define SHADPS4_CONTROLLERS_LABEL_AR NULL
 #define SHADPS4_CONTROLLERS_INFO_0_AR NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_AR NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_AR NULL
-#define SHADPS4_RESOLUTION_LABEL_AR NULL
-#define SHADPS4_RESOLUTION_INFO_0_AR NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_AR NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_AR NULL
+#define OPTION_VAL_DEFAULT_AR NULL
+#define OPTION_VAL_320X180_AR NULL
+#define OPTION_VAL_480X270_AR NULL
+#define OPTION_VAL_640X360_AR NULL
+#define OPTION_VAL_800X450_AR NULL
+#define OPTION_VAL_960X540_AR NULL
 #define OPTION_VAL_1280X720_AR NULL
 #define OPTION_VAL_1920X1080_AR NULL
 #define OPTION_VAL_2560X1440_AR NULL
@@ -131,7 +141,7 @@ extern "C" {
 #define SHADPS4_VBLANK_FREQUENCY_LABEL_AR NULL
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_AR NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_AR NULL
-#define OPTION_VAL_60_AR NULL
+#define OPTION_VAL_60_AR "٦٠ هرتز"
 #define OPTION_VAL_90_AR NULL
 #define OPTION_VAL_120_AR NULL
 #define OPTION_VAL_144_AR NULL
@@ -144,11 +154,17 @@ extern "C" {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_AR NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_AR NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_AR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_AR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_AR NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_AR NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_AR NULL
+#define SHADPS4_GPU_FRAMES_LABEL_AR NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_AR NULL
 #define SHADPS4_SHADER_CACHE_LABEL_AR NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_AR NULL
 #define SHADPS4_SHOW_FPS_LABEL_AR NULL
 #define SHADPS4_SHOW_FPS_INFO_0_AR NULL
-#define SHADPS4_VOLUME_LABEL_AR NULL
+#define SHADPS4_VOLUME_LABEL_AR "مستوى الصوت"
 #define SHADPS4_VOLUME_INFO_0_AR NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_AR NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_AR NULL
@@ -173,7 +189,7 @@ extern "C" {
 #define SHADPS4_TROPHY_POSITION_INFO_0_AR NULL
 #define OPTION_VAL_LEFT_AR NULL
 #define OPTION_VAL_RIGHT_AR NULL
-#define OPTION_VAL_TOP_AR NULL
+#define OPTION_VAL_TOP_AR "أعلى"
 #define OPTION_VAL_BOTTOM_AR NULL
 #define SHADPS4_TROPHY_DURATION_LABEL_AR NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_AR NULL
@@ -342,6 +358,20 @@ struct retro_core_option_v2_definition option_defs_ar[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_AR,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_AR,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_AR },
+            { "install", OPTION_VAL_INSTALL_AR },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_AR,
         NULL,
@@ -372,20 +402,26 @@ struct retro_core_option_v2_definition option_defs_ar[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_AR,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_AR,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_AR,
+        SHADPS4_GAME_RESOLUTION_INFO_0_AR,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_AR },
+            { "320x180",   OPTION_VAL_320X180_AR },
+            { "480x270",   OPTION_VAL_480X270_AR },
+            { "640x360",   OPTION_VAL_640X360_AR },
+            { "800x450",   OPTION_VAL_800X450_AR },
+            { "960x540",   OPTION_VAL_960X540_AR },
             { "1280x720",  OPTION_VAL_1280X720_AR },
             { "1920x1080", OPTION_VAL_1920X1080_AR },
             { "2560x1440", OPTION_VAL_2560X1440_AR },
             { "3840x2160", OPTION_VAL_3840X2160_AR },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -489,6 +525,59 @@ struct retro_core_option_v2_definition option_defs_ar[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_AR,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_AR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_AR,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_AR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_AR,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_AR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_AR,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_AR,
         NULL,
         "video",
         {
@@ -658,15 +747,15 @@ struct retro_core_options_v2 options_ar = {
 
 /* RETRO_LANGUAGE_AST */
 
-#define CATEGORY_SYSTEM_LABEL_AST NULL
+#define CATEGORY_SYSTEM_LABEL_AST "Sistema"
 #define CATEGORY_SYSTEM_INFO_0_AST NULL
-#define CATEGORY_VIDEO_LABEL_AST NULL
+#define CATEGORY_VIDEO_LABEL_AST "Videu"
 #define CATEGORY_VIDEO_INFO_0_AST NULL
-#define CATEGORY_AUDIO_LABEL_AST NULL
+#define CATEGORY_AUDIO_LABEL_AST "Audiu"
 #define CATEGORY_AUDIO_INFO_0_AST NULL
 #define CATEGORY_TROPHIES_LABEL_AST NULL
 #define CATEGORY_TROPHIES_INFO_0_AST NULL
-#define CATEGORY_LOGGING_LABEL_AST NULL
+#define CATEGORY_LOGGING_LABEL_AST "Rexistru"
 #define CATEGORY_LOGGING_INFO_0_AST NULL
 #define SHADPS4_NEO_MODE_LABEL_AST NULL
 #define SHADPS4_NEO_MODE_INFO_0_AST NULL
@@ -677,29 +766,29 @@ struct retro_core_options_v2 options_ar = {
 #define OPTION_VAL_21_AST NULL
 #define OPTION_VAL_23_AST NULL
 #define OPTION_VAL_14_AST NULL
-#define OPTION_VAL_6_AST NULL
+#define OPTION_VAL_6_AST "Neerlandés"
 #define OPTION_VAL_12_AST NULL
 #define OPTION_VAL_22_AST NULL
 #define OPTION_VAL_2_AST NULL
-#define OPTION_VAL_4_AST NULL
+#define OPTION_VAL_4_AST "Alemán"
 #define OPTION_VAL_25_AST NULL
 #define OPTION_VAL_24_AST NULL
 #define OPTION_VAL_29_AST NULL
-#define OPTION_VAL_5_AST NULL
-#define OPTION_VAL_0_AST NULL
-#define OPTION_VAL_9_AST NULL
+#define OPTION_VAL_5_AST "Italianu"
+#define OPTION_VAL_0_AST "Xaponés"
+#define OPTION_VAL_9_AST "Coreanu"
 #define OPTION_VAL_15_AST NULL
-#define OPTION_VAL_16_AST NULL
+#define OPTION_VAL_16_AST "Polacu"
 #define OPTION_VAL_17_AST NULL
 #define OPTION_VAL_7_AST NULL
 #define OPTION_VAL_26_AST NULL
-#define OPTION_VAL_8_AST NULL
-#define OPTION_VAL_11_AST NULL
+#define OPTION_VAL_8_AST "Rusu"
+#define OPTION_VAL_11_AST "Chinu simplificáu"
 #define OPTION_VAL_20_AST NULL
 #define OPTION_VAL_3_AST NULL
 #define OPTION_VAL_13_AST NULL
 #define OPTION_VAL_27_AST NULL
-#define OPTION_VAL_10_AST NULL
+#define OPTION_VAL_10_AST "Chinu tradicional"
 #define OPTION_VAL_19_AST NULL
 #define OPTION_VAL_30_AST NULL
 #define OPTION_VAL_28_AST NULL
@@ -721,12 +810,22 @@ struct retro_core_options_v2 options_ar = {
 #define OPTION_VAL_CIRCLE_AST NULL
 #define SHADPS4_NETWORK_LABEL_AST NULL
 #define SHADPS4_NETWORK_INFO_0_AST NULL
+#define SHADPS4_PKG_CONTENT_LABEL_AST NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_AST NULL
+#define OPTION_VAL_RUN_AST NULL
+#define OPTION_VAL_INSTALL_AST NULL
 #define SHADPS4_CONTROLLERS_LABEL_AST NULL
 #define SHADPS4_CONTROLLERS_INFO_0_AST NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_AST NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_AST NULL
-#define SHADPS4_RESOLUTION_LABEL_AST NULL
-#define SHADPS4_RESOLUTION_INFO_0_AST NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_AST "Resolución"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_AST NULL
+#define OPTION_VAL_DEFAULT_AST NULL
+#define OPTION_VAL_320X180_AST NULL
+#define OPTION_VAL_480X270_AST NULL
+#define OPTION_VAL_640X360_AST NULL
+#define OPTION_VAL_800X450_AST NULL
+#define OPTION_VAL_960X540_AST NULL
 #define OPTION_VAL_1280X720_AST NULL
 #define OPTION_VAL_1920X1080_AST NULL
 #define OPTION_VAL_2560X1440_AST NULL
@@ -738,12 +837,12 @@ struct retro_core_options_v2 options_ar = {
 #define SHADPS4_RCAS_ATTENUATION_LABEL_AST NULL
 #define SHADPS4_RCAS_ATTENUATION_INFO_0_AST NULL
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_AST NULL
-#define OPTION_VAL_125_AST NULL
-#define OPTION_VAL_250_AST NULL
-#define OPTION_VAL_375_AST NULL
-#define OPTION_VAL_500_AST NULL
-#define OPTION_VAL_750_AST NULL
-#define OPTION_VAL_1000_AST NULL
+#define OPTION_VAL_125_AST "0,125"
+#define OPTION_VAL_250_AST "0,250"
+#define OPTION_VAL_375_AST "0,375"
+#define OPTION_VAL_500_AST "0,500"
+#define OPTION_VAL_750_AST "0,750"
+#define OPTION_VAL_1000_AST "1,000"
 #define OPTION_VAL_1500_AST NULL
 #define OPTION_VAL_2000_AST NULL
 #define OPTION_VAL_3000_AST NULL
@@ -763,6 +862,12 @@ struct retro_core_options_v2 options_ar = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_AST NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_AST NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_AST NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_AST NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_AST NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_AST NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_AST NULL
+#define SHADPS4_GPU_FRAMES_LABEL_AST NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_AST NULL
 #define SHADPS4_SHADER_CACHE_LABEL_AST NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_AST NULL
 #define SHADPS4_SHOW_FPS_LABEL_AST NULL
@@ -961,6 +1066,20 @@ struct retro_core_option_v2_definition option_defs_ast[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_AST,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_AST,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_AST },
+            { "install", OPTION_VAL_INSTALL_AST },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_AST,
         NULL,
@@ -991,20 +1110,26 @@ struct retro_core_option_v2_definition option_defs_ast[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_AST,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_AST,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_AST,
+        SHADPS4_GAME_RESOLUTION_INFO_0_AST,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_AST },
+            { "320x180",   OPTION_VAL_320X180_AST },
+            { "480x270",   OPTION_VAL_480X270_AST },
+            { "640x360",   OPTION_VAL_640X360_AST },
+            { "800x450",   OPTION_VAL_800X450_AST },
+            { "960x540",   OPTION_VAL_960X540_AST },
             { "1280x720",  OPTION_VAL_1280X720_AST },
             { "1920x1080", OPTION_VAL_1920X1080_AST },
             { "2560x1440", OPTION_VAL_2560X1440_AST },
             { "3840x2160", OPTION_VAL_3840X2160_AST },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -1108,6 +1233,59 @@ struct retro_core_option_v2_definition option_defs_ast[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_AST,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_AST,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_AST,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_AST,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_AST,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_AST,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_AST,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_AST,
         NULL,
         "video",
         {
@@ -1277,15 +1455,15 @@ struct retro_core_options_v2 options_ast = {
 
 /* RETRO_LANGUAGE_BE */
 
-#define CATEGORY_SYSTEM_LABEL_BE NULL
+#define CATEGORY_SYSTEM_LABEL_BE "Сістэма"
 #define CATEGORY_SYSTEM_INFO_0_BE NULL
-#define CATEGORY_VIDEO_LABEL_BE NULL
+#define CATEGORY_VIDEO_LABEL_BE "Відэа"
 #define CATEGORY_VIDEO_INFO_0_BE NULL
-#define CATEGORY_AUDIO_LABEL_BE NULL
+#define CATEGORY_AUDIO_LABEL_BE "Аўдыя"
 #define CATEGORY_AUDIO_INFO_0_BE NULL
 #define CATEGORY_TROPHIES_LABEL_BE NULL
 #define CATEGORY_TROPHIES_INFO_0_BE NULL
-#define CATEGORY_LOGGING_LABEL_BE NULL
+#define CATEGORY_LOGGING_LABEL_BE "Вядзенне журнала"
 #define CATEGORY_LOGGING_INFO_0_BE NULL
 #define SHADPS4_NEO_MODE_LABEL_BE NULL
 #define SHADPS4_NEO_MODE_INFO_0_BE NULL
@@ -1300,12 +1478,12 @@ struct retro_core_options_v2 options_ast = {
 #define OPTION_VAL_12_BE NULL
 #define OPTION_VAL_22_BE NULL
 #define OPTION_VAL_2_BE NULL
-#define OPTION_VAL_4_BE NULL
+#define OPTION_VAL_4_BE "Нямецкая"
 #define OPTION_VAL_25_BE NULL
 #define OPTION_VAL_24_BE NULL
 #define OPTION_VAL_29_BE NULL
-#define OPTION_VAL_5_BE NULL
-#define OPTION_VAL_0_BE NULL
+#define OPTION_VAL_5_BE "Італьянская"
+#define OPTION_VAL_0_BE "Японскі"
 #define OPTION_VAL_9_BE NULL
 #define OPTION_VAL_15_BE NULL
 #define OPTION_VAL_16_BE NULL
@@ -1326,7 +1504,7 @@ struct retro_core_options_v2 options_ast = {
 #define SHADPS4_DEV_KIT_INFO_0_BE NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_BE NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_BE NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_BE NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_BE "Няма"
 #define OPTION_VAL_512_BE NULL
 #define OPTION_VAL_1024_BE NULL
 #define OPTION_VAL_2048_BE NULL
@@ -1336,16 +1514,26 @@ struct retro_core_options_v2 options_ast = {
 #define OPTION_VAL_8192_BE NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_BE NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_BE NULL
-#define OPTION_VAL_CROSS_BE NULL
+#define OPTION_VAL_CROSS_BE "Крыж"
 #define OPTION_VAL_CIRCLE_BE NULL
 #define SHADPS4_NETWORK_LABEL_BE NULL
 #define SHADPS4_NETWORK_INFO_0_BE NULL
+#define SHADPS4_PKG_CONTENT_LABEL_BE NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_BE NULL
+#define OPTION_VAL_RUN_BE NULL
+#define OPTION_VAL_INSTALL_BE NULL
 #define SHADPS4_CONTROLLERS_LABEL_BE NULL
 #define SHADPS4_CONTROLLERS_INFO_0_BE NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_BE NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_BE NULL
-#define SHADPS4_RESOLUTION_LABEL_BE NULL
-#define SHADPS4_RESOLUTION_INFO_0_BE NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_BE "Раздзяляльнасць"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_BE NULL
+#define OPTION_VAL_DEFAULT_BE NULL
+#define OPTION_VAL_320X180_BE NULL
+#define OPTION_VAL_480X270_BE NULL
+#define OPTION_VAL_640X360_BE NULL
+#define OPTION_VAL_800X450_BE NULL
+#define OPTION_VAL_960X540_BE NULL
 #define OPTION_VAL_1280X720_BE NULL
 #define OPTION_VAL_1920X1080_BE NULL
 #define OPTION_VAL_2560X1440_BE NULL
@@ -1369,7 +1557,7 @@ struct retro_core_options_v2 options_ast = {
 #define SHADPS4_VBLANK_FREQUENCY_LABEL_BE NULL
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_BE NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_BE NULL
-#define OPTION_VAL_60_BE NULL
+#define OPTION_VAL_60_BE "60 Гц"
 #define OPTION_VAL_90_BE NULL
 #define OPTION_VAL_120_BE NULL
 #define OPTION_VAL_144_BE NULL
@@ -1382,37 +1570,43 @@ struct retro_core_options_v2 options_ast = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_BE NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_BE NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_BE NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_BE NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_BE NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_BE NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_BE NULL
+#define SHADPS4_GPU_FRAMES_LABEL_BE NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_BE NULL
 #define SHADPS4_SHADER_CACHE_LABEL_BE NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_BE NULL
 #define SHADPS4_SHOW_FPS_LABEL_BE NULL
 #define SHADPS4_SHOW_FPS_INFO_0_BE NULL
-#define SHADPS4_VOLUME_LABEL_BE NULL
+#define SHADPS4_VOLUME_LABEL_BE "Гучнасць"
 #define SHADPS4_VOLUME_INFO_0_BE NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_BE NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_BE NULL
-#define OPTION_VAL_20_SHADPS4_VOLUME_BE NULL
-#define OPTION_VAL_30_SHADPS4_VOLUME_BE NULL
-#define OPTION_VAL_40_BE NULL
-#define OPTION_VAL_50_BE NULL
-#define OPTION_VAL_60_SHADPS4_VOLUME_BE NULL
-#define OPTION_VAL_70_BE NULL
-#define OPTION_VAL_80_BE NULL
-#define OPTION_VAL_90_SHADPS4_VOLUME_BE NULL
-#define OPTION_VAL_100_BE NULL
-#define OPTION_VAL_125_SHADPS4_VOLUME_BE NULL
-#define OPTION_VAL_150_BE NULL
-#define OPTION_VAL_200_BE NULL
-#define OPTION_VAL_300_BE NULL
-#define OPTION_VAL_400_BE NULL
-#define OPTION_VAL_500_SHADPS4_VOLUME_BE NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_BE "20 %"
+#define OPTION_VAL_30_SHADPS4_VOLUME_BE "30 %"
+#define OPTION_VAL_40_BE "40 %"
+#define OPTION_VAL_50_BE "50 %"
+#define OPTION_VAL_60_SHADPS4_VOLUME_BE "60 %"
+#define OPTION_VAL_70_BE "70 %"
+#define OPTION_VAL_80_BE "80 %"
+#define OPTION_VAL_90_SHADPS4_VOLUME_BE "90 %"
+#define OPTION_VAL_100_BE "100 %"
+#define OPTION_VAL_125_SHADPS4_VOLUME_BE "125 %"
+#define OPTION_VAL_150_BE "150 %"
+#define OPTION_VAL_200_BE "200 %"
+#define OPTION_VAL_300_BE "300 %"
+#define OPTION_VAL_400_BE "400 %"
+#define OPTION_VAL_500_SHADPS4_VOLUME_BE "500 %"
 #define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_BE NULL
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_BE NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_BE NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_BE NULL
 #define OPTION_VAL_LEFT_BE NULL
 #define OPTION_VAL_RIGHT_BE NULL
-#define OPTION_VAL_TOP_BE NULL
-#define OPTION_VAL_BOTTOM_BE NULL
+#define OPTION_VAL_TOP_BE "Верх"
+#define OPTION_VAL_BOTTOM_BE "Унізе"
 #define SHADPS4_TROPHY_DURATION_LABEL_BE NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_BE NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_BE NULL
@@ -1580,6 +1774,20 @@ struct retro_core_option_v2_definition option_defs_be[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_BE,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_BE,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_BE },
+            { "install", OPTION_VAL_INSTALL_BE },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_BE,
         NULL,
@@ -1610,20 +1818,26 @@ struct retro_core_option_v2_definition option_defs_be[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_BE,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_BE,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_BE,
+        SHADPS4_GAME_RESOLUTION_INFO_0_BE,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_BE },
+            { "320x180",   OPTION_VAL_320X180_BE },
+            { "480x270",   OPTION_VAL_480X270_BE },
+            { "640x360",   OPTION_VAL_640X360_BE },
+            { "800x450",   OPTION_VAL_800X450_BE },
+            { "960x540",   OPTION_VAL_960X540_BE },
             { "1280x720",  OPTION_VAL_1280X720_BE },
             { "1920x1080", OPTION_VAL_1920X1080_BE },
             { "2560x1440", OPTION_VAL_2560X1440_BE },
             { "3840x2160", OPTION_VAL_3840X2160_BE },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -1727,6 +1941,59 @@ struct retro_core_option_v2_definition option_defs_be[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_BE,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_BE,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_BE,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_BE,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_BE,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_BE,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_BE,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_BE,
         NULL,
         "video",
         {
@@ -1894,58 +2161,766 @@ struct retro_core_options_v2 options_be = {
    option_defs_be
 };
 
+/* RETRO_LANGUAGE_BG */
+
+#define CATEGORY_SYSTEM_LABEL_BG NULL
+#define CATEGORY_SYSTEM_INFO_0_BG NULL
+#define CATEGORY_VIDEO_LABEL_BG "Видео"
+#define CATEGORY_VIDEO_INFO_0_BG NULL
+#define CATEGORY_AUDIO_LABEL_BG "Звук"
+#define CATEGORY_AUDIO_INFO_0_BG NULL
+#define CATEGORY_TROPHIES_LABEL_BG NULL
+#define CATEGORY_TROPHIES_INFO_0_BG NULL
+#define CATEGORY_LOGGING_LABEL_BG NULL
+#define CATEGORY_LOGGING_INFO_0_BG NULL
+#define SHADPS4_NEO_MODE_LABEL_BG NULL
+#define SHADPS4_NEO_MODE_INFO_0_BG NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_BG NULL
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_BG NULL
+#define OPTION_VAL_1_BG NULL
+#define OPTION_VAL_18_BG NULL
+#define OPTION_VAL_21_BG NULL
+#define OPTION_VAL_23_BG NULL
+#define OPTION_VAL_14_BG NULL
+#define OPTION_VAL_6_BG NULL
+#define OPTION_VAL_12_BG NULL
+#define OPTION_VAL_22_BG NULL
+#define OPTION_VAL_2_BG NULL
+#define OPTION_VAL_4_BG NULL
+#define OPTION_VAL_25_BG NULL
+#define OPTION_VAL_24_BG NULL
+#define OPTION_VAL_29_BG NULL
+#define OPTION_VAL_5_BG NULL
+#define OPTION_VAL_0_BG NULL
+#define OPTION_VAL_9_BG NULL
+#define OPTION_VAL_15_BG NULL
+#define OPTION_VAL_16_BG NULL
+#define OPTION_VAL_17_BG NULL
+#define OPTION_VAL_7_BG NULL
+#define OPTION_VAL_26_BG NULL
+#define OPTION_VAL_8_BG NULL
+#define OPTION_VAL_11_BG NULL
+#define OPTION_VAL_20_BG NULL
+#define OPTION_VAL_3_BG NULL
+#define OPTION_VAL_13_BG NULL
+#define OPTION_VAL_27_BG NULL
+#define OPTION_VAL_10_BG NULL
+#define OPTION_VAL_19_BG NULL
+#define OPTION_VAL_30_BG NULL
+#define OPTION_VAL_28_BG NULL
+#define SHADPS4_DEV_KIT_LABEL_BG NULL
+#define SHADPS4_DEV_KIT_INFO_0_BG NULL
+#define SHADPS4_EXTRA_MEMORY_LABEL_BG NULL
+#define SHADPS4_EXTRA_MEMORY_INFO_0_BG NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_BG NULL
+#define OPTION_VAL_512_BG NULL
+#define OPTION_VAL_1024_BG NULL
+#define OPTION_VAL_2048_BG NULL
+#define OPTION_VAL_3072_BG NULL
+#define OPTION_VAL_4096_BG NULL
+#define OPTION_VAL_6144_BG NULL
+#define OPTION_VAL_8192_BG NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_BG NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_BG NULL
+#define OPTION_VAL_CROSS_BG NULL
+#define OPTION_VAL_CIRCLE_BG NULL
+#define SHADPS4_NETWORK_LABEL_BG NULL
+#define SHADPS4_NETWORK_INFO_0_BG NULL
+#define SHADPS4_PKG_CONTENT_LABEL_BG NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_BG NULL
+#define OPTION_VAL_RUN_BG NULL
+#define OPTION_VAL_INSTALL_BG NULL
+#define SHADPS4_CONTROLLERS_LABEL_BG NULL
+#define SHADPS4_CONTROLLERS_INFO_0_BG NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_BG NULL
+#define SHADPS4_SHOW_SPLASH_INFO_0_BG NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_BG NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_BG NULL
+#define OPTION_VAL_DEFAULT_BG NULL
+#define OPTION_VAL_320X180_BG NULL
+#define OPTION_VAL_480X270_BG NULL
+#define OPTION_VAL_640X360_BG NULL
+#define OPTION_VAL_800X450_BG NULL
+#define OPTION_VAL_960X540_BG NULL
+#define OPTION_VAL_1280X720_BG NULL
+#define OPTION_VAL_1920X1080_BG NULL
+#define OPTION_VAL_2560X1440_BG NULL
+#define OPTION_VAL_3840X2160_BG NULL
+#define SHADPS4_FSR_LABEL_BG NULL
+#define SHADPS4_FSR_INFO_0_BG NULL
+#define SHADPS4_RCAS_LABEL_BG NULL
+#define SHADPS4_RCAS_INFO_0_BG NULL
+#define SHADPS4_RCAS_ATTENUATION_LABEL_BG NULL
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_BG NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_BG NULL
+#define OPTION_VAL_125_BG NULL
+#define OPTION_VAL_250_BG NULL
+#define OPTION_VAL_375_BG NULL
+#define OPTION_VAL_500_BG NULL
+#define OPTION_VAL_750_BG NULL
+#define OPTION_VAL_1000_BG NULL
+#define OPTION_VAL_1500_BG NULL
+#define OPTION_VAL_2000_BG NULL
+#define OPTION_VAL_3000_BG NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_BG NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_BG NULL
+#define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_BG NULL
+#define OPTION_VAL_60_BG NULL
+#define OPTION_VAL_90_BG NULL
+#define OPTION_VAL_120_BG NULL
+#define OPTION_VAL_144_BG NULL
+#define OPTION_VAL_240_BG NULL
+#define SHADPS4_READBACKS_LABEL_BG NULL
+#define SHADPS4_READBACKS_INFO_0_BG NULL
+#define OPTION_VAL_RELAXED_BG NULL
+#define OPTION_VAL_PRECISE_BG NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_BG NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_BG NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_BG NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_BG NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_BG NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_BG NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_BG NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_BG NULL
+#define SHADPS4_GPU_FRAMES_LABEL_BG NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_BG NULL
+#define SHADPS4_SHADER_CACHE_LABEL_BG NULL
+#define SHADPS4_SHADER_CACHE_INFO_0_BG NULL
+#define SHADPS4_SHOW_FPS_LABEL_BG NULL
+#define SHADPS4_SHOW_FPS_INFO_0_BG NULL
+#define SHADPS4_VOLUME_LABEL_BG NULL
+#define SHADPS4_VOLUME_INFO_0_BG NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_BG NULL
+#define OPTION_VAL_10_SHADPS4_VOLUME_BG NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_BG NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_BG NULL
+#define OPTION_VAL_40_BG NULL
+#define OPTION_VAL_50_BG NULL
+#define OPTION_VAL_60_SHADPS4_VOLUME_BG NULL
+#define OPTION_VAL_70_BG NULL
+#define OPTION_VAL_80_BG NULL
+#define OPTION_VAL_90_SHADPS4_VOLUME_BG NULL
+#define OPTION_VAL_100_BG NULL
+#define OPTION_VAL_125_SHADPS4_VOLUME_BG NULL
+#define OPTION_VAL_150_BG NULL
+#define OPTION_VAL_200_BG NULL
+#define OPTION_VAL_300_BG NULL
+#define OPTION_VAL_400_BG NULL
+#define OPTION_VAL_500_SHADPS4_VOLUME_BG NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_BG NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_BG NULL
+#define SHADPS4_TROPHY_POSITION_LABEL_BG NULL
+#define SHADPS4_TROPHY_POSITION_INFO_0_BG NULL
+#define OPTION_VAL_LEFT_BG NULL
+#define OPTION_VAL_RIGHT_BG NULL
+#define OPTION_VAL_TOP_BG NULL
+#define OPTION_VAL_BOTTOM_BG NULL
+#define SHADPS4_TROPHY_DURATION_LABEL_BG NULL
+#define SHADPS4_TROPHY_DURATION_INFO_0_BG NULL
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_BG NULL
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_BG NULL
+#define SHADPS4_LOG_INFO_0_BG NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_BG NULL
+#define SHADPS4_LOG_SEPARATE_INFO_0_BG NULL
+#define SHADPS4_LOG_SYNC_LABEL_BG NULL
+#define SHADPS4_LOG_SYNC_INFO_0_BG NULL
+
+struct retro_core_option_v2_category option_cats_bg[] = {
+    {
+        "system",
+        CATEGORY_SYSTEM_LABEL_BG,
+        CATEGORY_SYSTEM_INFO_0_BG
+    },
+    {
+        "video",
+        CATEGORY_VIDEO_LABEL_BG,
+        CATEGORY_VIDEO_INFO_0_BG
+    },
+    {
+        "audio",
+        CATEGORY_AUDIO_LABEL_BG,
+        CATEGORY_AUDIO_INFO_0_BG
+    },
+    {
+        "trophies",
+        CATEGORY_TROPHIES_LABEL_BG,
+        CATEGORY_TROPHIES_INFO_0_BG
+    },
+    {
+        "logging",
+        CATEGORY_LOGGING_LABEL_BG,
+        CATEGORY_LOGGING_INFO_0_BG
+    },
+    { NULL, NULL, NULL },
+};
+struct retro_core_option_v2_definition option_defs_bg[] = {
+    {
+        "shadps4_neo_mode",
+        SHADPS4_NEO_MODE_LABEL_BG,
+        NULL,
+        SHADPS4_NEO_MODE_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_console_language",
+        SHADPS4_CONSOLE_LANGUAGE_LABEL_BG,
+        NULL,
+        SHADPS4_CONSOLE_LANGUAGE_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "1", OPTION_VAL_1_BG },
+            { "18", OPTION_VAL_18_BG },
+            { "21", OPTION_VAL_21_BG },
+            { "23", OPTION_VAL_23_BG },
+            { "14", OPTION_VAL_14_BG },
+            { "6", OPTION_VAL_6_BG },
+            { "12", OPTION_VAL_12_BG },
+            { "22", OPTION_VAL_22_BG },
+            { "2", OPTION_VAL_2_BG },
+            { "4", OPTION_VAL_4_BG },
+            { "25", OPTION_VAL_25_BG },
+            { "24", OPTION_VAL_24_BG },
+            { "29", OPTION_VAL_29_BG },
+            { "5", OPTION_VAL_5_BG },
+            { "0", OPTION_VAL_0_BG },
+            { "9", OPTION_VAL_9_BG },
+            { "15", OPTION_VAL_15_BG },
+            { "16", OPTION_VAL_16_BG },
+            { "17", OPTION_VAL_17_BG },
+            { "7", OPTION_VAL_7_BG },
+            { "26", OPTION_VAL_26_BG },
+            { "8", OPTION_VAL_8_BG },
+            { "11", OPTION_VAL_11_BG },
+            { "20", OPTION_VAL_20_BG },
+            { "3", OPTION_VAL_3_BG },
+            { "13", OPTION_VAL_13_BG },
+            { "27", OPTION_VAL_27_BG },
+            { "10", OPTION_VAL_10_BG },
+            { "19", OPTION_VAL_19_BG },
+            { "30", OPTION_VAL_30_BG },
+            { "28", OPTION_VAL_28_BG },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_dev_kit",
+        SHADPS4_DEV_KIT_LABEL_BG,
+        NULL,
+        SHADPS4_DEV_KIT_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_extra_memory",
+        SHADPS4_EXTRA_MEMORY_LABEL_BG,
+        NULL,
+        SHADPS4_EXTRA_MEMORY_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_BG },
+            { "512", OPTION_VAL_512_BG },
+            { "1024", OPTION_VAL_1024_BG },
+            { "2048", OPTION_VAL_2048_BG },
+            { "3072", OPTION_VAL_3072_BG },
+            { "4096", OPTION_VAL_4096_BG },
+            { "6144", OPTION_VAL_6144_BG },
+            { "8192", OPTION_VAL_8192_BG },
+            { NULL, NULL },
+        },
+        "0"
+    },
+    {
+        "shadps4_confirm_button",
+        SHADPS4_CONFIRM_BUTTON_LABEL_BG,
+        NULL,
+        SHADPS4_CONFIRM_BUTTON_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "cross",  OPTION_VAL_CROSS_BG },
+            { "circle", OPTION_VAL_CIRCLE_BG },
+            { NULL, NULL },
+        },
+        "cross"
+    },
+    {
+        "shadps4_network",
+        SHADPS4_NETWORK_LABEL_BG,
+        NULL,
+        SHADPS4_NETWORK_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_BG,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_BG },
+            { "install", OPTION_VAL_INSTALL_BG },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
+        "shadps4_controllers",
+        SHADPS4_CONTROLLERS_LABEL_BG,
+        NULL,
+        SHADPS4_CONTROLLERS_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "1", NULL },
+            { "2", NULL },
+            { "3", NULL },
+            { "4", NULL },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_show_splash",
+        SHADPS4_SHOW_SPLASH_LABEL_BG,
+        NULL,
+        SHADPS4_SHOW_SPLASH_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_BG,
+        NULL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "default",   OPTION_VAL_DEFAULT_BG },
+            { "320x180",   OPTION_VAL_320X180_BG },
+            { "480x270",   OPTION_VAL_480X270_BG },
+            { "640x360",   OPTION_VAL_640X360_BG },
+            { "800x450",   OPTION_VAL_800X450_BG },
+            { "960x540",   OPTION_VAL_960X540_BG },
+            { "1280x720",  OPTION_VAL_1280X720_BG },
+            { "1920x1080", OPTION_VAL_1920X1080_BG },
+            { "2560x1440", OPTION_VAL_2560X1440_BG },
+            { "3840x2160", OPTION_VAL_3840X2160_BG },
+            { NULL, NULL },
+        },
+        "default"
+    },
+    {
+        "shadps4_fsr",
+        SHADPS4_FSR_LABEL_BG,
+        NULL,
+        SHADPS4_FSR_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_rcas",
+        SHADPS4_RCAS_LABEL_BG,
+        NULL,
+        SHADPS4_RCAS_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "enabled",  NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_rcas_attenuation",
+        SHADPS4_RCAS_ATTENUATION_LABEL_BG,
+        NULL,
+        SHADPS4_RCAS_ATTENUATION_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_BG },
+            { "125", OPTION_VAL_125_BG },
+            { "250", OPTION_VAL_250_BG },
+            { "375", OPTION_VAL_375_BG },
+            { "500", OPTION_VAL_500_BG },
+            { "750", OPTION_VAL_750_BG },
+            { "1000", OPTION_VAL_1000_BG },
+            { "1500", OPTION_VAL_1500_BG },
+            { "2000", OPTION_VAL_2000_BG },
+            { "3000", OPTION_VAL_3000_BG },
+            { NULL, NULL },
+        },
+        "250"
+    },
+    {
+        "shadps4_vblank_frequency",
+        SHADPS4_VBLANK_FREQUENCY_LABEL_BG,
+        NULL,
+        SHADPS4_VBLANK_FREQUENCY_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "30",  OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_BG },
+            { "60",  OPTION_VAL_60_BG },
+            { "90",  OPTION_VAL_90_BG },
+            { "120", OPTION_VAL_120_BG },
+            { "144", OPTION_VAL_144_BG },
+            { "240", OPTION_VAL_240_BG },
+            { NULL, NULL },
+        },
+        "60"
+    },
+    {
+        "shadps4_readbacks",
+        SHADPS4_READBACKS_LABEL_BG,
+        NULL,
+        SHADPS4_READBACKS_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "relaxed",  OPTION_VAL_RELAXED_BG },
+            { "precise",  OPTION_VAL_PRECISE_BG },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_direct_memory_access",
+        SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_BG,
+        NULL,
+        SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_readback_linear_images",
+        SHADPS4_READBACK_LINEAR_IMAGES_LABEL_BG,
+        NULL,
+        SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_BG,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_BG,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_BG,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_BG,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_shader_cache",
+        SHADPS4_SHADER_CACHE_LABEL_BG,
+        NULL,
+        SHADPS4_SHADER_CACHE_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_show_fps",
+        SHADPS4_SHOW_FPS_LABEL_BG,
+        NULL,
+        SHADPS4_SHOW_FPS_INFO_0_BG,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_volume",
+        SHADPS4_VOLUME_LABEL_BG,
+        NULL,
+        SHADPS4_VOLUME_INFO_0_BG,
+        NULL,
+        "audio",
+        {
+            { "0",   OPTION_VAL_0_SHADPS4_VOLUME_BG },
+            { "10",  OPTION_VAL_10_SHADPS4_VOLUME_BG },
+            { "20",  OPTION_VAL_20_SHADPS4_VOLUME_BG },
+            { "30",  OPTION_VAL_30_SHADPS4_VOLUME_BG },
+            { "40",  OPTION_VAL_40_BG },
+            { "50",  OPTION_VAL_50_BG },
+            { "60",  OPTION_VAL_60_SHADPS4_VOLUME_BG },
+            { "70",  OPTION_VAL_70_BG },
+            { "80",  OPTION_VAL_80_BG },
+            { "90",  OPTION_VAL_90_SHADPS4_VOLUME_BG },
+            { "100", OPTION_VAL_100_BG },
+            { "125", OPTION_VAL_125_SHADPS4_VOLUME_BG },
+            { "150", OPTION_VAL_150_BG },
+            { "200", OPTION_VAL_200_BG },
+            { "300", OPTION_VAL_300_BG },
+            { "400", OPTION_VAL_400_BG },
+            { "500", OPTION_VAL_500_SHADPS4_VOLUME_BG },
+            { NULL, NULL },
+        },
+        "100"
+    },
+    {
+        "shadps4_trophy_notifications",
+        SHADPS4_TROPHY_NOTIFICATIONS_LABEL_BG,
+        NULL,
+        SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_BG,
+        NULL,
+        "trophies",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_trophy_position",
+        SHADPS4_TROPHY_POSITION_LABEL_BG,
+        NULL,
+        SHADPS4_TROPHY_POSITION_INFO_0_BG,
+        NULL,
+        "trophies",
+        {
+            { "left", OPTION_VAL_LEFT_BG },
+            { "right", OPTION_VAL_RIGHT_BG },
+            { "top", OPTION_VAL_TOP_BG },
+            { "bottom", OPTION_VAL_BOTTOM_BG },
+            { NULL, NULL },
+        },
+        "right"
+    },
+    {
+        "shadps4_trophy_duration",
+        SHADPS4_TROPHY_DURATION_LABEL_BG,
+        NULL,
+        SHADPS4_TROPHY_DURATION_INFO_0_BG,
+        NULL,
+        "trophies",
+        {
+            { "1", OPTION_VAL_1_SHADPS4_TROPHY_DURATION_BG },
+            { "2", OPTION_VAL_2_SHADPS4_TROPHY_DURATION_BG },
+            { "3", OPTION_VAL_3_SHADPS4_TROPHY_DURATION_BG },
+            { "4", OPTION_VAL_4_SHADPS4_TROPHY_DURATION_BG },
+            { "5", OPTION_VAL_5_SHADPS4_TROPHY_DURATION_BG },
+            { "6", OPTION_VAL_6_SHADPS4_TROPHY_DURATION_BG },
+            { "7", OPTION_VAL_7_SHADPS4_TROPHY_DURATION_BG },
+            { "8", OPTION_VAL_8_SHADPS4_TROPHY_DURATION_BG },
+            { "9", OPTION_VAL_9_SHADPS4_TROPHY_DURATION_BG },
+            { "10", OPTION_VAL_10_SHADPS4_TROPHY_DURATION_BG },
+            { NULL, NULL },
+        },
+        "6"
+    },
+    {
+        "shadps4_log",
+        CATEGORY_LOGGING_LABEL_BG,
+        NULL,
+        SHADPS4_LOG_INFO_0_BG,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_log_separate",
+        SHADPS4_LOG_SEPARATE_LABEL_BG,
+        NULL,
+        SHADPS4_LOG_SEPARATE_INFO_0_BG,
+        NULL,
+        "logging",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_log_sync",
+        SHADPS4_LOG_SYNC_LABEL_BG,
+        NULL,
+        SHADPS4_LOG_SYNC_INFO_0_BG,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    { NULL, NULL, NULL, NULL, NULL, NULL, { { NULL, NULL } }, NULL },
+};
+struct retro_core_options_v2 options_bg = {
+   option_cats_bg,
+   option_defs_bg
+};
+
 /* RETRO_LANGUAGE_CA */
 
-#define CATEGORY_SYSTEM_LABEL_CA NULL
+#define CATEGORY_SYSTEM_LABEL_CA "Sistema"
 #define CATEGORY_SYSTEM_INFO_0_CA NULL
-#define CATEGORY_VIDEO_LABEL_CA NULL
+#define CATEGORY_VIDEO_LABEL_CA "Vídeo"
 #define CATEGORY_VIDEO_INFO_0_CA NULL
-#define CATEGORY_AUDIO_LABEL_CA NULL
+#define CATEGORY_AUDIO_LABEL_CA "Àudio"
 #define CATEGORY_AUDIO_INFO_0_CA NULL
-#define CATEGORY_TROPHIES_LABEL_CA NULL
+#define CATEGORY_TROPHIES_LABEL_CA "Trofeus"
 #define CATEGORY_TROPHIES_INFO_0_CA NULL
-#define CATEGORY_LOGGING_LABEL_CA NULL
+#define CATEGORY_LOGGING_LABEL_CA "Registres"
 #define CATEGORY_LOGGING_INFO_0_CA NULL
 #define SHADPS4_NEO_MODE_LABEL_CA NULL
 #define SHADPS4_NEO_MODE_INFO_0_CA NULL
 #define SHADPS4_CONSOLE_LANGUAGE_LABEL_CA NULL
 #define SHADPS4_CONSOLE_LANGUAGE_INFO_0_CA NULL
-#define OPTION_VAL_1_CA NULL
-#define OPTION_VAL_18_CA NULL
+#define OPTION_VAL_1_CA "Anglès (Estats Units)"
+#define OPTION_VAL_18_CA "Anglès (Regne Unit)"
 #define OPTION_VAL_21_CA NULL
 #define OPTION_VAL_23_CA NULL
-#define OPTION_VAL_14_CA NULL
-#define OPTION_VAL_6_CA NULL
-#define OPTION_VAL_12_CA NULL
+#define OPTION_VAL_14_CA "Danès"
+#define OPTION_VAL_6_CA "Neerlandès"
+#define OPTION_VAL_12_CA "Finès"
 #define OPTION_VAL_22_CA NULL
 #define OPTION_VAL_2_CA NULL
-#define OPTION_VAL_4_CA NULL
+#define OPTION_VAL_4_CA "Alemany"
 #define OPTION_VAL_25_CA NULL
 #define OPTION_VAL_24_CA NULL
 #define OPTION_VAL_29_CA NULL
-#define OPTION_VAL_5_CA NULL
-#define OPTION_VAL_0_CA NULL
-#define OPTION_VAL_9_CA NULL
+#define OPTION_VAL_5_CA "Italià"
+#define OPTION_VAL_0_CA "Japonès"
+#define OPTION_VAL_9_CA "Coreà"
 #define OPTION_VAL_15_CA NULL
-#define OPTION_VAL_16_CA NULL
-#define OPTION_VAL_17_CA NULL
-#define OPTION_VAL_7_CA NULL
+#define OPTION_VAL_16_CA "Polonès"
+#define OPTION_VAL_17_CA "Portuguès (Brasil)"
+#define OPTION_VAL_7_CA "Portuguès (Portugal)"
 #define OPTION_VAL_26_CA NULL
-#define OPTION_VAL_8_CA NULL
-#define OPTION_VAL_11_CA NULL
+#define OPTION_VAL_8_CA "Rus"
+#define OPTION_VAL_11_CA "Xinès simplificat"
 #define OPTION_VAL_20_CA NULL
 #define OPTION_VAL_3_CA NULL
-#define OPTION_VAL_13_CA NULL
+#define OPTION_VAL_13_CA "Suec"
 #define OPTION_VAL_27_CA NULL
-#define OPTION_VAL_10_CA NULL
-#define OPTION_VAL_19_CA NULL
+#define OPTION_VAL_10_CA "Xinès tradicional"
+#define OPTION_VAL_19_CA "Turc"
 #define OPTION_VAL_30_CA NULL
 #define OPTION_VAL_28_CA NULL
 #define SHADPS4_DEV_KIT_LABEL_CA NULL
 #define SHADPS4_DEV_KIT_INFO_0_CA NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_CA NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_CA NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CA NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CA "Cap"
 #define OPTION_VAL_512_CA NULL
 #define OPTION_VAL_1024_CA NULL
 #define OPTION_VAL_2048_CA NULL
@@ -1953,18 +2928,28 @@ struct retro_core_options_v2 options_be = {
 #define OPTION_VAL_4096_CA NULL
 #define OPTION_VAL_6144_CA NULL
 #define OPTION_VAL_8192_CA NULL
-#define SHADPS4_CONFIRM_BUTTON_LABEL_CA NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_CA "Botó de confirmació"
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_CA NULL
-#define OPTION_VAL_CROSS_CA NULL
-#define OPTION_VAL_CIRCLE_CA NULL
+#define OPTION_VAL_CROSS_CA "Creu"
+#define OPTION_VAL_CIRCLE_CA "Cercle"
 #define SHADPS4_NETWORK_LABEL_CA NULL
 #define SHADPS4_NETWORK_INFO_0_CA NULL
-#define SHADPS4_CONTROLLERS_LABEL_CA NULL
+#define SHADPS4_PKG_CONTENT_LABEL_CA NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_CA NULL
+#define OPTION_VAL_RUN_CA NULL
+#define OPTION_VAL_INSTALL_CA NULL
+#define SHADPS4_CONTROLLERS_LABEL_CA "Controladors"
 #define SHADPS4_CONTROLLERS_INFO_0_CA NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_CA NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_CA NULL
-#define SHADPS4_RESOLUTION_LABEL_CA NULL
-#define SHADPS4_RESOLUTION_INFO_0_CA NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_CA "Resolució"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_CA NULL
+#define OPTION_VAL_DEFAULT_CA NULL
+#define OPTION_VAL_320X180_CA NULL
+#define OPTION_VAL_480X270_CA NULL
+#define OPTION_VAL_640X360_CA NULL
+#define OPTION_VAL_800X450_CA NULL
+#define OPTION_VAL_960X540_CA NULL
 #define OPTION_VAL_1280X720_CA NULL
 #define OPTION_VAL_1920X1080_CA NULL
 #define OPTION_VAL_2560X1440_CA NULL
@@ -1976,16 +2961,16 @@ struct retro_core_options_v2 options_be = {
 #define SHADPS4_RCAS_ATTENUATION_LABEL_CA NULL
 #define SHADPS4_RCAS_ATTENUATION_INFO_0_CA NULL
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_CA NULL
-#define OPTION_VAL_125_CA NULL
-#define OPTION_VAL_250_CA NULL
-#define OPTION_VAL_375_CA NULL
-#define OPTION_VAL_500_CA NULL
-#define OPTION_VAL_750_CA NULL
-#define OPTION_VAL_1000_CA NULL
+#define OPTION_VAL_125_CA "0,125"
+#define OPTION_VAL_250_CA "0,250"
+#define OPTION_VAL_375_CA "0,375"
+#define OPTION_VAL_500_CA "0,500"
+#define OPTION_VAL_750_CA "0,750"
+#define OPTION_VAL_1000_CA "1,000"
 #define OPTION_VAL_1500_CA NULL
 #define OPTION_VAL_2000_CA NULL
 #define OPTION_VAL_3000_CA NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_CA NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_CA "Freqüència de VBLANK"
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_CA NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_CA NULL
 #define OPTION_VAL_60_CA NULL
@@ -1995,17 +2980,23 @@ struct retro_core_options_v2 options_be = {
 #define OPTION_VAL_240_CA NULL
 #define SHADPS4_READBACKS_LABEL_CA NULL
 #define SHADPS4_READBACKS_INFO_0_CA NULL
-#define OPTION_VAL_RELAXED_CA NULL
+#define OPTION_VAL_RELAXED_CA "Relaxat"
 #define OPTION_VAL_PRECISE_CA NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_CA NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_CA NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CA NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CA NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_CA NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_CA NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_CA NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_CA NULL
+#define SHADPS4_GPU_FRAMES_LABEL_CA NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_CA NULL
 #define SHADPS4_SHADER_CACHE_LABEL_CA NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_CA NULL
 #define SHADPS4_SHOW_FPS_LABEL_CA NULL
 #define SHADPS4_SHOW_FPS_INFO_0_CA NULL
-#define SHADPS4_VOLUME_LABEL_CA NULL
+#define SHADPS4_VOLUME_LABEL_CA "Volum"
 #define SHADPS4_VOLUME_INFO_0_CA NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_CA NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_CA NULL
@@ -2028,10 +3019,10 @@ struct retro_core_options_v2 options_be = {
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_CA NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_CA NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_CA NULL
-#define OPTION_VAL_LEFT_CA NULL
-#define OPTION_VAL_RIGHT_CA NULL
-#define OPTION_VAL_TOP_CA NULL
-#define OPTION_VAL_BOTTOM_CA NULL
+#define OPTION_VAL_LEFT_CA "Esquerra"
+#define OPTION_VAL_RIGHT_CA "Dreta"
+#define OPTION_VAL_TOP_CA "A dalt"
+#define OPTION_VAL_BOTTOM_CA "Part inferior"
 #define SHADPS4_TROPHY_DURATION_LABEL_CA NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_CA NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_CA NULL
@@ -2199,6 +3190,20 @@ struct retro_core_option_v2_definition option_defs_ca[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_CA,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_CA,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_CA },
+            { "install", OPTION_VAL_INSTALL_CA },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_CA,
         NULL,
@@ -2229,20 +3234,26 @@ struct retro_core_option_v2_definition option_defs_ca[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_CA,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_CA,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_CA,
+        SHADPS4_GAME_RESOLUTION_INFO_0_CA,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_CA },
+            { "320x180",   OPTION_VAL_320X180_CA },
+            { "480x270",   OPTION_VAL_480X270_CA },
+            { "640x360",   OPTION_VAL_640X360_CA },
+            { "800x450",   OPTION_VAL_800X450_CA },
+            { "960x540",   OPTION_VAL_960X540_CA },
             { "1280x720",  OPTION_VAL_1280X720_CA },
             { "1920x1080", OPTION_VAL_1920X1080_CA },
             { "2560x1440", OPTION_VAL_2560X1440_CA },
             { "3840x2160", OPTION_VAL_3840X2160_CA },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -2346,6 +3357,59 @@ struct retro_core_option_v2_definition option_defs_ca[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CA,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_CA,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_CA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_CA,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_CA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_CA,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_CA,
         NULL,
         "video",
         {
@@ -2515,56 +3579,56 @@ struct retro_core_options_v2 options_ca = {
 
 /* RETRO_LANGUAGE_CHS */
 
-#define CATEGORY_SYSTEM_LABEL_CHS NULL
+#define CATEGORY_SYSTEM_LABEL_CHS "系统"
 #define CATEGORY_SYSTEM_INFO_0_CHS NULL
-#define CATEGORY_VIDEO_LABEL_CHS NULL
+#define CATEGORY_VIDEO_LABEL_CHS "视频"
 #define CATEGORY_VIDEO_INFO_0_CHS NULL
-#define CATEGORY_AUDIO_LABEL_CHS NULL
+#define CATEGORY_AUDIO_LABEL_CHS "音频"
 #define CATEGORY_AUDIO_INFO_0_CHS NULL
-#define CATEGORY_TROPHIES_LABEL_CHS NULL
+#define CATEGORY_TROPHIES_LABEL_CHS "奖杯"
 #define CATEGORY_TROPHIES_INFO_0_CHS NULL
-#define CATEGORY_LOGGING_LABEL_CHS NULL
+#define CATEGORY_LOGGING_LABEL_CHS "日志"
 #define CATEGORY_LOGGING_INFO_0_CHS NULL
 #define SHADPS4_NEO_MODE_LABEL_CHS NULL
 #define SHADPS4_NEO_MODE_INFO_0_CHS NULL
 #define SHADPS4_CONSOLE_LANGUAGE_LABEL_CHS NULL
 #define SHADPS4_CONSOLE_LANGUAGE_INFO_0_CHS NULL
-#define OPTION_VAL_1_CHS NULL
-#define OPTION_VAL_18_CHS NULL
+#define OPTION_VAL_1_CHS "英语 (美国)"
+#define OPTION_VAL_18_CHS "英语 (英国)"
 #define OPTION_VAL_21_CHS NULL
 #define OPTION_VAL_23_CHS NULL
-#define OPTION_VAL_14_CHS NULL
-#define OPTION_VAL_6_CHS NULL
-#define OPTION_VAL_12_CHS NULL
+#define OPTION_VAL_14_CHS "丹麦文"
+#define OPTION_VAL_6_CHS "荷兰语"
+#define OPTION_VAL_12_CHS "芬兰语"
 #define OPTION_VAL_22_CHS NULL
 #define OPTION_VAL_2_CHS NULL
-#define OPTION_VAL_4_CHS NULL
+#define OPTION_VAL_4_CHS "德语"
 #define OPTION_VAL_25_CHS NULL
 #define OPTION_VAL_24_CHS NULL
 #define OPTION_VAL_29_CHS NULL
-#define OPTION_VAL_5_CHS NULL
-#define OPTION_VAL_0_CHS NULL
-#define OPTION_VAL_9_CHS NULL
+#define OPTION_VAL_5_CHS "意大利语"
+#define OPTION_VAL_0_CHS "日语"
+#define OPTION_VAL_9_CHS "韩语"
 #define OPTION_VAL_15_CHS NULL
-#define OPTION_VAL_16_CHS NULL
-#define OPTION_VAL_17_CHS NULL
-#define OPTION_VAL_7_CHS NULL
+#define OPTION_VAL_16_CHS "波兰语"
+#define OPTION_VAL_17_CHS "葡萄牙语 (巴西)"
+#define OPTION_VAL_7_CHS "葡萄牙语 (葡萄牙)"
 #define OPTION_VAL_26_CHS NULL
-#define OPTION_VAL_8_CHS NULL
-#define OPTION_VAL_11_CHS NULL
+#define OPTION_VAL_8_CHS "俄语"
+#define OPTION_VAL_11_CHS "简体中文"
 #define OPTION_VAL_20_CHS NULL
 #define OPTION_VAL_3_CHS NULL
-#define OPTION_VAL_13_CHS NULL
+#define OPTION_VAL_13_CHS "瑞典语"
 #define OPTION_VAL_27_CHS NULL
-#define OPTION_VAL_10_CHS NULL
-#define OPTION_VAL_19_CHS NULL
+#define OPTION_VAL_10_CHS "繁体中文"
+#define OPTION_VAL_19_CHS "土耳其语"
 #define OPTION_VAL_30_CHS NULL
 #define OPTION_VAL_28_CHS NULL
 #define SHADPS4_DEV_KIT_LABEL_CHS NULL
 #define SHADPS4_DEV_KIT_INFO_0_CHS NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_CHS NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_CHS NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CHS NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CHS "无"
 #define OPTION_VAL_512_CHS NULL
 #define OPTION_VAL_1024_CHS NULL
 #define OPTION_VAL_2048_CHS NULL
@@ -2572,18 +3636,28 @@ struct retro_core_options_v2 options_ca = {
 #define OPTION_VAL_4096_CHS NULL
 #define OPTION_VAL_6144_CHS NULL
 #define OPTION_VAL_8192_CHS NULL
-#define SHADPS4_CONFIRM_BUTTON_LABEL_CHS NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_CHS "确认按键"
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_CHS NULL
-#define OPTION_VAL_CROSS_CHS NULL
+#define OPTION_VAL_CROSS_CHS "十字准星"
 #define OPTION_VAL_CIRCLE_CHS NULL
 #define SHADPS4_NETWORK_LABEL_CHS NULL
 #define SHADPS4_NETWORK_INFO_0_CHS NULL
-#define SHADPS4_CONTROLLERS_LABEL_CHS NULL
+#define SHADPS4_PKG_CONTENT_LABEL_CHS NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_CHS NULL
+#define OPTION_VAL_RUN_CHS NULL
+#define OPTION_VAL_INSTALL_CHS NULL
+#define SHADPS4_CONTROLLERS_LABEL_CHS "控制器"
 #define SHADPS4_CONTROLLERS_INFO_0_CHS NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_CHS NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_CHS NULL
-#define SHADPS4_RESOLUTION_LABEL_CHS NULL
-#define SHADPS4_RESOLUTION_INFO_0_CHS NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_CHS "分辨率"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_CHS NULL
+#define OPTION_VAL_DEFAULT_CHS NULL
+#define OPTION_VAL_320X180_CHS NULL
+#define OPTION_VAL_480X270_CHS NULL
+#define OPTION_VAL_640X360_CHS NULL
+#define OPTION_VAL_800X450_CHS NULL
+#define OPTION_VAL_960X540_CHS NULL
 #define OPTION_VAL_1280X720_CHS NULL
 #define OPTION_VAL_1920X1080_CHS NULL
 #define OPTION_VAL_2560X1440_CHS NULL
@@ -2604,7 +3678,7 @@ struct retro_core_options_v2 options_ca = {
 #define OPTION_VAL_1500_CHS NULL
 #define OPTION_VAL_2000_CHS NULL
 #define OPTION_VAL_3000_CHS NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_CHS NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_CHS "场消隐频率 (VBlank)"
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_CHS NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_CHS NULL
 #define OPTION_VAL_60_CHS NULL
@@ -2614,17 +3688,23 @@ struct retro_core_options_v2 options_ca = {
 #define OPTION_VAL_240_CHS NULL
 #define SHADPS4_READBACKS_LABEL_CHS NULL
 #define SHADPS4_READBACKS_INFO_0_CHS NULL
-#define OPTION_VAL_RELAXED_CHS NULL
+#define OPTION_VAL_RELAXED_CHS "宽松"
 #define OPTION_VAL_PRECISE_CHS NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_CHS NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_CHS NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CHS NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CHS NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_CHS NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_CHS NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_CHS NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_CHS NULL
+#define SHADPS4_GPU_FRAMES_LABEL_CHS NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_CHS NULL
 #define SHADPS4_SHADER_CACHE_LABEL_CHS NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_CHS NULL
 #define SHADPS4_SHOW_FPS_LABEL_CHS NULL
 #define SHADPS4_SHOW_FPS_INFO_0_CHS NULL
-#define SHADPS4_VOLUME_LABEL_CHS NULL
+#define SHADPS4_VOLUME_LABEL_CHS "音量"
 #define SHADPS4_VOLUME_INFO_0_CHS NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_CHS NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_CHS NULL
@@ -2647,10 +3727,10 @@ struct retro_core_options_v2 options_ca = {
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_CHS NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_CHS NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_CHS NULL
-#define OPTION_VAL_LEFT_CHS NULL
-#define OPTION_VAL_RIGHT_CHS NULL
-#define OPTION_VAL_TOP_CHS NULL
-#define OPTION_VAL_BOTTOM_CHS NULL
+#define OPTION_VAL_LEFT_CHS "左"
+#define OPTION_VAL_RIGHT_CHS "右"
+#define OPTION_VAL_TOP_CHS "顶部"
+#define OPTION_VAL_BOTTOM_CHS "底部"
 #define SHADPS4_TROPHY_DURATION_LABEL_CHS NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_CHS NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_CHS NULL
@@ -2818,6 +3898,20 @@ struct retro_core_option_v2_definition option_defs_chs[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_CHS,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_CHS,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_CHS },
+            { "install", OPTION_VAL_INSTALL_CHS },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_CHS,
         NULL,
@@ -2848,20 +3942,26 @@ struct retro_core_option_v2_definition option_defs_chs[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_CHS,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_CHS,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_CHS,
+        SHADPS4_GAME_RESOLUTION_INFO_0_CHS,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_CHS },
+            { "320x180",   OPTION_VAL_320X180_CHS },
+            { "480x270",   OPTION_VAL_480X270_CHS },
+            { "640x360",   OPTION_VAL_640X360_CHS },
+            { "800x450",   OPTION_VAL_800X450_CHS },
+            { "960x540",   OPTION_VAL_960X540_CHS },
             { "1280x720",  OPTION_VAL_1280X720_CHS },
             { "1920x1080", OPTION_VAL_1920X1080_CHS },
             { "2560x1440", OPTION_VAL_2560X1440_CHS },
             { "3840x2160", OPTION_VAL_3840X2160_CHS },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -2965,6 +4065,59 @@ struct retro_core_option_v2_definition option_defs_chs[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CHS,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CHS,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_CHS,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_CHS,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_CHS,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_CHS,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_CHS,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_CHS,
         NULL,
         "video",
         {
@@ -3134,15 +4287,15 @@ struct retro_core_options_v2 options_chs = {
 
 /* RETRO_LANGUAGE_CHT */
 
-#define CATEGORY_SYSTEM_LABEL_CHT NULL
+#define CATEGORY_SYSTEM_LABEL_CHT "系統"
 #define CATEGORY_SYSTEM_INFO_0_CHT NULL
-#define CATEGORY_VIDEO_LABEL_CHT NULL
+#define CATEGORY_VIDEO_LABEL_CHT "顯示"
 #define CATEGORY_VIDEO_INFO_0_CHT NULL
-#define CATEGORY_AUDIO_LABEL_CHT NULL
+#define CATEGORY_AUDIO_LABEL_CHT "音效"
 #define CATEGORY_AUDIO_INFO_0_CHT NULL
 #define CATEGORY_TROPHIES_LABEL_CHT NULL
 #define CATEGORY_TROPHIES_INFO_0_CHT NULL
-#define CATEGORY_LOGGING_LABEL_CHT NULL
+#define CATEGORY_LOGGING_LABEL_CHT "系統日誌"
 #define CATEGORY_LOGGING_INFO_0_CHT NULL
 #define SHADPS4_NEO_MODE_LABEL_CHT NULL
 #define SHADPS4_NEO_MODE_INFO_0_CHT NULL
@@ -3157,12 +4310,12 @@ struct retro_core_options_v2 options_chs = {
 #define OPTION_VAL_12_CHT NULL
 #define OPTION_VAL_22_CHT NULL
 #define OPTION_VAL_2_CHT NULL
-#define OPTION_VAL_4_CHT NULL
+#define OPTION_VAL_4_CHT "德語"
 #define OPTION_VAL_25_CHT NULL
 #define OPTION_VAL_24_CHT NULL
 #define OPTION_VAL_29_CHT NULL
-#define OPTION_VAL_5_CHT NULL
-#define OPTION_VAL_0_CHT NULL
+#define OPTION_VAL_5_CHT "意大利語"
+#define OPTION_VAL_0_CHT "日語"
 #define OPTION_VAL_9_CHT NULL
 #define OPTION_VAL_15_CHT NULL
 #define OPTION_VAL_16_CHT NULL
@@ -3183,7 +4336,7 @@ struct retro_core_options_v2 options_chs = {
 #define SHADPS4_DEV_KIT_INFO_0_CHT NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_CHT NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_CHT NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CHT NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CHT "無"
 #define OPTION_VAL_512_CHT NULL
 #define OPTION_VAL_1024_CHT NULL
 #define OPTION_VAL_2048_CHT NULL
@@ -3193,16 +4346,26 @@ struct retro_core_options_v2 options_chs = {
 #define OPTION_VAL_8192_CHT NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_CHT NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_CHT NULL
-#define OPTION_VAL_CROSS_CHT NULL
+#define OPTION_VAL_CROSS_CHT "十字"
 #define OPTION_VAL_CIRCLE_CHT NULL
 #define SHADPS4_NETWORK_LABEL_CHT NULL
 #define SHADPS4_NETWORK_INFO_0_CHT NULL
+#define SHADPS4_PKG_CONTENT_LABEL_CHT NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_CHT NULL
+#define OPTION_VAL_RUN_CHT NULL
+#define OPTION_VAL_INSTALL_CHT NULL
 #define SHADPS4_CONTROLLERS_LABEL_CHT NULL
 #define SHADPS4_CONTROLLERS_INFO_0_CHT NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_CHT NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_CHT NULL
-#define SHADPS4_RESOLUTION_LABEL_CHT NULL
-#define SHADPS4_RESOLUTION_INFO_0_CHT NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_CHT NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_CHT NULL
+#define OPTION_VAL_DEFAULT_CHT NULL
+#define OPTION_VAL_320X180_CHT NULL
+#define OPTION_VAL_480X270_CHT NULL
+#define OPTION_VAL_640X360_CHT NULL
+#define OPTION_VAL_800X450_CHT NULL
+#define OPTION_VAL_960X540_CHT NULL
 #define OPTION_VAL_1280X720_CHT NULL
 #define OPTION_VAL_1920X1080_CHT NULL
 #define OPTION_VAL_2560X1440_CHT NULL
@@ -3239,11 +4402,17 @@ struct retro_core_options_v2 options_chs = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_CHT NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CHT NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CHT NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_CHT NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_CHT NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_CHT NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_CHT NULL
+#define SHADPS4_GPU_FRAMES_LABEL_CHT NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_CHT NULL
 #define SHADPS4_SHADER_CACHE_LABEL_CHT NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_CHT NULL
 #define SHADPS4_SHOW_FPS_LABEL_CHT NULL
 #define SHADPS4_SHOW_FPS_INFO_0_CHT NULL
-#define SHADPS4_VOLUME_LABEL_CHT NULL
+#define SHADPS4_VOLUME_LABEL_CHT "音量"
 #define SHADPS4_VOLUME_INFO_0_CHT NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_CHT NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_CHT NULL
@@ -3268,7 +4437,7 @@ struct retro_core_options_v2 options_chs = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_CHT NULL
 #define OPTION_VAL_LEFT_CHT NULL
 #define OPTION_VAL_RIGHT_CHT NULL
-#define OPTION_VAL_TOP_CHT NULL
+#define OPTION_VAL_TOP_CHT "頂端"
 #define OPTION_VAL_BOTTOM_CHT NULL
 #define SHADPS4_TROPHY_DURATION_LABEL_CHT NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_CHT NULL
@@ -3437,6 +4606,20 @@ struct retro_core_option_v2_definition option_defs_cht[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_CHT,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_CHT,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_CHT },
+            { "install", OPTION_VAL_INSTALL_CHT },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_CHT,
         NULL,
@@ -3467,20 +4650,26 @@ struct retro_core_option_v2_definition option_defs_cht[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_CHT,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_CHT,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_CHT,
+        SHADPS4_GAME_RESOLUTION_INFO_0_CHT,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_CHT },
+            { "320x180",   OPTION_VAL_320X180_CHT },
+            { "480x270",   OPTION_VAL_480X270_CHT },
+            { "640x360",   OPTION_VAL_640X360_CHT },
+            { "800x450",   OPTION_VAL_800X450_CHT },
+            { "960x540",   OPTION_VAL_960X540_CHT },
             { "1280x720",  OPTION_VAL_1280X720_CHT },
             { "1920x1080", OPTION_VAL_1920X1080_CHT },
             { "2560x1440", OPTION_VAL_2560X1440_CHT },
             { "3840x2160", OPTION_VAL_3840X2160_CHT },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -3584,6 +4773,59 @@ struct retro_core_option_v2_definition option_defs_cht[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CHT,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CHT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_CHT,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_CHT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_CHT,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_CHT,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_CHT,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_CHT,
         NULL,
         "video",
         {
@@ -3753,15 +4995,15 @@ struct retro_core_options_v2 options_cht = {
 
 /* RETRO_LANGUAGE_CS */
 
-#define CATEGORY_SYSTEM_LABEL_CS NULL
+#define CATEGORY_SYSTEM_LABEL_CS "Systém"
 #define CATEGORY_SYSTEM_INFO_0_CS NULL
 #define CATEGORY_VIDEO_LABEL_CS NULL
 #define CATEGORY_VIDEO_INFO_0_CS NULL
-#define CATEGORY_AUDIO_LABEL_CS NULL
+#define CATEGORY_AUDIO_LABEL_CS "Zvuk"
 #define CATEGORY_AUDIO_INFO_0_CS NULL
 #define CATEGORY_TROPHIES_LABEL_CS NULL
 #define CATEGORY_TROPHIES_INFO_0_CS NULL
-#define CATEGORY_LOGGING_LABEL_CS NULL
+#define CATEGORY_LOGGING_LABEL_CS "Logování"
 #define CATEGORY_LOGGING_INFO_0_CS NULL
 #define SHADPS4_NEO_MODE_LABEL_CS NULL
 #define SHADPS4_NEO_MODE_INFO_0_CS NULL
@@ -3776,12 +5018,12 @@ struct retro_core_options_v2 options_cht = {
 #define OPTION_VAL_12_CS NULL
 #define OPTION_VAL_22_CS NULL
 #define OPTION_VAL_2_CS NULL
-#define OPTION_VAL_4_CS NULL
+#define OPTION_VAL_4_CS "Němčina"
 #define OPTION_VAL_25_CS NULL
 #define OPTION_VAL_24_CS NULL
 #define OPTION_VAL_29_CS NULL
-#define OPTION_VAL_5_CS NULL
-#define OPTION_VAL_0_CS NULL
+#define OPTION_VAL_5_CS "Italský"
+#define OPTION_VAL_0_CS "Japonština"
 #define OPTION_VAL_9_CS NULL
 #define OPTION_VAL_15_CS NULL
 #define OPTION_VAL_16_CS NULL
@@ -3802,7 +5044,7 @@ struct retro_core_options_v2 options_cht = {
 #define SHADPS4_DEV_KIT_INFO_0_CS NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_CS NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_CS NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CS NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CS "Žádné"
 #define OPTION_VAL_512_CS NULL
 #define OPTION_VAL_1024_CS NULL
 #define OPTION_VAL_2048_CS NULL
@@ -3812,16 +5054,26 @@ struct retro_core_options_v2 options_cht = {
 #define OPTION_VAL_8192_CS NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_CS NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_CS NULL
-#define OPTION_VAL_CROSS_CS NULL
+#define OPTION_VAL_CROSS_CS "Kříž"
 #define OPTION_VAL_CIRCLE_CS NULL
 #define SHADPS4_NETWORK_LABEL_CS NULL
 #define SHADPS4_NETWORK_INFO_0_CS NULL
+#define SHADPS4_PKG_CONTENT_LABEL_CS NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_CS NULL
+#define OPTION_VAL_RUN_CS NULL
+#define OPTION_VAL_INSTALL_CS NULL
 #define SHADPS4_CONTROLLERS_LABEL_CS NULL
 #define SHADPS4_CONTROLLERS_INFO_0_CS NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_CS NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_CS NULL
-#define SHADPS4_RESOLUTION_LABEL_CS NULL
-#define SHADPS4_RESOLUTION_INFO_0_CS NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_CS NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_CS NULL
+#define OPTION_VAL_DEFAULT_CS NULL
+#define OPTION_VAL_320X180_CS NULL
+#define OPTION_VAL_480X270_CS NULL
+#define OPTION_VAL_640X360_CS NULL
+#define OPTION_VAL_800X450_CS NULL
+#define OPTION_VAL_960X540_CS NULL
 #define OPTION_VAL_1280X720_CS NULL
 #define OPTION_VAL_1920X1080_CS NULL
 #define OPTION_VAL_2560X1440_CS NULL
@@ -3858,11 +5110,17 @@ struct retro_core_options_v2 options_cht = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_CS NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CS NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CS NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_CS NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_CS NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_CS NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_CS NULL
+#define SHADPS4_GPU_FRAMES_LABEL_CS NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_CS NULL
 #define SHADPS4_SHADER_CACHE_LABEL_CS NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_CS NULL
 #define SHADPS4_SHOW_FPS_LABEL_CS NULL
 #define SHADPS4_SHOW_FPS_INFO_0_CS NULL
-#define SHADPS4_VOLUME_LABEL_CS NULL
+#define SHADPS4_VOLUME_LABEL_CS "Hlasitost"
 #define SHADPS4_VOLUME_INFO_0_CS NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_CS NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_CS NULL
@@ -3887,8 +5145,8 @@ struct retro_core_options_v2 options_cht = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_CS NULL
 #define OPTION_VAL_LEFT_CS NULL
 #define OPTION_VAL_RIGHT_CS NULL
-#define OPTION_VAL_TOP_CS NULL
-#define OPTION_VAL_BOTTOM_CS NULL
+#define OPTION_VAL_TOP_CS "Nahoře"
+#define OPTION_VAL_BOTTOM_CS "Spodní"
 #define SHADPS4_TROPHY_DURATION_LABEL_CS NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_CS NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_CS NULL
@@ -4056,6 +5314,20 @@ struct retro_core_option_v2_definition option_defs_cs[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_CS,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_CS,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_CS },
+            { "install", OPTION_VAL_INSTALL_CS },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_CS,
         NULL,
@@ -4086,20 +5358,26 @@ struct retro_core_option_v2_definition option_defs_cs[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_CS,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_CS,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_CS,
+        SHADPS4_GAME_RESOLUTION_INFO_0_CS,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_CS },
+            { "320x180",   OPTION_VAL_320X180_CS },
+            { "480x270",   OPTION_VAL_480X270_CS },
+            { "640x360",   OPTION_VAL_640X360_CS },
+            { "800x450",   OPTION_VAL_800X450_CS },
+            { "960x540",   OPTION_VAL_960X540_CS },
             { "1280x720",  OPTION_VAL_1280X720_CS },
             { "1920x1080", OPTION_VAL_1920X1080_CS },
             { "2560x1440", OPTION_VAL_2560X1440_CS },
             { "3840x2160", OPTION_VAL_3840X2160_CS },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -4203,6 +5481,59 @@ struct retro_core_option_v2_definition option_defs_cs[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CS,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CS,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_CS,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_CS,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_CS,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_CS,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_CS,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_CS,
         NULL,
         "video",
         {
@@ -4370,6 +5701,1422 @@ struct retro_core_options_v2 options_cs = {
    option_defs_cs
 };
 
+/* RETRO_LANGUAGE_CY */
+
+#define CATEGORY_SYSTEM_LABEL_CY NULL
+#define CATEGORY_SYSTEM_INFO_0_CY NULL
+#define CATEGORY_VIDEO_LABEL_CY NULL
+#define CATEGORY_VIDEO_INFO_0_CY NULL
+#define CATEGORY_AUDIO_LABEL_CY NULL
+#define CATEGORY_AUDIO_INFO_0_CY NULL
+#define CATEGORY_TROPHIES_LABEL_CY NULL
+#define CATEGORY_TROPHIES_INFO_0_CY NULL
+#define CATEGORY_LOGGING_LABEL_CY "Logio"
+#define CATEGORY_LOGGING_INFO_0_CY NULL
+#define SHADPS4_NEO_MODE_LABEL_CY NULL
+#define SHADPS4_NEO_MODE_INFO_0_CY NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_CY NULL
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_CY NULL
+#define OPTION_VAL_1_CY NULL
+#define OPTION_VAL_18_CY NULL
+#define OPTION_VAL_21_CY NULL
+#define OPTION_VAL_23_CY NULL
+#define OPTION_VAL_14_CY NULL
+#define OPTION_VAL_6_CY NULL
+#define OPTION_VAL_12_CY NULL
+#define OPTION_VAL_22_CY NULL
+#define OPTION_VAL_2_CY NULL
+#define OPTION_VAL_4_CY NULL
+#define OPTION_VAL_25_CY NULL
+#define OPTION_VAL_24_CY NULL
+#define OPTION_VAL_29_CY NULL
+#define OPTION_VAL_5_CY NULL
+#define OPTION_VAL_0_CY NULL
+#define OPTION_VAL_9_CY NULL
+#define OPTION_VAL_15_CY NULL
+#define OPTION_VAL_16_CY NULL
+#define OPTION_VAL_17_CY NULL
+#define OPTION_VAL_7_CY NULL
+#define OPTION_VAL_26_CY NULL
+#define OPTION_VAL_8_CY NULL
+#define OPTION_VAL_11_CY NULL
+#define OPTION_VAL_20_CY NULL
+#define OPTION_VAL_3_CY NULL
+#define OPTION_VAL_13_CY NULL
+#define OPTION_VAL_27_CY NULL
+#define OPTION_VAL_10_CY NULL
+#define OPTION_VAL_19_CY NULL
+#define OPTION_VAL_30_CY NULL
+#define OPTION_VAL_28_CY NULL
+#define SHADPS4_DEV_KIT_LABEL_CY NULL
+#define SHADPS4_DEV_KIT_INFO_0_CY NULL
+#define SHADPS4_EXTRA_MEMORY_LABEL_CY NULL
+#define SHADPS4_EXTRA_MEMORY_INFO_0_CY NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CY "Dim"
+#define OPTION_VAL_512_CY NULL
+#define OPTION_VAL_1024_CY NULL
+#define OPTION_VAL_2048_CY NULL
+#define OPTION_VAL_3072_CY NULL
+#define OPTION_VAL_4096_CY NULL
+#define OPTION_VAL_6144_CY NULL
+#define OPTION_VAL_8192_CY NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_CY NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_CY NULL
+#define OPTION_VAL_CROSS_CY NULL
+#define OPTION_VAL_CIRCLE_CY NULL
+#define SHADPS4_NETWORK_LABEL_CY NULL
+#define SHADPS4_NETWORK_INFO_0_CY NULL
+#define SHADPS4_PKG_CONTENT_LABEL_CY NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_CY NULL
+#define OPTION_VAL_RUN_CY NULL
+#define OPTION_VAL_INSTALL_CY NULL
+#define SHADPS4_CONTROLLERS_LABEL_CY NULL
+#define SHADPS4_CONTROLLERS_INFO_0_CY NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_CY NULL
+#define SHADPS4_SHOW_SPLASH_INFO_0_CY NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_CY NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_CY NULL
+#define OPTION_VAL_DEFAULT_CY NULL
+#define OPTION_VAL_320X180_CY NULL
+#define OPTION_VAL_480X270_CY NULL
+#define OPTION_VAL_640X360_CY NULL
+#define OPTION_VAL_800X450_CY NULL
+#define OPTION_VAL_960X540_CY NULL
+#define OPTION_VAL_1280X720_CY NULL
+#define OPTION_VAL_1920X1080_CY NULL
+#define OPTION_VAL_2560X1440_CY NULL
+#define OPTION_VAL_3840X2160_CY NULL
+#define SHADPS4_FSR_LABEL_CY NULL
+#define SHADPS4_FSR_INFO_0_CY NULL
+#define SHADPS4_RCAS_LABEL_CY NULL
+#define SHADPS4_RCAS_INFO_0_CY NULL
+#define SHADPS4_RCAS_ATTENUATION_LABEL_CY NULL
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_CY NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_CY NULL
+#define OPTION_VAL_125_CY NULL
+#define OPTION_VAL_250_CY NULL
+#define OPTION_VAL_375_CY NULL
+#define OPTION_VAL_500_CY NULL
+#define OPTION_VAL_750_CY NULL
+#define OPTION_VAL_1000_CY NULL
+#define OPTION_VAL_1500_CY NULL
+#define OPTION_VAL_2000_CY NULL
+#define OPTION_VAL_3000_CY NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_CY NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_CY NULL
+#define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_CY NULL
+#define OPTION_VAL_60_CY NULL
+#define OPTION_VAL_90_CY NULL
+#define OPTION_VAL_120_CY NULL
+#define OPTION_VAL_144_CY NULL
+#define OPTION_VAL_240_CY NULL
+#define SHADPS4_READBACKS_LABEL_CY NULL
+#define SHADPS4_READBACKS_INFO_0_CY NULL
+#define OPTION_VAL_RELAXED_CY NULL
+#define OPTION_VAL_PRECISE_CY NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_CY NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_CY NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CY NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CY NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_CY NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_CY NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_CY NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_CY NULL
+#define SHADPS4_GPU_FRAMES_LABEL_CY NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_CY NULL
+#define SHADPS4_SHADER_CACHE_LABEL_CY NULL
+#define SHADPS4_SHADER_CACHE_INFO_0_CY NULL
+#define SHADPS4_SHOW_FPS_LABEL_CY NULL
+#define SHADPS4_SHOW_FPS_INFO_0_CY NULL
+#define SHADPS4_VOLUME_LABEL_CY NULL
+#define SHADPS4_VOLUME_INFO_0_CY NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_CY NULL
+#define OPTION_VAL_10_SHADPS4_VOLUME_CY NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_CY NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_CY NULL
+#define OPTION_VAL_40_CY NULL
+#define OPTION_VAL_50_CY NULL
+#define OPTION_VAL_60_SHADPS4_VOLUME_CY NULL
+#define OPTION_VAL_70_CY NULL
+#define OPTION_VAL_80_CY NULL
+#define OPTION_VAL_90_SHADPS4_VOLUME_CY NULL
+#define OPTION_VAL_100_CY NULL
+#define OPTION_VAL_125_SHADPS4_VOLUME_CY NULL
+#define OPTION_VAL_150_CY NULL
+#define OPTION_VAL_200_CY NULL
+#define OPTION_VAL_300_CY NULL
+#define OPTION_VAL_400_CY NULL
+#define OPTION_VAL_500_SHADPS4_VOLUME_CY NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_CY NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_CY NULL
+#define SHADPS4_TROPHY_POSITION_LABEL_CY NULL
+#define SHADPS4_TROPHY_POSITION_INFO_0_CY NULL
+#define OPTION_VAL_LEFT_CY NULL
+#define OPTION_VAL_RIGHT_CY NULL
+#define OPTION_VAL_TOP_CY NULL
+#define OPTION_VAL_BOTTOM_CY NULL
+#define SHADPS4_TROPHY_DURATION_LABEL_CY NULL
+#define SHADPS4_TROPHY_DURATION_INFO_0_CY NULL
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_CY NULL
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_CY NULL
+#define SHADPS4_LOG_INFO_0_CY NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_CY NULL
+#define SHADPS4_LOG_SEPARATE_INFO_0_CY NULL
+#define SHADPS4_LOG_SYNC_LABEL_CY NULL
+#define SHADPS4_LOG_SYNC_INFO_0_CY NULL
+
+struct retro_core_option_v2_category option_cats_cy[] = {
+    {
+        "system",
+        CATEGORY_SYSTEM_LABEL_CY,
+        CATEGORY_SYSTEM_INFO_0_CY
+    },
+    {
+        "video",
+        CATEGORY_VIDEO_LABEL_CY,
+        CATEGORY_VIDEO_INFO_0_CY
+    },
+    {
+        "audio",
+        CATEGORY_AUDIO_LABEL_CY,
+        CATEGORY_AUDIO_INFO_0_CY
+    },
+    {
+        "trophies",
+        CATEGORY_TROPHIES_LABEL_CY,
+        CATEGORY_TROPHIES_INFO_0_CY
+    },
+    {
+        "logging",
+        CATEGORY_LOGGING_LABEL_CY,
+        CATEGORY_LOGGING_INFO_0_CY
+    },
+    { NULL, NULL, NULL },
+};
+struct retro_core_option_v2_definition option_defs_cy[] = {
+    {
+        "shadps4_neo_mode",
+        SHADPS4_NEO_MODE_LABEL_CY,
+        NULL,
+        SHADPS4_NEO_MODE_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_console_language",
+        SHADPS4_CONSOLE_LANGUAGE_LABEL_CY,
+        NULL,
+        SHADPS4_CONSOLE_LANGUAGE_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "1", OPTION_VAL_1_CY },
+            { "18", OPTION_VAL_18_CY },
+            { "21", OPTION_VAL_21_CY },
+            { "23", OPTION_VAL_23_CY },
+            { "14", OPTION_VAL_14_CY },
+            { "6", OPTION_VAL_6_CY },
+            { "12", OPTION_VAL_12_CY },
+            { "22", OPTION_VAL_22_CY },
+            { "2", OPTION_VAL_2_CY },
+            { "4", OPTION_VAL_4_CY },
+            { "25", OPTION_VAL_25_CY },
+            { "24", OPTION_VAL_24_CY },
+            { "29", OPTION_VAL_29_CY },
+            { "5", OPTION_VAL_5_CY },
+            { "0", OPTION_VAL_0_CY },
+            { "9", OPTION_VAL_9_CY },
+            { "15", OPTION_VAL_15_CY },
+            { "16", OPTION_VAL_16_CY },
+            { "17", OPTION_VAL_17_CY },
+            { "7", OPTION_VAL_7_CY },
+            { "26", OPTION_VAL_26_CY },
+            { "8", OPTION_VAL_8_CY },
+            { "11", OPTION_VAL_11_CY },
+            { "20", OPTION_VAL_20_CY },
+            { "3", OPTION_VAL_3_CY },
+            { "13", OPTION_VAL_13_CY },
+            { "27", OPTION_VAL_27_CY },
+            { "10", OPTION_VAL_10_CY },
+            { "19", OPTION_VAL_19_CY },
+            { "30", OPTION_VAL_30_CY },
+            { "28", OPTION_VAL_28_CY },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_dev_kit",
+        SHADPS4_DEV_KIT_LABEL_CY,
+        NULL,
+        SHADPS4_DEV_KIT_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_extra_memory",
+        SHADPS4_EXTRA_MEMORY_LABEL_CY,
+        NULL,
+        SHADPS4_EXTRA_MEMORY_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CY },
+            { "512", OPTION_VAL_512_CY },
+            { "1024", OPTION_VAL_1024_CY },
+            { "2048", OPTION_VAL_2048_CY },
+            { "3072", OPTION_VAL_3072_CY },
+            { "4096", OPTION_VAL_4096_CY },
+            { "6144", OPTION_VAL_6144_CY },
+            { "8192", OPTION_VAL_8192_CY },
+            { NULL, NULL },
+        },
+        "0"
+    },
+    {
+        "shadps4_confirm_button",
+        SHADPS4_CONFIRM_BUTTON_LABEL_CY,
+        NULL,
+        SHADPS4_CONFIRM_BUTTON_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "cross",  OPTION_VAL_CROSS_CY },
+            { "circle", OPTION_VAL_CIRCLE_CY },
+            { NULL, NULL },
+        },
+        "cross"
+    },
+    {
+        "shadps4_network",
+        SHADPS4_NETWORK_LABEL_CY,
+        NULL,
+        SHADPS4_NETWORK_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_CY,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_CY },
+            { "install", OPTION_VAL_INSTALL_CY },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
+        "shadps4_controllers",
+        SHADPS4_CONTROLLERS_LABEL_CY,
+        NULL,
+        SHADPS4_CONTROLLERS_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "1", NULL },
+            { "2", NULL },
+            { "3", NULL },
+            { "4", NULL },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_show_splash",
+        SHADPS4_SHOW_SPLASH_LABEL_CY,
+        NULL,
+        SHADPS4_SHOW_SPLASH_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_CY,
+        NULL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "default",   OPTION_VAL_DEFAULT_CY },
+            { "320x180",   OPTION_VAL_320X180_CY },
+            { "480x270",   OPTION_VAL_480X270_CY },
+            { "640x360",   OPTION_VAL_640X360_CY },
+            { "800x450",   OPTION_VAL_800X450_CY },
+            { "960x540",   OPTION_VAL_960X540_CY },
+            { "1280x720",  OPTION_VAL_1280X720_CY },
+            { "1920x1080", OPTION_VAL_1920X1080_CY },
+            { "2560x1440", OPTION_VAL_2560X1440_CY },
+            { "3840x2160", OPTION_VAL_3840X2160_CY },
+            { NULL, NULL },
+        },
+        "default"
+    },
+    {
+        "shadps4_fsr",
+        SHADPS4_FSR_LABEL_CY,
+        NULL,
+        SHADPS4_FSR_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_rcas",
+        SHADPS4_RCAS_LABEL_CY,
+        NULL,
+        SHADPS4_RCAS_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "enabled",  NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_rcas_attenuation",
+        SHADPS4_RCAS_ATTENUATION_LABEL_CY,
+        NULL,
+        SHADPS4_RCAS_ATTENUATION_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_CY },
+            { "125", OPTION_VAL_125_CY },
+            { "250", OPTION_VAL_250_CY },
+            { "375", OPTION_VAL_375_CY },
+            { "500", OPTION_VAL_500_CY },
+            { "750", OPTION_VAL_750_CY },
+            { "1000", OPTION_VAL_1000_CY },
+            { "1500", OPTION_VAL_1500_CY },
+            { "2000", OPTION_VAL_2000_CY },
+            { "3000", OPTION_VAL_3000_CY },
+            { NULL, NULL },
+        },
+        "250"
+    },
+    {
+        "shadps4_vblank_frequency",
+        SHADPS4_VBLANK_FREQUENCY_LABEL_CY,
+        NULL,
+        SHADPS4_VBLANK_FREQUENCY_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "30",  OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_CY },
+            { "60",  OPTION_VAL_60_CY },
+            { "90",  OPTION_VAL_90_CY },
+            { "120", OPTION_VAL_120_CY },
+            { "144", OPTION_VAL_144_CY },
+            { "240", OPTION_VAL_240_CY },
+            { NULL, NULL },
+        },
+        "60"
+    },
+    {
+        "shadps4_readbacks",
+        SHADPS4_READBACKS_LABEL_CY,
+        NULL,
+        SHADPS4_READBACKS_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "relaxed",  OPTION_VAL_RELAXED_CY },
+            { "precise",  OPTION_VAL_PRECISE_CY },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_direct_memory_access",
+        SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_CY,
+        NULL,
+        SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_readback_linear_images",
+        SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CY,
+        NULL,
+        SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_CY,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_CY,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_CY,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_CY,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_shader_cache",
+        SHADPS4_SHADER_CACHE_LABEL_CY,
+        NULL,
+        SHADPS4_SHADER_CACHE_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_show_fps",
+        SHADPS4_SHOW_FPS_LABEL_CY,
+        NULL,
+        SHADPS4_SHOW_FPS_INFO_0_CY,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_volume",
+        SHADPS4_VOLUME_LABEL_CY,
+        NULL,
+        SHADPS4_VOLUME_INFO_0_CY,
+        NULL,
+        "audio",
+        {
+            { "0",   OPTION_VAL_0_SHADPS4_VOLUME_CY },
+            { "10",  OPTION_VAL_10_SHADPS4_VOLUME_CY },
+            { "20",  OPTION_VAL_20_SHADPS4_VOLUME_CY },
+            { "30",  OPTION_VAL_30_SHADPS4_VOLUME_CY },
+            { "40",  OPTION_VAL_40_CY },
+            { "50",  OPTION_VAL_50_CY },
+            { "60",  OPTION_VAL_60_SHADPS4_VOLUME_CY },
+            { "70",  OPTION_VAL_70_CY },
+            { "80",  OPTION_VAL_80_CY },
+            { "90",  OPTION_VAL_90_SHADPS4_VOLUME_CY },
+            { "100", OPTION_VAL_100_CY },
+            { "125", OPTION_VAL_125_SHADPS4_VOLUME_CY },
+            { "150", OPTION_VAL_150_CY },
+            { "200", OPTION_VAL_200_CY },
+            { "300", OPTION_VAL_300_CY },
+            { "400", OPTION_VAL_400_CY },
+            { "500", OPTION_VAL_500_SHADPS4_VOLUME_CY },
+            { NULL, NULL },
+        },
+        "100"
+    },
+    {
+        "shadps4_trophy_notifications",
+        SHADPS4_TROPHY_NOTIFICATIONS_LABEL_CY,
+        NULL,
+        SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_CY,
+        NULL,
+        "trophies",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_trophy_position",
+        SHADPS4_TROPHY_POSITION_LABEL_CY,
+        NULL,
+        SHADPS4_TROPHY_POSITION_INFO_0_CY,
+        NULL,
+        "trophies",
+        {
+            { "left", OPTION_VAL_LEFT_CY },
+            { "right", OPTION_VAL_RIGHT_CY },
+            { "top", OPTION_VAL_TOP_CY },
+            { "bottom", OPTION_VAL_BOTTOM_CY },
+            { NULL, NULL },
+        },
+        "right"
+    },
+    {
+        "shadps4_trophy_duration",
+        SHADPS4_TROPHY_DURATION_LABEL_CY,
+        NULL,
+        SHADPS4_TROPHY_DURATION_INFO_0_CY,
+        NULL,
+        "trophies",
+        {
+            { "1", OPTION_VAL_1_SHADPS4_TROPHY_DURATION_CY },
+            { "2", OPTION_VAL_2_SHADPS4_TROPHY_DURATION_CY },
+            { "3", OPTION_VAL_3_SHADPS4_TROPHY_DURATION_CY },
+            { "4", OPTION_VAL_4_SHADPS4_TROPHY_DURATION_CY },
+            { "5", OPTION_VAL_5_SHADPS4_TROPHY_DURATION_CY },
+            { "6", OPTION_VAL_6_SHADPS4_TROPHY_DURATION_CY },
+            { "7", OPTION_VAL_7_SHADPS4_TROPHY_DURATION_CY },
+            { "8", OPTION_VAL_8_SHADPS4_TROPHY_DURATION_CY },
+            { "9", OPTION_VAL_9_SHADPS4_TROPHY_DURATION_CY },
+            { "10", OPTION_VAL_10_SHADPS4_TROPHY_DURATION_CY },
+            { NULL, NULL },
+        },
+        "6"
+    },
+    {
+        "shadps4_log",
+        CATEGORY_LOGGING_LABEL_CY,
+        NULL,
+        SHADPS4_LOG_INFO_0_CY,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_log_separate",
+        SHADPS4_LOG_SEPARATE_LABEL_CY,
+        NULL,
+        SHADPS4_LOG_SEPARATE_INFO_0_CY,
+        NULL,
+        "logging",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_log_sync",
+        SHADPS4_LOG_SYNC_LABEL_CY,
+        NULL,
+        SHADPS4_LOG_SYNC_INFO_0_CY,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    { NULL, NULL, NULL, NULL, NULL, NULL, { { NULL, NULL } }, NULL },
+};
+struct retro_core_options_v2 options_cy = {
+   option_cats_cy,
+   option_defs_cy
+};
+
+/* RETRO_LANGUAGE_DA */
+
+#define CATEGORY_SYSTEM_LABEL_DA NULL
+#define CATEGORY_SYSTEM_INFO_0_DA NULL
+#define CATEGORY_VIDEO_LABEL_DA NULL
+#define CATEGORY_VIDEO_INFO_0_DA NULL
+#define CATEGORY_AUDIO_LABEL_DA "Lyd"
+#define CATEGORY_AUDIO_INFO_0_DA NULL
+#define CATEGORY_TROPHIES_LABEL_DA NULL
+#define CATEGORY_TROPHIES_INFO_0_DA NULL
+#define CATEGORY_LOGGING_LABEL_DA "Logning"
+#define CATEGORY_LOGGING_INFO_0_DA NULL
+#define SHADPS4_NEO_MODE_LABEL_DA NULL
+#define SHADPS4_NEO_MODE_INFO_0_DA NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_DA NULL
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_DA NULL
+#define OPTION_VAL_1_DA NULL
+#define OPTION_VAL_18_DA NULL
+#define OPTION_VAL_21_DA NULL
+#define OPTION_VAL_23_DA NULL
+#define OPTION_VAL_14_DA NULL
+#define OPTION_VAL_6_DA NULL
+#define OPTION_VAL_12_DA NULL
+#define OPTION_VAL_22_DA NULL
+#define OPTION_VAL_2_DA NULL
+#define OPTION_VAL_4_DA NULL
+#define OPTION_VAL_25_DA NULL
+#define OPTION_VAL_24_DA NULL
+#define OPTION_VAL_29_DA NULL
+#define OPTION_VAL_5_DA NULL
+#define OPTION_VAL_0_DA NULL
+#define OPTION_VAL_9_DA NULL
+#define OPTION_VAL_15_DA NULL
+#define OPTION_VAL_16_DA NULL
+#define OPTION_VAL_17_DA NULL
+#define OPTION_VAL_7_DA NULL
+#define OPTION_VAL_26_DA NULL
+#define OPTION_VAL_8_DA NULL
+#define OPTION_VAL_11_DA NULL
+#define OPTION_VAL_20_DA NULL
+#define OPTION_VAL_3_DA NULL
+#define OPTION_VAL_13_DA NULL
+#define OPTION_VAL_27_DA NULL
+#define OPTION_VAL_10_DA NULL
+#define OPTION_VAL_19_DA NULL
+#define OPTION_VAL_30_DA NULL
+#define OPTION_VAL_28_DA NULL
+#define SHADPS4_DEV_KIT_LABEL_DA NULL
+#define SHADPS4_DEV_KIT_INFO_0_DA NULL
+#define SHADPS4_EXTRA_MEMORY_LABEL_DA NULL
+#define SHADPS4_EXTRA_MEMORY_INFO_0_DA NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_DA NULL
+#define OPTION_VAL_512_DA NULL
+#define OPTION_VAL_1024_DA NULL
+#define OPTION_VAL_2048_DA NULL
+#define OPTION_VAL_3072_DA NULL
+#define OPTION_VAL_4096_DA NULL
+#define OPTION_VAL_6144_DA NULL
+#define OPTION_VAL_8192_DA NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_DA NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_DA NULL
+#define OPTION_VAL_CROSS_DA NULL
+#define OPTION_VAL_CIRCLE_DA NULL
+#define SHADPS4_NETWORK_LABEL_DA NULL
+#define SHADPS4_NETWORK_INFO_0_DA NULL
+#define SHADPS4_PKG_CONTENT_LABEL_DA NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_DA NULL
+#define OPTION_VAL_RUN_DA NULL
+#define OPTION_VAL_INSTALL_DA NULL
+#define SHADPS4_CONTROLLERS_LABEL_DA NULL
+#define SHADPS4_CONTROLLERS_INFO_0_DA NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_DA NULL
+#define SHADPS4_SHOW_SPLASH_INFO_0_DA NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_DA NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_DA NULL
+#define OPTION_VAL_DEFAULT_DA NULL
+#define OPTION_VAL_320X180_DA NULL
+#define OPTION_VAL_480X270_DA NULL
+#define OPTION_VAL_640X360_DA NULL
+#define OPTION_VAL_800X450_DA NULL
+#define OPTION_VAL_960X540_DA NULL
+#define OPTION_VAL_1280X720_DA NULL
+#define OPTION_VAL_1920X1080_DA NULL
+#define OPTION_VAL_2560X1440_DA NULL
+#define OPTION_VAL_3840X2160_DA NULL
+#define SHADPS4_FSR_LABEL_DA NULL
+#define SHADPS4_FSR_INFO_0_DA NULL
+#define SHADPS4_RCAS_LABEL_DA NULL
+#define SHADPS4_RCAS_INFO_0_DA NULL
+#define SHADPS4_RCAS_ATTENUATION_LABEL_DA NULL
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_DA NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_DA NULL
+#define OPTION_VAL_125_DA NULL
+#define OPTION_VAL_250_DA NULL
+#define OPTION_VAL_375_DA NULL
+#define OPTION_VAL_500_DA NULL
+#define OPTION_VAL_750_DA NULL
+#define OPTION_VAL_1000_DA NULL
+#define OPTION_VAL_1500_DA NULL
+#define OPTION_VAL_2000_DA NULL
+#define OPTION_VAL_3000_DA NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_DA NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_DA NULL
+#define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_DA NULL
+#define OPTION_VAL_60_DA NULL
+#define OPTION_VAL_90_DA NULL
+#define OPTION_VAL_120_DA NULL
+#define OPTION_VAL_144_DA NULL
+#define OPTION_VAL_240_DA NULL
+#define SHADPS4_READBACKS_LABEL_DA NULL
+#define SHADPS4_READBACKS_INFO_0_DA NULL
+#define OPTION_VAL_RELAXED_DA NULL
+#define OPTION_VAL_PRECISE_DA NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_DA NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_DA NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_DA NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_DA NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_DA NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_DA NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_DA NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_DA NULL
+#define SHADPS4_GPU_FRAMES_LABEL_DA NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_DA NULL
+#define SHADPS4_SHADER_CACHE_LABEL_DA NULL
+#define SHADPS4_SHADER_CACHE_INFO_0_DA NULL
+#define SHADPS4_SHOW_FPS_LABEL_DA NULL
+#define SHADPS4_SHOW_FPS_INFO_0_DA NULL
+#define SHADPS4_VOLUME_LABEL_DA NULL
+#define SHADPS4_VOLUME_INFO_0_DA NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_DA NULL
+#define OPTION_VAL_10_SHADPS4_VOLUME_DA NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_DA NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_DA NULL
+#define OPTION_VAL_40_DA NULL
+#define OPTION_VAL_50_DA NULL
+#define OPTION_VAL_60_SHADPS4_VOLUME_DA NULL
+#define OPTION_VAL_70_DA NULL
+#define OPTION_VAL_80_DA NULL
+#define OPTION_VAL_90_SHADPS4_VOLUME_DA NULL
+#define OPTION_VAL_100_DA NULL
+#define OPTION_VAL_125_SHADPS4_VOLUME_DA NULL
+#define OPTION_VAL_150_DA NULL
+#define OPTION_VAL_200_DA NULL
+#define OPTION_VAL_300_DA NULL
+#define OPTION_VAL_400_DA NULL
+#define OPTION_VAL_500_SHADPS4_VOLUME_DA NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_DA NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_DA NULL
+#define SHADPS4_TROPHY_POSITION_LABEL_DA NULL
+#define SHADPS4_TROPHY_POSITION_INFO_0_DA NULL
+#define OPTION_VAL_LEFT_DA NULL
+#define OPTION_VAL_RIGHT_DA NULL
+#define OPTION_VAL_TOP_DA NULL
+#define OPTION_VAL_BOTTOM_DA NULL
+#define SHADPS4_TROPHY_DURATION_LABEL_DA NULL
+#define SHADPS4_TROPHY_DURATION_INFO_0_DA NULL
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_DA NULL
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_DA NULL
+#define SHADPS4_LOG_INFO_0_DA NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_DA NULL
+#define SHADPS4_LOG_SEPARATE_INFO_0_DA NULL
+#define SHADPS4_LOG_SYNC_LABEL_DA NULL
+#define SHADPS4_LOG_SYNC_INFO_0_DA NULL
+
+struct retro_core_option_v2_category option_cats_da[] = {
+    {
+        "system",
+        CATEGORY_SYSTEM_LABEL_DA,
+        CATEGORY_SYSTEM_INFO_0_DA
+    },
+    {
+        "video",
+        CATEGORY_VIDEO_LABEL_DA,
+        CATEGORY_VIDEO_INFO_0_DA
+    },
+    {
+        "audio",
+        CATEGORY_AUDIO_LABEL_DA,
+        CATEGORY_AUDIO_INFO_0_DA
+    },
+    {
+        "trophies",
+        CATEGORY_TROPHIES_LABEL_DA,
+        CATEGORY_TROPHIES_INFO_0_DA
+    },
+    {
+        "logging",
+        CATEGORY_LOGGING_LABEL_DA,
+        CATEGORY_LOGGING_INFO_0_DA
+    },
+    { NULL, NULL, NULL },
+};
+struct retro_core_option_v2_definition option_defs_da[] = {
+    {
+        "shadps4_neo_mode",
+        SHADPS4_NEO_MODE_LABEL_DA,
+        NULL,
+        SHADPS4_NEO_MODE_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_console_language",
+        SHADPS4_CONSOLE_LANGUAGE_LABEL_DA,
+        NULL,
+        SHADPS4_CONSOLE_LANGUAGE_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "1", OPTION_VAL_1_DA },
+            { "18", OPTION_VAL_18_DA },
+            { "21", OPTION_VAL_21_DA },
+            { "23", OPTION_VAL_23_DA },
+            { "14", OPTION_VAL_14_DA },
+            { "6", OPTION_VAL_6_DA },
+            { "12", OPTION_VAL_12_DA },
+            { "22", OPTION_VAL_22_DA },
+            { "2", OPTION_VAL_2_DA },
+            { "4", OPTION_VAL_4_DA },
+            { "25", OPTION_VAL_25_DA },
+            { "24", OPTION_VAL_24_DA },
+            { "29", OPTION_VAL_29_DA },
+            { "5", OPTION_VAL_5_DA },
+            { "0", OPTION_VAL_0_DA },
+            { "9", OPTION_VAL_9_DA },
+            { "15", OPTION_VAL_15_DA },
+            { "16", OPTION_VAL_16_DA },
+            { "17", OPTION_VAL_17_DA },
+            { "7", OPTION_VAL_7_DA },
+            { "26", OPTION_VAL_26_DA },
+            { "8", OPTION_VAL_8_DA },
+            { "11", OPTION_VAL_11_DA },
+            { "20", OPTION_VAL_20_DA },
+            { "3", OPTION_VAL_3_DA },
+            { "13", OPTION_VAL_13_DA },
+            { "27", OPTION_VAL_27_DA },
+            { "10", OPTION_VAL_10_DA },
+            { "19", OPTION_VAL_19_DA },
+            { "30", OPTION_VAL_30_DA },
+            { "28", OPTION_VAL_28_DA },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_dev_kit",
+        SHADPS4_DEV_KIT_LABEL_DA,
+        NULL,
+        SHADPS4_DEV_KIT_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_extra_memory",
+        SHADPS4_EXTRA_MEMORY_LABEL_DA,
+        NULL,
+        SHADPS4_EXTRA_MEMORY_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_DA },
+            { "512", OPTION_VAL_512_DA },
+            { "1024", OPTION_VAL_1024_DA },
+            { "2048", OPTION_VAL_2048_DA },
+            { "3072", OPTION_VAL_3072_DA },
+            { "4096", OPTION_VAL_4096_DA },
+            { "6144", OPTION_VAL_6144_DA },
+            { "8192", OPTION_VAL_8192_DA },
+            { NULL, NULL },
+        },
+        "0"
+    },
+    {
+        "shadps4_confirm_button",
+        SHADPS4_CONFIRM_BUTTON_LABEL_DA,
+        NULL,
+        SHADPS4_CONFIRM_BUTTON_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "cross",  OPTION_VAL_CROSS_DA },
+            { "circle", OPTION_VAL_CIRCLE_DA },
+            { NULL, NULL },
+        },
+        "cross"
+    },
+    {
+        "shadps4_network",
+        SHADPS4_NETWORK_LABEL_DA,
+        NULL,
+        SHADPS4_NETWORK_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_DA,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_DA },
+            { "install", OPTION_VAL_INSTALL_DA },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
+        "shadps4_controllers",
+        SHADPS4_CONTROLLERS_LABEL_DA,
+        NULL,
+        SHADPS4_CONTROLLERS_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "1", NULL },
+            { "2", NULL },
+            { "3", NULL },
+            { "4", NULL },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_show_splash",
+        SHADPS4_SHOW_SPLASH_LABEL_DA,
+        NULL,
+        SHADPS4_SHOW_SPLASH_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_DA,
+        NULL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "default",   OPTION_VAL_DEFAULT_DA },
+            { "320x180",   OPTION_VAL_320X180_DA },
+            { "480x270",   OPTION_VAL_480X270_DA },
+            { "640x360",   OPTION_VAL_640X360_DA },
+            { "800x450",   OPTION_VAL_800X450_DA },
+            { "960x540",   OPTION_VAL_960X540_DA },
+            { "1280x720",  OPTION_VAL_1280X720_DA },
+            { "1920x1080", OPTION_VAL_1920X1080_DA },
+            { "2560x1440", OPTION_VAL_2560X1440_DA },
+            { "3840x2160", OPTION_VAL_3840X2160_DA },
+            { NULL, NULL },
+        },
+        "default"
+    },
+    {
+        "shadps4_fsr",
+        SHADPS4_FSR_LABEL_DA,
+        NULL,
+        SHADPS4_FSR_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_rcas",
+        SHADPS4_RCAS_LABEL_DA,
+        NULL,
+        SHADPS4_RCAS_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "enabled",  NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_rcas_attenuation",
+        SHADPS4_RCAS_ATTENUATION_LABEL_DA,
+        NULL,
+        SHADPS4_RCAS_ATTENUATION_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_DA },
+            { "125", OPTION_VAL_125_DA },
+            { "250", OPTION_VAL_250_DA },
+            { "375", OPTION_VAL_375_DA },
+            { "500", OPTION_VAL_500_DA },
+            { "750", OPTION_VAL_750_DA },
+            { "1000", OPTION_VAL_1000_DA },
+            { "1500", OPTION_VAL_1500_DA },
+            { "2000", OPTION_VAL_2000_DA },
+            { "3000", OPTION_VAL_3000_DA },
+            { NULL, NULL },
+        },
+        "250"
+    },
+    {
+        "shadps4_vblank_frequency",
+        SHADPS4_VBLANK_FREQUENCY_LABEL_DA,
+        NULL,
+        SHADPS4_VBLANK_FREQUENCY_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "30",  OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_DA },
+            { "60",  OPTION_VAL_60_DA },
+            { "90",  OPTION_VAL_90_DA },
+            { "120", OPTION_VAL_120_DA },
+            { "144", OPTION_VAL_144_DA },
+            { "240", OPTION_VAL_240_DA },
+            { NULL, NULL },
+        },
+        "60"
+    },
+    {
+        "shadps4_readbacks",
+        SHADPS4_READBACKS_LABEL_DA,
+        NULL,
+        SHADPS4_READBACKS_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "relaxed",  OPTION_VAL_RELAXED_DA },
+            { "precise",  OPTION_VAL_PRECISE_DA },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_direct_memory_access",
+        SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_DA,
+        NULL,
+        SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_readback_linear_images",
+        SHADPS4_READBACK_LINEAR_IMAGES_LABEL_DA,
+        NULL,
+        SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_DA,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_DA,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_DA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_DA,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_shader_cache",
+        SHADPS4_SHADER_CACHE_LABEL_DA,
+        NULL,
+        SHADPS4_SHADER_CACHE_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_show_fps",
+        SHADPS4_SHOW_FPS_LABEL_DA,
+        NULL,
+        SHADPS4_SHOW_FPS_INFO_0_DA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_volume",
+        SHADPS4_VOLUME_LABEL_DA,
+        NULL,
+        SHADPS4_VOLUME_INFO_0_DA,
+        NULL,
+        "audio",
+        {
+            { "0",   OPTION_VAL_0_SHADPS4_VOLUME_DA },
+            { "10",  OPTION_VAL_10_SHADPS4_VOLUME_DA },
+            { "20",  OPTION_VAL_20_SHADPS4_VOLUME_DA },
+            { "30",  OPTION_VAL_30_SHADPS4_VOLUME_DA },
+            { "40",  OPTION_VAL_40_DA },
+            { "50",  OPTION_VAL_50_DA },
+            { "60",  OPTION_VAL_60_SHADPS4_VOLUME_DA },
+            { "70",  OPTION_VAL_70_DA },
+            { "80",  OPTION_VAL_80_DA },
+            { "90",  OPTION_VAL_90_SHADPS4_VOLUME_DA },
+            { "100", OPTION_VAL_100_DA },
+            { "125", OPTION_VAL_125_SHADPS4_VOLUME_DA },
+            { "150", OPTION_VAL_150_DA },
+            { "200", OPTION_VAL_200_DA },
+            { "300", OPTION_VAL_300_DA },
+            { "400", OPTION_VAL_400_DA },
+            { "500", OPTION_VAL_500_SHADPS4_VOLUME_DA },
+            { NULL, NULL },
+        },
+        "100"
+    },
+    {
+        "shadps4_trophy_notifications",
+        SHADPS4_TROPHY_NOTIFICATIONS_LABEL_DA,
+        NULL,
+        SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_DA,
+        NULL,
+        "trophies",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_trophy_position",
+        SHADPS4_TROPHY_POSITION_LABEL_DA,
+        NULL,
+        SHADPS4_TROPHY_POSITION_INFO_0_DA,
+        NULL,
+        "trophies",
+        {
+            { "left", OPTION_VAL_LEFT_DA },
+            { "right", OPTION_VAL_RIGHT_DA },
+            { "top", OPTION_VAL_TOP_DA },
+            { "bottom", OPTION_VAL_BOTTOM_DA },
+            { NULL, NULL },
+        },
+        "right"
+    },
+    {
+        "shadps4_trophy_duration",
+        SHADPS4_TROPHY_DURATION_LABEL_DA,
+        NULL,
+        SHADPS4_TROPHY_DURATION_INFO_0_DA,
+        NULL,
+        "trophies",
+        {
+            { "1", OPTION_VAL_1_SHADPS4_TROPHY_DURATION_DA },
+            { "2", OPTION_VAL_2_SHADPS4_TROPHY_DURATION_DA },
+            { "3", OPTION_VAL_3_SHADPS4_TROPHY_DURATION_DA },
+            { "4", OPTION_VAL_4_SHADPS4_TROPHY_DURATION_DA },
+            { "5", OPTION_VAL_5_SHADPS4_TROPHY_DURATION_DA },
+            { "6", OPTION_VAL_6_SHADPS4_TROPHY_DURATION_DA },
+            { "7", OPTION_VAL_7_SHADPS4_TROPHY_DURATION_DA },
+            { "8", OPTION_VAL_8_SHADPS4_TROPHY_DURATION_DA },
+            { "9", OPTION_VAL_9_SHADPS4_TROPHY_DURATION_DA },
+            { "10", OPTION_VAL_10_SHADPS4_TROPHY_DURATION_DA },
+            { NULL, NULL },
+        },
+        "6"
+    },
+    {
+        "shadps4_log",
+        CATEGORY_LOGGING_LABEL_DA,
+        NULL,
+        SHADPS4_LOG_INFO_0_DA,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_log_separate",
+        SHADPS4_LOG_SEPARATE_LABEL_DA,
+        NULL,
+        SHADPS4_LOG_SEPARATE_INFO_0_DA,
+        NULL,
+        "logging",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_log_sync",
+        SHADPS4_LOG_SYNC_LABEL_DA,
+        NULL,
+        SHADPS4_LOG_SYNC_INFO_0_DA,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    { NULL, NULL, NULL, NULL, NULL, NULL, { { NULL, NULL } }, NULL },
+};
+struct retro_core_options_v2 options_da = {
+   option_cats_da,
+   option_defs_da
+};
+
 /* RETRO_LANGUAGE_DE */
 
 #define CATEGORY_SYSTEM_LABEL_DE NULL
@@ -4378,50 +7125,50 @@ struct retro_core_options_v2 options_cs = {
 #define CATEGORY_VIDEO_INFO_0_DE NULL
 #define CATEGORY_AUDIO_LABEL_DE NULL
 #define CATEGORY_AUDIO_INFO_0_DE NULL
-#define CATEGORY_TROPHIES_LABEL_DE NULL
+#define CATEGORY_TROPHIES_LABEL_DE "Trophäen"
 #define CATEGORY_TROPHIES_INFO_0_DE NULL
-#define CATEGORY_LOGGING_LABEL_DE NULL
+#define CATEGORY_LOGGING_LABEL_DE "Protokollierung"
 #define CATEGORY_LOGGING_INFO_0_DE NULL
 #define SHADPS4_NEO_MODE_LABEL_DE NULL
 #define SHADPS4_NEO_MODE_INFO_0_DE NULL
 #define SHADPS4_CONSOLE_LANGUAGE_LABEL_DE NULL
 #define SHADPS4_CONSOLE_LANGUAGE_INFO_0_DE NULL
-#define OPTION_VAL_1_DE NULL
-#define OPTION_VAL_18_DE NULL
+#define OPTION_VAL_1_DE "Englisch (Vereinigte Staaten)"
+#define OPTION_VAL_18_DE "Englisch (Vereinigtes Königreich)"
 #define OPTION_VAL_21_DE NULL
 #define OPTION_VAL_23_DE NULL
-#define OPTION_VAL_14_DE NULL
-#define OPTION_VAL_6_DE NULL
-#define OPTION_VAL_12_DE NULL
+#define OPTION_VAL_14_DE "Dänisch"
+#define OPTION_VAL_6_DE "Niederländisch"
+#define OPTION_VAL_12_DE "Finnisch"
 #define OPTION_VAL_22_DE NULL
 #define OPTION_VAL_2_DE NULL
-#define OPTION_VAL_4_DE NULL
+#define OPTION_VAL_4_DE "Deutsch"
 #define OPTION_VAL_25_DE NULL
 #define OPTION_VAL_24_DE NULL
 #define OPTION_VAL_29_DE NULL
-#define OPTION_VAL_5_DE NULL
-#define OPTION_VAL_0_DE NULL
-#define OPTION_VAL_9_DE NULL
+#define OPTION_VAL_5_DE "Italienisch"
+#define OPTION_VAL_0_DE "Japanisch"
+#define OPTION_VAL_9_DE "Koreanisch"
 #define OPTION_VAL_15_DE NULL
-#define OPTION_VAL_16_DE NULL
-#define OPTION_VAL_17_DE NULL
-#define OPTION_VAL_7_DE NULL
+#define OPTION_VAL_16_DE "Polnisch"
+#define OPTION_VAL_17_DE "Portugiesisch (Brasilien)"
+#define OPTION_VAL_7_DE "Portugiesisch (Portugal)"
 #define OPTION_VAL_26_DE NULL
-#define OPTION_VAL_8_DE NULL
-#define OPTION_VAL_11_DE NULL
+#define OPTION_VAL_8_DE "Russisch"
+#define OPTION_VAL_11_DE "Vereinfachtes Chinesisch"
 #define OPTION_VAL_20_DE NULL
 #define OPTION_VAL_3_DE NULL
-#define OPTION_VAL_13_DE NULL
+#define OPTION_VAL_13_DE "Schwedisch"
 #define OPTION_VAL_27_DE NULL
-#define OPTION_VAL_10_DE NULL
-#define OPTION_VAL_19_DE NULL
+#define OPTION_VAL_10_DE "Traditionelles Chinesisch"
+#define OPTION_VAL_19_DE "Türkisch"
 #define OPTION_VAL_30_DE NULL
 #define OPTION_VAL_28_DE NULL
 #define SHADPS4_DEV_KIT_LABEL_DE NULL
 #define SHADPS4_DEV_KIT_INFO_0_DE NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_DE NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_DE NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_DE NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_DE "Nein"
 #define OPTION_VAL_512_DE NULL
 #define OPTION_VAL_1024_DE NULL
 #define OPTION_VAL_2048_DE NULL
@@ -4429,18 +7176,28 @@ struct retro_core_options_v2 options_cs = {
 #define OPTION_VAL_4096_DE NULL
 #define OPTION_VAL_6144_DE NULL
 #define OPTION_VAL_8192_DE NULL
-#define SHADPS4_CONFIRM_BUTTON_LABEL_DE NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_DE "Bestätigungstaste"
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_DE NULL
-#define OPTION_VAL_CROSS_DE NULL
-#define OPTION_VAL_CIRCLE_DE NULL
+#define OPTION_VAL_CROSS_DE "Kreuz"
+#define OPTION_VAL_CIRCLE_DE "Kreis"
 #define SHADPS4_NETWORK_LABEL_DE NULL
 #define SHADPS4_NETWORK_INFO_0_DE NULL
-#define SHADPS4_CONTROLLERS_LABEL_DE NULL
+#define SHADPS4_PKG_CONTENT_LABEL_DE NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_DE NULL
+#define OPTION_VAL_RUN_DE NULL
+#define OPTION_VAL_INSTALL_DE NULL
+#define SHADPS4_CONTROLLERS_LABEL_DE "Controller"
 #define SHADPS4_CONTROLLERS_INFO_0_DE NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_DE NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_DE NULL
-#define SHADPS4_RESOLUTION_LABEL_DE NULL
-#define SHADPS4_RESOLUTION_INFO_0_DE NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_DE "Auflösung"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_DE NULL
+#define OPTION_VAL_DEFAULT_DE NULL
+#define OPTION_VAL_320X180_DE NULL
+#define OPTION_VAL_480X270_DE NULL
+#define OPTION_VAL_640X360_DE NULL
+#define OPTION_VAL_800X450_DE NULL
+#define OPTION_VAL_960X540_DE NULL
 #define OPTION_VAL_1280X720_DE NULL
 #define OPTION_VAL_1920X1080_DE NULL
 #define OPTION_VAL_2560X1440_DE NULL
@@ -4452,16 +7209,16 @@ struct retro_core_options_v2 options_cs = {
 #define SHADPS4_RCAS_ATTENUATION_LABEL_DE NULL
 #define SHADPS4_RCAS_ATTENUATION_INFO_0_DE NULL
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_DE NULL
-#define OPTION_VAL_125_DE NULL
-#define OPTION_VAL_250_DE NULL
-#define OPTION_VAL_375_DE NULL
-#define OPTION_VAL_500_DE NULL
-#define OPTION_VAL_750_DE NULL
-#define OPTION_VAL_1000_DE NULL
+#define OPTION_VAL_125_DE "0,125"
+#define OPTION_VAL_250_DE "0,250"
+#define OPTION_VAL_375_DE "0,375"
+#define OPTION_VAL_500_DE "0,500"
+#define OPTION_VAL_750_DE "0,750"
+#define OPTION_VAL_1000_DE "1,000"
 #define OPTION_VAL_1500_DE NULL
 #define OPTION_VAL_2000_DE NULL
 #define OPTION_VAL_3000_DE NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_DE NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_DE "VBlank-Frequenz"
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_DE NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_DE NULL
 #define OPTION_VAL_60_DE NULL
@@ -4471,43 +7228,49 @@ struct retro_core_options_v2 options_cs = {
 #define OPTION_VAL_240_DE NULL
 #define SHADPS4_READBACKS_LABEL_DE NULL
 #define SHADPS4_READBACKS_INFO_0_DE NULL
-#define OPTION_VAL_RELAXED_DE NULL
+#define OPTION_VAL_RELAXED_DE "Tolerant"
 #define OPTION_VAL_PRECISE_DE NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_DE NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_DE NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_DE NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_DE NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_DE NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_DE NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_DE NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_DE NULL
+#define SHADPS4_GPU_FRAMES_LABEL_DE NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_DE NULL
 #define SHADPS4_SHADER_CACHE_LABEL_DE NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_DE NULL
 #define SHADPS4_SHOW_FPS_LABEL_DE NULL
 #define SHADPS4_SHOW_FPS_INFO_0_DE NULL
-#define SHADPS4_VOLUME_LABEL_DE NULL
+#define SHADPS4_VOLUME_LABEL_DE "Lautstärke"
 #define SHADPS4_VOLUME_INFO_0_DE NULL
-#define OPTION_VAL_0_SHADPS4_VOLUME_DE NULL
-#define OPTION_VAL_10_SHADPS4_VOLUME_DE NULL
-#define OPTION_VAL_20_SHADPS4_VOLUME_DE NULL
-#define OPTION_VAL_30_SHADPS4_VOLUME_DE NULL
-#define OPTION_VAL_40_DE NULL
-#define OPTION_VAL_50_DE NULL
-#define OPTION_VAL_60_SHADPS4_VOLUME_DE NULL
-#define OPTION_VAL_70_DE NULL
-#define OPTION_VAL_80_DE NULL
-#define OPTION_VAL_90_SHADPS4_VOLUME_DE NULL
-#define OPTION_VAL_100_DE NULL
-#define OPTION_VAL_125_SHADPS4_VOLUME_DE NULL
-#define OPTION_VAL_150_DE NULL
-#define OPTION_VAL_200_DE NULL
-#define OPTION_VAL_300_DE NULL
-#define OPTION_VAL_400_DE NULL
-#define OPTION_VAL_500_SHADPS4_VOLUME_DE NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_DE "0 %"
+#define OPTION_VAL_10_SHADPS4_VOLUME_DE "10 %"
+#define OPTION_VAL_20_SHADPS4_VOLUME_DE "20 %"
+#define OPTION_VAL_30_SHADPS4_VOLUME_DE "30 %"
+#define OPTION_VAL_40_DE "40 %"
+#define OPTION_VAL_50_DE "50 %"
+#define OPTION_VAL_60_SHADPS4_VOLUME_DE "60 %"
+#define OPTION_VAL_70_DE "70 %"
+#define OPTION_VAL_80_DE "80 %"
+#define OPTION_VAL_90_SHADPS4_VOLUME_DE "90 %"
+#define OPTION_VAL_100_DE "100 %"
+#define OPTION_VAL_125_SHADPS4_VOLUME_DE "125 %"
+#define OPTION_VAL_150_DE "150 %"
+#define OPTION_VAL_200_DE "200 %"
+#define OPTION_VAL_300_DE "300 %"
+#define OPTION_VAL_400_DE "400 %"
+#define OPTION_VAL_500_SHADPS4_VOLUME_DE "500 %"
 #define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_DE NULL
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_DE NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_DE NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_DE NULL
-#define OPTION_VAL_LEFT_DE NULL
-#define OPTION_VAL_RIGHT_DE NULL
-#define OPTION_VAL_TOP_DE NULL
-#define OPTION_VAL_BOTTOM_DE NULL
+#define OPTION_VAL_LEFT_DE "Links"
+#define OPTION_VAL_RIGHT_DE "Rechts"
+#define OPTION_VAL_TOP_DE "Anfang"
+#define OPTION_VAL_BOTTOM_DE "Unten"
 #define SHADPS4_TROPHY_DURATION_LABEL_DE NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_DE NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_DE NULL
@@ -4675,6 +7438,20 @@ struct retro_core_option_v2_definition option_defs_de[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_DE,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_DE,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_DE },
+            { "install", OPTION_VAL_INSTALL_DE },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_DE,
         NULL,
@@ -4705,20 +7482,26 @@ struct retro_core_option_v2_definition option_defs_de[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_DE,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_DE,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_DE,
+        SHADPS4_GAME_RESOLUTION_INFO_0_DE,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_DE },
+            { "320x180",   OPTION_VAL_320X180_DE },
+            { "480x270",   OPTION_VAL_480X270_DE },
+            { "640x360",   OPTION_VAL_640X360_DE },
+            { "800x450",   OPTION_VAL_800X450_DE },
+            { "960x540",   OPTION_VAL_960X540_DE },
             { "1280x720",  OPTION_VAL_1280X720_DE },
             { "1920x1080", OPTION_VAL_1920X1080_DE },
             { "2560x1440", OPTION_VAL_2560X1440_DE },
             { "3840x2160", OPTION_VAL_3840X2160_DE },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -4822,6 +7605,59 @@ struct retro_core_option_v2_definition option_defs_de[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_DE,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_DE,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_DE,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_DE,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_DE,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_DE,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_DE,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_DE,
         NULL,
         "video",
         {
@@ -4991,15 +7827,15 @@ struct retro_core_options_v2 options_de = {
 
 /* RETRO_LANGUAGE_EL */
 
-#define CATEGORY_SYSTEM_LABEL_EL NULL
+#define CATEGORY_SYSTEM_LABEL_EL "Σύστημα"
 #define CATEGORY_SYSTEM_INFO_0_EL NULL
-#define CATEGORY_VIDEO_LABEL_EL NULL
+#define CATEGORY_VIDEO_LABEL_EL "Βίντεο"
 #define CATEGORY_VIDEO_INFO_0_EL NULL
-#define CATEGORY_AUDIO_LABEL_EL NULL
+#define CATEGORY_AUDIO_LABEL_EL "Ήχος"
 #define CATEGORY_AUDIO_INFO_0_EL NULL
 #define CATEGORY_TROPHIES_LABEL_EL NULL
 #define CATEGORY_TROPHIES_INFO_0_EL NULL
-#define CATEGORY_LOGGING_LABEL_EL NULL
+#define CATEGORY_LOGGING_LABEL_EL "Αρχείο Καταγραφής"
 #define CATEGORY_LOGGING_INFO_0_EL NULL
 #define SHADPS4_NEO_MODE_LABEL_EL NULL
 #define SHADPS4_NEO_MODE_INFO_0_EL NULL
@@ -5014,12 +7850,12 @@ struct retro_core_options_v2 options_de = {
 #define OPTION_VAL_12_EL NULL
 #define OPTION_VAL_22_EL NULL
 #define OPTION_VAL_2_EL NULL
-#define OPTION_VAL_4_EL NULL
+#define OPTION_VAL_4_EL "Γερμανός"
 #define OPTION_VAL_25_EL NULL
 #define OPTION_VAL_24_EL NULL
 #define OPTION_VAL_29_EL NULL
-#define OPTION_VAL_5_EL NULL
-#define OPTION_VAL_0_EL NULL
+#define OPTION_VAL_5_EL "Ιταλικά"
+#define OPTION_VAL_0_EL "Ιαπωνικά"
 #define OPTION_VAL_9_EL NULL
 #define OPTION_VAL_15_EL NULL
 #define OPTION_VAL_16_EL NULL
@@ -5040,7 +7876,7 @@ struct retro_core_options_v2 options_de = {
 #define SHADPS4_DEV_KIT_INFO_0_EL NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_EL NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_EL NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_EL NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_EL "Κανείς"
 #define OPTION_VAL_512_EL NULL
 #define OPTION_VAL_1024_EL NULL
 #define OPTION_VAL_2048_EL NULL
@@ -5054,12 +7890,22 @@ struct retro_core_options_v2 options_de = {
 #define OPTION_VAL_CIRCLE_EL NULL
 #define SHADPS4_NETWORK_LABEL_EL NULL
 #define SHADPS4_NETWORK_INFO_0_EL NULL
+#define SHADPS4_PKG_CONTENT_LABEL_EL NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_EL NULL
+#define OPTION_VAL_RUN_EL NULL
+#define OPTION_VAL_INSTALL_EL NULL
 #define SHADPS4_CONTROLLERS_LABEL_EL NULL
 #define SHADPS4_CONTROLLERS_INFO_0_EL NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_EL NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_EL NULL
-#define SHADPS4_RESOLUTION_LABEL_EL NULL
-#define SHADPS4_RESOLUTION_INFO_0_EL NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_EL NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_EL NULL
+#define OPTION_VAL_DEFAULT_EL NULL
+#define OPTION_VAL_320X180_EL NULL
+#define OPTION_VAL_480X270_EL NULL
+#define OPTION_VAL_640X360_EL NULL
+#define OPTION_VAL_800X450_EL NULL
+#define OPTION_VAL_960X540_EL NULL
 #define OPTION_VAL_1280X720_EL NULL
 #define OPTION_VAL_1920X1080_EL NULL
 #define OPTION_VAL_2560X1440_EL NULL
@@ -5096,11 +7942,17 @@ struct retro_core_options_v2 options_de = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_EL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_EL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_EL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_EL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_EL NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_EL NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_EL NULL
+#define SHADPS4_GPU_FRAMES_LABEL_EL NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_EL NULL
 #define SHADPS4_SHADER_CACHE_LABEL_EL NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_EL NULL
 #define SHADPS4_SHOW_FPS_LABEL_EL NULL
 #define SHADPS4_SHOW_FPS_INFO_0_EL NULL
-#define SHADPS4_VOLUME_LABEL_EL NULL
+#define SHADPS4_VOLUME_LABEL_EL "Ένταση"
 #define SHADPS4_VOLUME_INFO_0_EL NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_EL NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_EL NULL
@@ -5110,7 +7962,7 @@ struct retro_core_options_v2 options_de = {
 #define OPTION_VAL_50_EL NULL
 #define OPTION_VAL_60_SHADPS4_VOLUME_EL NULL
 #define OPTION_VAL_70_EL NULL
-#define OPTION_VAL_80_EL NULL
+#define OPTION_VAL_80_EL "το 80%"
 #define OPTION_VAL_90_SHADPS4_VOLUME_EL NULL
 #define OPTION_VAL_100_EL NULL
 #define OPTION_VAL_125_SHADPS4_VOLUME_EL NULL
@@ -5294,6 +8146,20 @@ struct retro_core_option_v2_definition option_defs_el[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_EL,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_EL,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_EL },
+            { "install", OPTION_VAL_INSTALL_EL },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_EL,
         NULL,
@@ -5324,20 +8190,26 @@ struct retro_core_option_v2_definition option_defs_el[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_EL,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_EL,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_EL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_EL,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_EL },
+            { "320x180",   OPTION_VAL_320X180_EL },
+            { "480x270",   OPTION_VAL_480X270_EL },
+            { "640x360",   OPTION_VAL_640X360_EL },
+            { "800x450",   OPTION_VAL_800X450_EL },
+            { "960x540",   OPTION_VAL_960X540_EL },
             { "1280x720",  OPTION_VAL_1280X720_EL },
             { "1920x1080", OPTION_VAL_1920X1080_EL },
             { "2560x1440", OPTION_VAL_2560X1440_EL },
             { "3840x2160", OPTION_VAL_3840X2160_EL },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -5441,6 +8313,59 @@ struct retro_core_option_v2_definition option_defs_el[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_EL,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_EL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_EL,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_EL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_EL,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_EL,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_EL,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_EL,
         NULL,
         "video",
         {
@@ -5673,12 +8598,22 @@ struct retro_core_options_v2 options_el = {
 #define OPTION_VAL_CIRCLE_EN NULL
 #define SHADPS4_NETWORK_LABEL_EN NULL
 #define SHADPS4_NETWORK_INFO_0_EN NULL
+#define SHADPS4_PKG_CONTENT_LABEL_EN NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_EN NULL
+#define OPTION_VAL_RUN_EN NULL
+#define OPTION_VAL_INSTALL_EN NULL
 #define SHADPS4_CONTROLLERS_LABEL_EN NULL
 #define SHADPS4_CONTROLLERS_INFO_0_EN NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_EN NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_EN NULL
-#define SHADPS4_RESOLUTION_LABEL_EN NULL
-#define SHADPS4_RESOLUTION_INFO_0_EN NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_EN NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_EN NULL
+#define OPTION_VAL_DEFAULT_EN NULL
+#define OPTION_VAL_320X180_EN NULL
+#define OPTION_VAL_480X270_EN NULL
+#define OPTION_VAL_640X360_EN NULL
+#define OPTION_VAL_800X450_EN NULL
+#define OPTION_VAL_960X540_EN NULL
 #define OPTION_VAL_1280X720_EN NULL
 #define OPTION_VAL_1920X1080_EN NULL
 #define OPTION_VAL_2560X1440_EN NULL
@@ -5715,6 +8650,12 @@ struct retro_core_options_v2 options_el = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_EN NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_EN NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_EN NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_EN NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_EN NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_EN NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_EN NULL
+#define SHADPS4_GPU_FRAMES_LABEL_EN NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_EN NULL
 #define SHADPS4_SHADER_CACHE_LABEL_EN NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_EN NULL
 #define SHADPS4_SHOW_FPS_LABEL_EN NULL
@@ -5913,6 +8854,20 @@ struct retro_core_option_v2_definition option_defs_en[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_EN,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_EN,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_EN },
+            { "install", OPTION_VAL_INSTALL_EN },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_EN,
         NULL,
@@ -5943,20 +8898,26 @@ struct retro_core_option_v2_definition option_defs_en[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_EN,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_EN,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_EN,
+        SHADPS4_GAME_RESOLUTION_INFO_0_EN,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_EN },
+            { "320x180",   OPTION_VAL_320X180_EN },
+            { "480x270",   OPTION_VAL_480X270_EN },
+            { "640x360",   OPTION_VAL_640X360_EN },
+            { "800x450",   OPTION_VAL_800X450_EN },
+            { "960x540",   OPTION_VAL_960X540_EN },
             { "1280x720",  OPTION_VAL_1280X720_EN },
             { "1920x1080", OPTION_VAL_1920X1080_EN },
             { "2560x1440", OPTION_VAL_2560X1440_EN },
             { "3840x2160", OPTION_VAL_3840X2160_EN },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -6060,6 +9021,59 @@ struct retro_core_option_v2_definition option_defs_en[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_EN,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_EN,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_EN,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_EN,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_EN,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_EN,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_EN,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_EN,
         NULL,
         "video",
         {
@@ -6229,15 +9243,15 @@ struct retro_core_options_v2 options_en = {
 
 /* RETRO_LANGUAGE_EO */
 
-#define CATEGORY_SYSTEM_LABEL_EO NULL
+#define CATEGORY_SYSTEM_LABEL_EO "Sistemo"
 #define CATEGORY_SYSTEM_INFO_0_EO NULL
 #define CATEGORY_VIDEO_LABEL_EO NULL
 #define CATEGORY_VIDEO_INFO_0_EO NULL
-#define CATEGORY_AUDIO_LABEL_EO NULL
+#define CATEGORY_AUDIO_LABEL_EO "Sono"
 #define CATEGORY_AUDIO_INFO_0_EO NULL
 #define CATEGORY_TROPHIES_LABEL_EO NULL
 #define CATEGORY_TROPHIES_INFO_0_EO NULL
-#define CATEGORY_LOGGING_LABEL_EO NULL
+#define CATEGORY_LOGGING_LABEL_EO "Protokolado"
 #define CATEGORY_LOGGING_INFO_0_EO NULL
 #define SHADPS4_NEO_MODE_LABEL_EO NULL
 #define SHADPS4_NEO_MODE_INFO_0_EO NULL
@@ -6252,12 +9266,12 @@ struct retro_core_options_v2 options_en = {
 #define OPTION_VAL_12_EO NULL
 #define OPTION_VAL_22_EO NULL
 #define OPTION_VAL_2_EO NULL
-#define OPTION_VAL_4_EO NULL
+#define OPTION_VAL_4_EO "Germana"
 #define OPTION_VAL_25_EO NULL
 #define OPTION_VAL_24_EO NULL
 #define OPTION_VAL_29_EO NULL
-#define OPTION_VAL_5_EO NULL
-#define OPTION_VAL_0_EO NULL
+#define OPTION_VAL_5_EO "Itala"
+#define OPTION_VAL_0_EO "Japana"
 #define OPTION_VAL_9_EO NULL
 #define OPTION_VAL_15_EO NULL
 #define OPTION_VAL_16_EO NULL
@@ -6278,7 +9292,7 @@ struct retro_core_options_v2 options_en = {
 #define SHADPS4_DEV_KIT_INFO_0_EO NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_EO NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_EO NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_EO NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_EO "Neniom"
 #define OPTION_VAL_512_EO NULL
 #define OPTION_VAL_1024_EO NULL
 #define OPTION_VAL_2048_EO NULL
@@ -6288,16 +9302,26 @@ struct retro_core_options_v2 options_en = {
 #define OPTION_VAL_8192_EO NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_EO NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_EO NULL
-#define OPTION_VAL_CROSS_EO NULL
+#define OPTION_VAL_CROSS_EO "Kruco"
 #define OPTION_VAL_CIRCLE_EO NULL
 #define SHADPS4_NETWORK_LABEL_EO NULL
 #define SHADPS4_NETWORK_INFO_0_EO NULL
+#define SHADPS4_PKG_CONTENT_LABEL_EO NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_EO NULL
+#define OPTION_VAL_RUN_EO NULL
+#define OPTION_VAL_INSTALL_EO NULL
 #define SHADPS4_CONTROLLERS_LABEL_EO NULL
 #define SHADPS4_CONTROLLERS_INFO_0_EO NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_EO NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_EO NULL
-#define SHADPS4_RESOLUTION_LABEL_EO NULL
-#define SHADPS4_RESOLUTION_INFO_0_EO NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_EO NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_EO NULL
+#define OPTION_VAL_DEFAULT_EO NULL
+#define OPTION_VAL_320X180_EO NULL
+#define OPTION_VAL_480X270_EO NULL
+#define OPTION_VAL_640X360_EO NULL
+#define OPTION_VAL_800X450_EO NULL
+#define OPTION_VAL_960X540_EO NULL
 #define OPTION_VAL_1280X720_EO NULL
 #define OPTION_VAL_1920X1080_EO NULL
 #define OPTION_VAL_2560X1440_EO NULL
@@ -6334,11 +9358,17 @@ struct retro_core_options_v2 options_en = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_EO NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_EO NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_EO NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_EO NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_EO NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_EO NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_EO NULL
+#define SHADPS4_GPU_FRAMES_LABEL_EO NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_EO NULL
 #define SHADPS4_SHADER_CACHE_LABEL_EO NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_EO NULL
 #define SHADPS4_SHOW_FPS_LABEL_EO NULL
 #define SHADPS4_SHOW_FPS_INFO_0_EO NULL
-#define SHADPS4_VOLUME_LABEL_EO NULL
+#define SHADPS4_VOLUME_LABEL_EO "Laŭteco"
 #define SHADPS4_VOLUME_INFO_0_EO NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_EO NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_EO NULL
@@ -6363,8 +9393,8 @@ struct retro_core_options_v2 options_en = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_EO NULL
 #define OPTION_VAL_LEFT_EO NULL
 #define OPTION_VAL_RIGHT_EO NULL
-#define OPTION_VAL_TOP_EO NULL
-#define OPTION_VAL_BOTTOM_EO NULL
+#define OPTION_VAL_TOP_EO "Plej supren"
+#define OPTION_VAL_BOTTOM_EO "Malsupro"
 #define SHADPS4_TROPHY_DURATION_LABEL_EO NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_EO NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_EO NULL
@@ -6532,6 +9562,20 @@ struct retro_core_option_v2_definition option_defs_eo[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_EO,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_EO,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_EO },
+            { "install", OPTION_VAL_INSTALL_EO },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_EO,
         NULL,
@@ -6562,20 +9606,26 @@ struct retro_core_option_v2_definition option_defs_eo[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_EO,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_EO,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_EO,
+        SHADPS4_GAME_RESOLUTION_INFO_0_EO,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_EO },
+            { "320x180",   OPTION_VAL_320X180_EO },
+            { "480x270",   OPTION_VAL_480X270_EO },
+            { "640x360",   OPTION_VAL_640X360_EO },
+            { "800x450",   OPTION_VAL_800X450_EO },
+            { "960x540",   OPTION_VAL_960X540_EO },
             { "1280x720",  OPTION_VAL_1280X720_EO },
             { "1920x1080", OPTION_VAL_1920X1080_EO },
             { "2560x1440", OPTION_VAL_2560X1440_EO },
             { "3840x2160", OPTION_VAL_3840X2160_EO },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -6679,6 +9729,59 @@ struct retro_core_option_v2_definition option_defs_eo[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_EO,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_EO,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_EO,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_EO,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_EO,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_EO,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_EO,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_EO,
         NULL,
         "video",
         {
@@ -6848,75 +9951,85 @@ struct retro_core_options_v2 options_eo = {
 
 /* RETRO_LANGUAGE_ES */
 
-#define CATEGORY_SYSTEM_LABEL_ES NULL
+#define CATEGORY_SYSTEM_LABEL_ES "Sistema"
 #define CATEGORY_SYSTEM_INFO_0_ES NULL
-#define CATEGORY_VIDEO_LABEL_ES NULL
+#define CATEGORY_VIDEO_LABEL_ES "Vídeo"
 #define CATEGORY_VIDEO_INFO_0_ES NULL
 #define CATEGORY_AUDIO_LABEL_ES NULL
 #define CATEGORY_AUDIO_INFO_0_ES NULL
-#define CATEGORY_TROPHIES_LABEL_ES NULL
+#define CATEGORY_TROPHIES_LABEL_ES "Trofeos"
 #define CATEGORY_TROPHIES_INFO_0_ES NULL
-#define CATEGORY_LOGGING_LABEL_ES NULL
+#define CATEGORY_LOGGING_LABEL_ES "Registros"
 #define CATEGORY_LOGGING_INFO_0_ES NULL
 #define SHADPS4_NEO_MODE_LABEL_ES NULL
 #define SHADPS4_NEO_MODE_INFO_0_ES NULL
 #define SHADPS4_CONSOLE_LANGUAGE_LABEL_ES NULL
 #define SHADPS4_CONSOLE_LANGUAGE_INFO_0_ES NULL
-#define OPTION_VAL_1_ES NULL
-#define OPTION_VAL_18_ES NULL
+#define OPTION_VAL_1_ES "Inglés (Estados Unidos)"
+#define OPTION_VAL_18_ES "Inglés (Reino Unido)"
 #define OPTION_VAL_21_ES NULL
 #define OPTION_VAL_23_ES NULL
-#define OPTION_VAL_14_ES NULL
-#define OPTION_VAL_6_ES NULL
-#define OPTION_VAL_12_ES NULL
+#define OPTION_VAL_14_ES "Danés"
+#define OPTION_VAL_6_ES "Holandés"
+#define OPTION_VAL_12_ES "Finlandés"
 #define OPTION_VAL_22_ES NULL
 #define OPTION_VAL_2_ES NULL
-#define OPTION_VAL_4_ES NULL
+#define OPTION_VAL_4_ES "Alemán"
 #define OPTION_VAL_25_ES NULL
 #define OPTION_VAL_24_ES NULL
 #define OPTION_VAL_29_ES NULL
-#define OPTION_VAL_5_ES NULL
-#define OPTION_VAL_0_ES NULL
-#define OPTION_VAL_9_ES NULL
+#define OPTION_VAL_5_ES "Italiano"
+#define OPTION_VAL_0_ES "Japonés"
+#define OPTION_VAL_9_ES "Coreano"
 #define OPTION_VAL_15_ES NULL
-#define OPTION_VAL_16_ES NULL
-#define OPTION_VAL_17_ES NULL
-#define OPTION_VAL_7_ES NULL
+#define OPTION_VAL_16_ES "Polaco"
+#define OPTION_VAL_17_ES "Portugués (Brasil)"
+#define OPTION_VAL_7_ES "Portugués (Portugal)"
 #define OPTION_VAL_26_ES NULL
-#define OPTION_VAL_8_ES NULL
-#define OPTION_VAL_11_ES NULL
+#define OPTION_VAL_8_ES "Ruso"
+#define OPTION_VAL_11_ES "Chino simplificado"
 #define OPTION_VAL_20_ES NULL
 #define OPTION_VAL_3_ES NULL
-#define OPTION_VAL_13_ES NULL
+#define OPTION_VAL_13_ES "Sueco"
 #define OPTION_VAL_27_ES NULL
-#define OPTION_VAL_10_ES NULL
-#define OPTION_VAL_19_ES NULL
+#define OPTION_VAL_10_ES "Chino tradicional"
+#define OPTION_VAL_19_ES "Turco"
 #define OPTION_VAL_30_ES NULL
 #define OPTION_VAL_28_ES NULL
 #define SHADPS4_DEV_KIT_LABEL_ES NULL
 #define SHADPS4_DEV_KIT_INFO_0_ES NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_ES NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_ES NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_ES NULL
-#define OPTION_VAL_512_ES NULL
-#define OPTION_VAL_1024_ES NULL
-#define OPTION_VAL_2048_ES NULL
-#define OPTION_VAL_3072_ES NULL
-#define OPTION_VAL_4096_ES NULL
-#define OPTION_VAL_6144_ES NULL
-#define OPTION_VAL_8192_ES NULL
-#define SHADPS4_CONFIRM_BUTTON_LABEL_ES NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_ES "No compartir"
+#define OPTION_VAL_512_ES "512 MB"
+#define OPTION_VAL_1024_ES "1 GB"
+#define OPTION_VAL_2048_ES "2 GB"
+#define OPTION_VAL_3072_ES "3 GB"
+#define OPTION_VAL_4096_ES "4 GB"
+#define OPTION_VAL_6144_ES "6 GB"
+#define OPTION_VAL_8192_ES "8 GB"
+#define SHADPS4_CONFIRM_BUTTON_LABEL_ES "Botón de confirmación"
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_ES NULL
-#define OPTION_VAL_CROSS_ES NULL
-#define OPTION_VAL_CIRCLE_ES NULL
+#define OPTION_VAL_CROSS_ES "Cruz"
+#define OPTION_VAL_CIRCLE_ES "Círculo"
 #define SHADPS4_NETWORK_LABEL_ES NULL
 #define SHADPS4_NETWORK_INFO_0_ES NULL
-#define SHADPS4_CONTROLLERS_LABEL_ES NULL
+#define SHADPS4_PKG_CONTENT_LABEL_ES NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_ES NULL
+#define OPTION_VAL_RUN_ES NULL
+#define OPTION_VAL_INSTALL_ES NULL
+#define SHADPS4_CONTROLLERS_LABEL_ES "Mandos"
 #define SHADPS4_CONTROLLERS_INFO_0_ES NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_ES NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_ES NULL
-#define SHADPS4_RESOLUTION_LABEL_ES NULL
-#define SHADPS4_RESOLUTION_INFO_0_ES NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_ES "Resolución"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_ES NULL
+#define OPTION_VAL_DEFAULT_ES NULL
+#define OPTION_VAL_320X180_ES NULL
+#define OPTION_VAL_480X270_ES NULL
+#define OPTION_VAL_640X360_ES NULL
+#define OPTION_VAL_800X450_ES NULL
+#define OPTION_VAL_960X540_ES NULL
 #define OPTION_VAL_1280X720_ES NULL
 #define OPTION_VAL_1920X1080_ES NULL
 #define OPTION_VAL_2560X1440_ES NULL
@@ -6928,16 +10041,16 @@ struct retro_core_options_v2 options_eo = {
 #define SHADPS4_RCAS_ATTENUATION_LABEL_ES NULL
 #define SHADPS4_RCAS_ATTENUATION_INFO_0_ES NULL
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_ES NULL
-#define OPTION_VAL_125_ES NULL
-#define OPTION_VAL_250_ES NULL
-#define OPTION_VAL_375_ES NULL
-#define OPTION_VAL_500_ES NULL
-#define OPTION_VAL_750_ES NULL
-#define OPTION_VAL_1000_ES NULL
+#define OPTION_VAL_125_ES "0,125"
+#define OPTION_VAL_250_ES "0,250"
+#define OPTION_VAL_375_ES "0,375"
+#define OPTION_VAL_500_ES "0,500"
+#define OPTION_VAL_750_ES "0,750"
+#define OPTION_VAL_1000_ES "1,000"
 #define OPTION_VAL_1500_ES NULL
 #define OPTION_VAL_2000_ES NULL
 #define OPTION_VAL_3000_ES NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_ES NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_ES "Frecuencia de VBLANKs"
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_ES NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_ES NULL
 #define OPTION_VAL_60_ES NULL
@@ -6947,43 +10060,49 @@ struct retro_core_options_v2 options_eo = {
 #define OPTION_VAL_240_ES NULL
 #define SHADPS4_READBACKS_LABEL_ES NULL
 #define SHADPS4_READBACKS_INFO_0_ES NULL
-#define OPTION_VAL_RELAXED_ES NULL
+#define OPTION_VAL_RELAXED_ES "Relajada"
 #define OPTION_VAL_PRECISE_ES NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_ES NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_ES NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_ES NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_ES NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_ES NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_ES NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_ES NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_ES NULL
+#define SHADPS4_GPU_FRAMES_LABEL_ES NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_ES NULL
 #define SHADPS4_SHADER_CACHE_LABEL_ES NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_ES NULL
 #define SHADPS4_SHOW_FPS_LABEL_ES NULL
 #define SHADPS4_SHOW_FPS_INFO_0_ES NULL
-#define SHADPS4_VOLUME_LABEL_ES NULL
+#define SHADPS4_VOLUME_LABEL_ES "Volumen"
 #define SHADPS4_VOLUME_INFO_0_ES NULL
-#define OPTION_VAL_0_SHADPS4_VOLUME_ES NULL
-#define OPTION_VAL_10_SHADPS4_VOLUME_ES NULL
-#define OPTION_VAL_20_SHADPS4_VOLUME_ES NULL
-#define OPTION_VAL_30_SHADPS4_VOLUME_ES NULL
-#define OPTION_VAL_40_ES NULL
-#define OPTION_VAL_50_ES NULL
-#define OPTION_VAL_60_SHADPS4_VOLUME_ES NULL
-#define OPTION_VAL_70_ES NULL
-#define OPTION_VAL_80_ES NULL
-#define OPTION_VAL_90_SHADPS4_VOLUME_ES NULL
-#define OPTION_VAL_100_ES NULL
-#define OPTION_VAL_125_SHADPS4_VOLUME_ES NULL
-#define OPTION_VAL_150_ES NULL
-#define OPTION_VAL_200_ES NULL
-#define OPTION_VAL_300_ES NULL
-#define OPTION_VAL_400_ES NULL
-#define OPTION_VAL_500_SHADPS4_VOLUME_ES NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_ES "0 %"
+#define OPTION_VAL_10_SHADPS4_VOLUME_ES "10 %"
+#define OPTION_VAL_20_SHADPS4_VOLUME_ES "20 %"
+#define OPTION_VAL_30_SHADPS4_VOLUME_ES "30 %"
+#define OPTION_VAL_40_ES "40 %"
+#define OPTION_VAL_50_ES "50 %"
+#define OPTION_VAL_60_SHADPS4_VOLUME_ES "60 %"
+#define OPTION_VAL_70_ES "70 %"
+#define OPTION_VAL_80_ES "80 %"
+#define OPTION_VAL_90_SHADPS4_VOLUME_ES "90 %"
+#define OPTION_VAL_100_ES "100 %"
+#define OPTION_VAL_125_SHADPS4_VOLUME_ES "125 %"
+#define OPTION_VAL_150_ES "150 %"
+#define OPTION_VAL_200_ES "200 %"
+#define OPTION_VAL_300_ES "300 %"
+#define OPTION_VAL_400_ES "400 %"
+#define OPTION_VAL_500_SHADPS4_VOLUME_ES "500 %"
 #define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_ES NULL
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_ES NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_ES NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_ES NULL
-#define OPTION_VAL_LEFT_ES NULL
-#define OPTION_VAL_RIGHT_ES NULL
-#define OPTION_VAL_TOP_ES NULL
-#define OPTION_VAL_BOTTOM_ES NULL
+#define OPTION_VAL_LEFT_ES "Izquierda"
+#define OPTION_VAL_RIGHT_ES "Derecha"
+#define OPTION_VAL_TOP_ES "Inicio"
+#define OPTION_VAL_BOTTOM_ES "Giro de 180°"
 #define SHADPS4_TROPHY_DURATION_LABEL_ES NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_ES NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_ES NULL
@@ -7151,6 +10270,20 @@ struct retro_core_option_v2_definition option_defs_es[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_ES,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_ES,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_ES },
+            { "install", OPTION_VAL_INSTALL_ES },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_ES,
         NULL,
@@ -7181,20 +10314,26 @@ struct retro_core_option_v2_definition option_defs_es[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_ES,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_ES,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_ES,
+        SHADPS4_GAME_RESOLUTION_INFO_0_ES,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_ES },
+            { "320x180",   OPTION_VAL_320X180_ES },
+            { "480x270",   OPTION_VAL_480X270_ES },
+            { "640x360",   OPTION_VAL_640X360_ES },
+            { "800x450",   OPTION_VAL_800X450_ES },
+            { "960x540",   OPTION_VAL_960X540_ES },
             { "1280x720",  OPTION_VAL_1280X720_ES },
             { "1920x1080", OPTION_VAL_1920X1080_ES },
             { "2560x1440", OPTION_VAL_2560X1440_ES },
             { "3840x2160", OPTION_VAL_3840X2160_ES },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -7298,6 +10437,59 @@ struct retro_core_option_v2_definition option_defs_es[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_ES,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_ES,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_ES,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_ES,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_ES,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_ES,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_ES,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_ES,
         NULL,
         "video",
         {
@@ -7467,15 +10659,15 @@ struct retro_core_options_v2 options_es = {
 
 /* RETRO_LANGUAGE_FA */
 
-#define CATEGORY_SYSTEM_LABEL_FA NULL
+#define CATEGORY_SYSTEM_LABEL_FA "سیستم"
 #define CATEGORY_SYSTEM_INFO_0_FA NULL
-#define CATEGORY_VIDEO_LABEL_FA NULL
+#define CATEGORY_VIDEO_LABEL_FA "ویدیو"
 #define CATEGORY_VIDEO_INFO_0_FA NULL
-#define CATEGORY_AUDIO_LABEL_FA NULL
+#define CATEGORY_AUDIO_LABEL_FA "صدا"
 #define CATEGORY_AUDIO_INFO_0_FA NULL
 #define CATEGORY_TROPHIES_LABEL_FA NULL
 #define CATEGORY_TROPHIES_INFO_0_FA NULL
-#define CATEGORY_LOGGING_LABEL_FA NULL
+#define CATEGORY_LOGGING_LABEL_FA "ثبت گزارش‌ها"
 #define CATEGORY_LOGGING_INFO_0_FA NULL
 #define SHADPS4_NEO_MODE_LABEL_FA NULL
 #define SHADPS4_NEO_MODE_INFO_0_FA NULL
@@ -7516,7 +10708,7 @@ struct retro_core_options_v2 options_es = {
 #define SHADPS4_DEV_KIT_INFO_0_FA NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_FA NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_FA NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_FA NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_FA "هیچکدام"
 #define OPTION_VAL_512_FA NULL
 #define OPTION_VAL_1024_FA NULL
 #define OPTION_VAL_2048_FA NULL
@@ -7530,12 +10722,22 @@ struct retro_core_options_v2 options_es = {
 #define OPTION_VAL_CIRCLE_FA NULL
 #define SHADPS4_NETWORK_LABEL_FA NULL
 #define SHADPS4_NETWORK_INFO_0_FA NULL
+#define SHADPS4_PKG_CONTENT_LABEL_FA NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_FA NULL
+#define OPTION_VAL_RUN_FA NULL
+#define OPTION_VAL_INSTALL_FA NULL
 #define SHADPS4_CONTROLLERS_LABEL_FA NULL
 #define SHADPS4_CONTROLLERS_INFO_0_FA NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_FA NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_FA NULL
-#define SHADPS4_RESOLUTION_LABEL_FA NULL
-#define SHADPS4_RESOLUTION_INFO_0_FA NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_FA NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_FA NULL
+#define OPTION_VAL_DEFAULT_FA NULL
+#define OPTION_VAL_320X180_FA NULL
+#define OPTION_VAL_480X270_FA NULL
+#define OPTION_VAL_640X360_FA NULL
+#define OPTION_VAL_800X450_FA NULL
+#define OPTION_VAL_960X540_FA NULL
 #define OPTION_VAL_1280X720_FA NULL
 #define OPTION_VAL_1920X1080_FA NULL
 #define OPTION_VAL_2560X1440_FA NULL
@@ -7559,7 +10761,7 @@ struct retro_core_options_v2 options_es = {
 #define SHADPS4_VBLANK_FREQUENCY_LABEL_FA NULL
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_FA NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_FA NULL
-#define OPTION_VAL_60_FA NULL
+#define OPTION_VAL_60_FA "۶۰ هرتز"
 #define OPTION_VAL_90_FA NULL
 #define OPTION_VAL_120_FA NULL
 #define OPTION_VAL_144_FA NULL
@@ -7572,11 +10774,17 @@ struct retro_core_options_v2 options_es = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_FA NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_FA NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_FA NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_FA NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_FA NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_FA NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_FA NULL
+#define SHADPS4_GPU_FRAMES_LABEL_FA NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_FA NULL
 #define SHADPS4_SHADER_CACHE_LABEL_FA NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_FA NULL
 #define SHADPS4_SHOW_FPS_LABEL_FA NULL
 #define SHADPS4_SHOW_FPS_INFO_0_FA NULL
-#define SHADPS4_VOLUME_LABEL_FA NULL
+#define SHADPS4_VOLUME_LABEL_FA "حجم صدا"
 #define SHADPS4_VOLUME_INFO_0_FA NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_FA NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_FA NULL
@@ -7770,6 +10978,20 @@ struct retro_core_option_v2_definition option_defs_fa[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_FA,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_FA,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_FA },
+            { "install", OPTION_VAL_INSTALL_FA },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_FA,
         NULL,
@@ -7800,20 +11022,26 @@ struct retro_core_option_v2_definition option_defs_fa[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_FA,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_FA,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_FA,
+        SHADPS4_GAME_RESOLUTION_INFO_0_FA,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_FA },
+            { "320x180",   OPTION_VAL_320X180_FA },
+            { "480x270",   OPTION_VAL_480X270_FA },
+            { "640x360",   OPTION_VAL_640X360_FA },
+            { "800x450",   OPTION_VAL_800X450_FA },
+            { "960x540",   OPTION_VAL_960X540_FA },
             { "1280x720",  OPTION_VAL_1280X720_FA },
             { "1920x1080", OPTION_VAL_1920X1080_FA },
             { "2560x1440", OPTION_VAL_2560X1440_FA },
             { "3840x2160", OPTION_VAL_3840X2160_FA },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -7917,6 +11145,59 @@ struct retro_core_option_v2_definition option_defs_fa[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_FA,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_FA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_FA,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_FA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_FA,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_FA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_FA,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_FA,
         NULL,
         "video",
         {
@@ -8086,15 +11367,15 @@ struct retro_core_options_v2 options_fa = {
 
 /* RETRO_LANGUAGE_FI */
 
-#define CATEGORY_SYSTEM_LABEL_FI NULL
+#define CATEGORY_SYSTEM_LABEL_FI "Järjestelmä"
 #define CATEGORY_SYSTEM_INFO_0_FI NULL
 #define CATEGORY_VIDEO_LABEL_FI NULL
 #define CATEGORY_VIDEO_INFO_0_FI NULL
-#define CATEGORY_AUDIO_LABEL_FI NULL
+#define CATEGORY_AUDIO_LABEL_FI "Ääni"
 #define CATEGORY_AUDIO_INFO_0_FI NULL
 #define CATEGORY_TROPHIES_LABEL_FI NULL
 #define CATEGORY_TROPHIES_INFO_0_FI NULL
-#define CATEGORY_LOGGING_LABEL_FI NULL
+#define CATEGORY_LOGGING_LABEL_FI "Lokiin kirjaus"
 #define CATEGORY_LOGGING_INFO_0_FI NULL
 #define SHADPS4_NEO_MODE_LABEL_FI NULL
 #define SHADPS4_NEO_MODE_INFO_0_FI NULL
@@ -8135,26 +11416,36 @@ struct retro_core_options_v2 options_fa = {
 #define SHADPS4_DEV_KIT_INFO_0_FI NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_FI NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_FI NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_FI NULL
-#define OPTION_VAL_512_FI NULL
-#define OPTION_VAL_1024_FI NULL
-#define OPTION_VAL_2048_FI NULL
-#define OPTION_VAL_3072_FI NULL
-#define OPTION_VAL_4096_FI NULL
-#define OPTION_VAL_6144_FI NULL
-#define OPTION_VAL_8192_FI NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_FI "Ei mitään"
+#define OPTION_VAL_512_FI "512 Mt"
+#define OPTION_VAL_1024_FI "1 Gt"
+#define OPTION_VAL_2048_FI "2 Gt"
+#define OPTION_VAL_3072_FI "3 Gt"
+#define OPTION_VAL_4096_FI "4 Gt"
+#define OPTION_VAL_6144_FI "6 Gt"
+#define OPTION_VAL_8192_FI "8 Gt"
 #define SHADPS4_CONFIRM_BUTTON_LABEL_FI NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_FI NULL
-#define OPTION_VAL_CROSS_FI NULL
+#define OPTION_VAL_CROSS_FI "Risti"
 #define OPTION_VAL_CIRCLE_FI NULL
 #define SHADPS4_NETWORK_LABEL_FI NULL
 #define SHADPS4_NETWORK_INFO_0_FI NULL
+#define SHADPS4_PKG_CONTENT_LABEL_FI NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_FI NULL
+#define OPTION_VAL_RUN_FI NULL
+#define OPTION_VAL_INSTALL_FI NULL
 #define SHADPS4_CONTROLLERS_LABEL_FI NULL
 #define SHADPS4_CONTROLLERS_INFO_0_FI NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_FI NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_FI NULL
-#define SHADPS4_RESOLUTION_LABEL_FI NULL
-#define SHADPS4_RESOLUTION_INFO_0_FI NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_FI NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_FI NULL
+#define OPTION_VAL_DEFAULT_FI NULL
+#define OPTION_VAL_320X180_FI NULL
+#define OPTION_VAL_480X270_FI NULL
+#define OPTION_VAL_640X360_FI NULL
+#define OPTION_VAL_800X450_FI NULL
+#define OPTION_VAL_960X540_FI NULL
 #define OPTION_VAL_1280X720_FI NULL
 #define OPTION_VAL_1920X1080_FI NULL
 #define OPTION_VAL_2560X1440_FI NULL
@@ -8191,36 +11482,42 @@ struct retro_core_options_v2 options_fa = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_FI NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_FI NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_FI NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_FI NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_FI NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_FI NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_FI NULL
+#define SHADPS4_GPU_FRAMES_LABEL_FI NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_FI NULL
 #define SHADPS4_SHADER_CACHE_LABEL_FI NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_FI NULL
 #define SHADPS4_SHOW_FPS_LABEL_FI NULL
 #define SHADPS4_SHOW_FPS_INFO_0_FI NULL
-#define SHADPS4_VOLUME_LABEL_FI NULL
+#define SHADPS4_VOLUME_LABEL_FI "Äänenvoimakkuus"
 #define SHADPS4_VOLUME_INFO_0_FI NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_FI NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_FI NULL
-#define OPTION_VAL_20_SHADPS4_VOLUME_FI NULL
-#define OPTION_VAL_30_SHADPS4_VOLUME_FI NULL
-#define OPTION_VAL_40_FI NULL
-#define OPTION_VAL_50_FI NULL
-#define OPTION_VAL_60_SHADPS4_VOLUME_FI NULL
-#define OPTION_VAL_70_FI NULL
-#define OPTION_VAL_80_FI NULL
-#define OPTION_VAL_90_SHADPS4_VOLUME_FI NULL
-#define OPTION_VAL_100_FI NULL
-#define OPTION_VAL_125_SHADPS4_VOLUME_FI NULL
-#define OPTION_VAL_150_FI NULL
-#define OPTION_VAL_200_FI NULL
-#define OPTION_VAL_300_FI NULL
-#define OPTION_VAL_400_FI NULL
-#define OPTION_VAL_500_SHADPS4_VOLUME_FI NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_FI "20 %"
+#define OPTION_VAL_30_SHADPS4_VOLUME_FI "30 %"
+#define OPTION_VAL_40_FI "40 %"
+#define OPTION_VAL_50_FI "50 %"
+#define OPTION_VAL_60_SHADPS4_VOLUME_FI "60 %"
+#define OPTION_VAL_70_FI "70 %"
+#define OPTION_VAL_80_FI "80 %"
+#define OPTION_VAL_90_SHADPS4_VOLUME_FI "90 %"
+#define OPTION_VAL_100_FI "100 %"
+#define OPTION_VAL_125_SHADPS4_VOLUME_FI "125 %"
+#define OPTION_VAL_150_FI "150 %"
+#define OPTION_VAL_200_FI "200 %"
+#define OPTION_VAL_300_FI "300 %"
+#define OPTION_VAL_400_FI "400 %"
+#define OPTION_VAL_500_SHADPS4_VOLUME_FI "500 %"
 #define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_FI NULL
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_FI NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_FI NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_FI NULL
 #define OPTION_VAL_LEFT_FI NULL
 #define OPTION_VAL_RIGHT_FI NULL
-#define OPTION_VAL_TOP_FI NULL
+#define OPTION_VAL_TOP_FI "Yläreuna"
 #define OPTION_VAL_BOTTOM_FI NULL
 #define SHADPS4_TROPHY_DURATION_LABEL_FI NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_FI NULL
@@ -8389,6 +11686,20 @@ struct retro_core_option_v2_definition option_defs_fi[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_FI,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_FI,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_FI },
+            { "install", OPTION_VAL_INSTALL_FI },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_FI,
         NULL,
@@ -8419,20 +11730,26 @@ struct retro_core_option_v2_definition option_defs_fi[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_FI,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_FI,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_FI,
+        SHADPS4_GAME_RESOLUTION_INFO_0_FI,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_FI },
+            { "320x180",   OPTION_VAL_320X180_FI },
+            { "480x270",   OPTION_VAL_480X270_FI },
+            { "640x360",   OPTION_VAL_640X360_FI },
+            { "800x450",   OPTION_VAL_800X450_FI },
+            { "960x540",   OPTION_VAL_960X540_FI },
             { "1280x720",  OPTION_VAL_1280X720_FI },
             { "1920x1080", OPTION_VAL_1920X1080_FI },
             { "2560x1440", OPTION_VAL_2560X1440_FI },
             { "3840x2160", OPTION_VAL_3840X2160_FI },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -8536,6 +11853,59 @@ struct retro_core_option_v2_definition option_defs_fi[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_FI,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_FI,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_FI,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_FI,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_FI,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_FI,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_FI,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_FI,
         NULL,
         "video",
         {
@@ -8705,15 +12075,15 @@ struct retro_core_options_v2 options_fi = {
 
 /* RETRO_LANGUAGE_FR */
 
-#define CATEGORY_SYSTEM_LABEL_FR NULL
+#define CATEGORY_SYSTEM_LABEL_FR "Système"
 #define CATEGORY_SYSTEM_INFO_0_FR NULL
-#define CATEGORY_VIDEO_LABEL_FR NULL
+#define CATEGORY_VIDEO_LABEL_FR "Vidéo"
 #define CATEGORY_VIDEO_INFO_0_FR NULL
-#define CATEGORY_AUDIO_LABEL_FR NULL
+#define CATEGORY_AUDIO_LABEL_FR "Audio "
 #define CATEGORY_AUDIO_INFO_0_FR NULL
 #define CATEGORY_TROPHIES_LABEL_FR NULL
 #define CATEGORY_TROPHIES_INFO_0_FR NULL
-#define CATEGORY_LOGGING_LABEL_FR NULL
+#define CATEGORY_LOGGING_LABEL_FR "Journalisation"
 #define CATEGORY_LOGGING_INFO_0_FR NULL
 #define SHADPS4_NEO_MODE_LABEL_FR NULL
 #define SHADPS4_NEO_MODE_INFO_0_FR NULL
@@ -8724,23 +12094,23 @@ struct retro_core_options_v2 options_fi = {
 #define OPTION_VAL_21_FR NULL
 #define OPTION_VAL_23_FR NULL
 #define OPTION_VAL_14_FR NULL
-#define OPTION_VAL_6_FR NULL
+#define OPTION_VAL_6_FR "Néerlandais"
 #define OPTION_VAL_12_FR NULL
 #define OPTION_VAL_22_FR NULL
 #define OPTION_VAL_2_FR NULL
-#define OPTION_VAL_4_FR NULL
+#define OPTION_VAL_4_FR "Allemand"
 #define OPTION_VAL_25_FR NULL
 #define OPTION_VAL_24_FR NULL
 #define OPTION_VAL_29_FR NULL
-#define OPTION_VAL_5_FR NULL
-#define OPTION_VAL_0_FR NULL
-#define OPTION_VAL_9_FR NULL
+#define OPTION_VAL_5_FR "Italien"
+#define OPTION_VAL_0_FR "Japonais"
+#define OPTION_VAL_9_FR "Coréen"
 #define OPTION_VAL_15_FR NULL
 #define OPTION_VAL_16_FR NULL
 #define OPTION_VAL_17_FR NULL
 #define OPTION_VAL_7_FR NULL
 #define OPTION_VAL_26_FR NULL
-#define OPTION_VAL_8_FR NULL
+#define OPTION_VAL_8_FR "Russe"
 #define OPTION_VAL_11_FR NULL
 #define OPTION_VAL_20_FR NULL
 #define OPTION_VAL_3_FR NULL
@@ -8754,26 +12124,36 @@ struct retro_core_options_v2 options_fi = {
 #define SHADPS4_DEV_KIT_INFO_0_FR NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_FR NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_FR NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_FR NULL
-#define OPTION_VAL_512_FR NULL
-#define OPTION_VAL_1024_FR NULL
-#define OPTION_VAL_2048_FR NULL
-#define OPTION_VAL_3072_FR NULL
-#define OPTION_VAL_4096_FR NULL
-#define OPTION_VAL_6144_FR NULL
-#define OPTION_VAL_8192_FR NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_FR "Ne pas partager"
+#define OPTION_VAL_512_FR "512 Mo"
+#define OPTION_VAL_1024_FR "1 Go"
+#define OPTION_VAL_2048_FR "2 Go"
+#define OPTION_VAL_3072_FR "3 Go"
+#define OPTION_VAL_4096_FR "4 Go"
+#define OPTION_VAL_6144_FR "6 Go"
+#define OPTION_VAL_8192_FR "8 Go"
 #define SHADPS4_CONFIRM_BUTTON_LABEL_FR NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_FR NULL
-#define OPTION_VAL_CROSS_FR NULL
+#define OPTION_VAL_CROSS_FR "Croix"
 #define OPTION_VAL_CIRCLE_FR NULL
 #define SHADPS4_NETWORK_LABEL_FR NULL
 #define SHADPS4_NETWORK_INFO_0_FR NULL
+#define SHADPS4_PKG_CONTENT_LABEL_FR NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_FR NULL
+#define OPTION_VAL_RUN_FR NULL
+#define OPTION_VAL_INSTALL_FR NULL
 #define SHADPS4_CONTROLLERS_LABEL_FR NULL
 #define SHADPS4_CONTROLLERS_INFO_0_FR NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_FR NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_FR NULL
-#define SHADPS4_RESOLUTION_LABEL_FR NULL
-#define SHADPS4_RESOLUTION_INFO_0_FR NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_FR "Résolution"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_FR NULL
+#define OPTION_VAL_DEFAULT_FR NULL
+#define OPTION_VAL_320X180_FR NULL
+#define OPTION_VAL_480X270_FR NULL
+#define OPTION_VAL_640X360_FR NULL
+#define OPTION_VAL_800X450_FR NULL
+#define OPTION_VAL_960X540_FR NULL
 #define OPTION_VAL_1280X720_FR NULL
 #define OPTION_VAL_1920X1080_FR NULL
 #define OPTION_VAL_2560X1440_FR NULL
@@ -8785,16 +12165,16 @@ struct retro_core_options_v2 options_fi = {
 #define SHADPS4_RCAS_ATTENUATION_LABEL_FR NULL
 #define SHADPS4_RCAS_ATTENUATION_INFO_0_FR NULL
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_FR NULL
-#define OPTION_VAL_125_FR NULL
-#define OPTION_VAL_250_FR NULL
-#define OPTION_VAL_375_FR NULL
-#define OPTION_VAL_500_FR NULL
-#define OPTION_VAL_750_FR NULL
-#define OPTION_VAL_1000_FR NULL
+#define OPTION_VAL_125_FR "0,125"
+#define OPTION_VAL_250_FR "0,250"
+#define OPTION_VAL_375_FR "0,375"
+#define OPTION_VAL_500_FR "0,500"
+#define OPTION_VAL_750_FR "0,750"
+#define OPTION_VAL_1000_FR "1,000"
 #define OPTION_VAL_1500_FR NULL
 #define OPTION_VAL_2000_FR NULL
 #define OPTION_VAL_3000_FR NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_FR NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_FR "Fréquence de rafraîchissement vertical"
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_FR NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_FR NULL
 #define OPTION_VAL_60_FR NULL
@@ -8804,12 +12184,18 @@ struct retro_core_options_v2 options_fi = {
 #define OPTION_VAL_240_FR NULL
 #define SHADPS4_READBACKS_LABEL_FR NULL
 #define SHADPS4_READBACKS_INFO_0_FR NULL
-#define OPTION_VAL_RELAXED_FR NULL
+#define OPTION_VAL_RELAXED_FR "Assouplie"
 #define OPTION_VAL_PRECISE_FR NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_FR NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_FR NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_FR NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_FR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_FR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_FR NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_FR NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_FR NULL
+#define SHADPS4_GPU_FRAMES_LABEL_FR NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_FR NULL
 #define SHADPS4_SHADER_CACHE_LABEL_FR NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_FR NULL
 #define SHADPS4_SHOW_FPS_LABEL_FR NULL
@@ -8818,29 +12204,29 @@ struct retro_core_options_v2 options_fi = {
 #define SHADPS4_VOLUME_INFO_0_FR NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_FR NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_FR NULL
-#define OPTION_VAL_20_SHADPS4_VOLUME_FR NULL
-#define OPTION_VAL_30_SHADPS4_VOLUME_FR NULL
-#define OPTION_VAL_40_FR NULL
-#define OPTION_VAL_50_FR NULL
-#define OPTION_VAL_60_SHADPS4_VOLUME_FR NULL
-#define OPTION_VAL_70_FR NULL
-#define OPTION_VAL_80_FR NULL
-#define OPTION_VAL_90_SHADPS4_VOLUME_FR NULL
-#define OPTION_VAL_100_FR NULL
-#define OPTION_VAL_125_SHADPS4_VOLUME_FR NULL
-#define OPTION_VAL_150_FR NULL
-#define OPTION_VAL_200_FR NULL
-#define OPTION_VAL_300_FR NULL
-#define OPTION_VAL_400_FR NULL
-#define OPTION_VAL_500_SHADPS4_VOLUME_FR NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_FR "20 %"
+#define OPTION_VAL_30_SHADPS4_VOLUME_FR "30 %"
+#define OPTION_VAL_40_FR "40 %"
+#define OPTION_VAL_50_FR "50 %"
+#define OPTION_VAL_60_SHADPS4_VOLUME_FR "60 %"
+#define OPTION_VAL_70_FR "70 %"
+#define OPTION_VAL_80_FR "80 %"
+#define OPTION_VAL_90_SHADPS4_VOLUME_FR "90 %"
+#define OPTION_VAL_100_FR "100 %"
+#define OPTION_VAL_125_SHADPS4_VOLUME_FR "125 %"
+#define OPTION_VAL_150_FR "150 %"
+#define OPTION_VAL_200_FR "200 %"
+#define OPTION_VAL_300_FR "300 %"
+#define OPTION_VAL_400_FR "400 %"
+#define OPTION_VAL_500_SHADPS4_VOLUME_FR "500 %"
 #define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_FR NULL
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_FR NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_FR NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_FR NULL
 #define OPTION_VAL_LEFT_FR NULL
 #define OPTION_VAL_RIGHT_FR NULL
-#define OPTION_VAL_TOP_FR NULL
-#define OPTION_VAL_BOTTOM_FR NULL
+#define OPTION_VAL_TOP_FR "Haut"
+#define OPTION_VAL_BOTTOM_FR "Bas"
 #define SHADPS4_TROPHY_DURATION_LABEL_FR NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_FR NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_FR NULL
@@ -9008,6 +12394,20 @@ struct retro_core_option_v2_definition option_defs_fr[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_FR,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_FR,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_FR },
+            { "install", OPTION_VAL_INSTALL_FR },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_FR,
         NULL,
@@ -9038,20 +12438,26 @@ struct retro_core_option_v2_definition option_defs_fr[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_FR,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_FR,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_FR,
+        SHADPS4_GAME_RESOLUTION_INFO_0_FR,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_FR },
+            { "320x180",   OPTION_VAL_320X180_FR },
+            { "480x270",   OPTION_VAL_480X270_FR },
+            { "640x360",   OPTION_VAL_640X360_FR },
+            { "800x450",   OPTION_VAL_800X450_FR },
+            { "960x540",   OPTION_VAL_960X540_FR },
             { "1280x720",  OPTION_VAL_1280X720_FR },
             { "1920x1080", OPTION_VAL_1920X1080_FR },
             { "2560x1440", OPTION_VAL_2560X1440_FR },
             { "3840x2160", OPTION_VAL_3840X2160_FR },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -9155,6 +12561,59 @@ struct retro_core_option_v2_definition option_defs_fr[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_FR,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_FR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_FR,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_FR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_FR,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_FR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_FR,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_FR,
         NULL,
         "video",
         {
@@ -9324,56 +12783,56 @@ struct retro_core_options_v2 options_fr = {
 
 /* RETRO_LANGUAGE_GA */
 
-#define CATEGORY_SYSTEM_LABEL_GA NULL
-#define CATEGORY_SYSTEM_INFO_0_GA NULL
-#define CATEGORY_VIDEO_LABEL_GA NULL
-#define CATEGORY_VIDEO_INFO_0_GA NULL
-#define CATEGORY_AUDIO_LABEL_GA NULL
-#define CATEGORY_AUDIO_INFO_0_GA NULL
-#define CATEGORY_TROPHIES_LABEL_GA NULL
-#define CATEGORY_TROPHIES_INFO_0_GA NULL
-#define CATEGORY_LOGGING_LABEL_GA NULL
-#define CATEGORY_LOGGING_INFO_0_GA NULL
-#define SHADPS4_NEO_MODE_LABEL_GA NULL
-#define SHADPS4_NEO_MODE_INFO_0_GA NULL
-#define SHADPS4_CONSOLE_LANGUAGE_LABEL_GA NULL
-#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_GA NULL
-#define OPTION_VAL_1_GA NULL
-#define OPTION_VAL_18_GA NULL
-#define OPTION_VAL_21_GA NULL
-#define OPTION_VAL_23_GA NULL
-#define OPTION_VAL_14_GA NULL
-#define OPTION_VAL_6_GA NULL
-#define OPTION_VAL_12_GA NULL
-#define OPTION_VAL_22_GA NULL
-#define OPTION_VAL_2_GA NULL
-#define OPTION_VAL_4_GA NULL
-#define OPTION_VAL_25_GA NULL
-#define OPTION_VAL_24_GA NULL
-#define OPTION_VAL_29_GA NULL
-#define OPTION_VAL_5_GA NULL
-#define OPTION_VAL_0_GA NULL
-#define OPTION_VAL_9_GA NULL
-#define OPTION_VAL_15_GA NULL
-#define OPTION_VAL_16_GA NULL
-#define OPTION_VAL_17_GA NULL
-#define OPTION_VAL_7_GA NULL
-#define OPTION_VAL_26_GA NULL
-#define OPTION_VAL_8_GA NULL
-#define OPTION_VAL_11_GA NULL
-#define OPTION_VAL_20_GA NULL
-#define OPTION_VAL_3_GA NULL
-#define OPTION_VAL_13_GA NULL
-#define OPTION_VAL_27_GA NULL
-#define OPTION_VAL_10_GA NULL
-#define OPTION_VAL_19_GA NULL
-#define OPTION_VAL_30_GA NULL
-#define OPTION_VAL_28_GA NULL
-#define SHADPS4_DEV_KIT_LABEL_GA NULL
-#define SHADPS4_DEV_KIT_INFO_0_GA NULL
-#define SHADPS4_EXTRA_MEMORY_LABEL_GA NULL
-#define SHADPS4_EXTRA_MEMORY_INFO_0_GA NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_GA NULL
+#define CATEGORY_SYSTEM_LABEL_GA "Córas"
+#define CATEGORY_SYSTEM_INFO_0_GA "Socruithe an chonsóil insamhailte."
+#define CATEGORY_VIDEO_LABEL_GA "Físeán"
+#define CATEGORY_VIDEO_INFO_0_GA "Socruithe an phictiúir: a mhéid, uasghrádú scála agus uainiú na bhfrámaí."
+#define CATEGORY_AUDIO_LABEL_GA "Fuaim"
+#define CATEGORY_AUDIO_INFO_0_GA "Socruithe fuaime."
+#define CATEGORY_TROPHIES_LABEL_GA "Trófaithe"
+#define CATEGORY_TROPHIES_INFO_0_GA "Socruithe do na fógraí trófaithe."
+#define CATEGORY_LOGGING_LABEL_GA "Logáil"
+#define CATEGORY_LOGGING_INFO_0_GA "Socruithe loga an insamhlóra."
+#define SHADPS4_NEO_MODE_LABEL_GA "Mód PS4 Pro"
+#define SHADPS4_NEO_MODE_INFO_0_GA "Ritheann sé an cluiche mar atá ar PS4 Pro. D’fhéadfadh cluichí a bhfuil tacaíocht Pro acu rindreáil ag taifeach nó ráta fráma níos airde; bíonn roinnt cluichí níos lú cobhsaí leis."
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_GA "Teanga an Chonsóil"
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_GA "An teanga chórais a thuairiscíonn an consól don chluiche. Úsáideann cluichí a thacaíonn leis an teanga sin í dá gcuid téacsanna agus guthanna."
+#define OPTION_VAL_1_GA "Béarla (Stáit Aontaithe)"
+#define OPTION_VAL_18_GA "Béarla (An Ríocht Aontaithe)"
+#define OPTION_VAL_21_GA "Araibis"
+#define OPTION_VAL_23_GA "Seiceach"
+#define OPTION_VAL_14_GA "Danmhairgis"
+#define OPTION_VAL_6_GA "Ollannais"
+#define OPTION_VAL_12_GA "Fionlainnis"
+#define OPTION_VAL_22_GA "Fraincis (Ceanada)"
+#define OPTION_VAL_2_GA "Fraincis (an Fhrainc)"
+#define OPTION_VAL_4_GA "Gearmáinis"
+#define OPTION_VAL_25_GA "Gréigis"
+#define OPTION_VAL_24_GA "Ungáiris"
+#define OPTION_VAL_29_GA "Indinéisis"
+#define OPTION_VAL_5_GA "Iodáilis"
+#define OPTION_VAL_0_GA "Seapáinis"
+#define OPTION_VAL_9_GA "Cóiréis"
+#define OPTION_VAL_15_GA "Ioruais (Bokmål)"
+#define OPTION_VAL_16_GA "Polainnis"
+#define OPTION_VAL_17_GA "Portaingéilis (An Bhrasaíl)"
+#define OPTION_VAL_7_GA "Portaingéilis (An Phortaingéil)"
+#define OPTION_VAL_26_GA "Rómáinis"
+#define OPTION_VAL_8_GA "Rúisis"
+#define OPTION_VAL_11_GA "Sínis Simplithe"
+#define OPTION_VAL_20_GA "Spáinnis (Meiriceá Laidineach)"
+#define OPTION_VAL_3_GA "Spáinnis (an Spáinn)"
+#define OPTION_VAL_13_GA "Sualainnis"
+#define OPTION_VAL_27_GA "Táinis"
+#define OPTION_VAL_10_GA "Sínis Thraidisiúnta"
+#define OPTION_VAL_19_GA "Tuircis"
+#define OPTION_VAL_30_GA "Úcráinis"
+#define OPTION_VAL_28_GA "Vítneamais"
+#define SHADPS4_DEV_KIT_LABEL_GA "Mód Consóil an Fheiste Forbartha"
+#define SHADPS4_DEV_KIT_INFO_0_GA "Ritheann sé an cluiche mar atá sé ar threalamh forbartha, a bhfuil níos mó cuimhne aige ná consól miondíola. Bíonn gá leis i gcás cúpla cluiche agus formhór na n-uirlisí dífhabhtaithe baile."
+#define SHADPS4_EXTRA_MEMORY_LABEL_GA "Cuimhne Bhreise"
+#define SHADPS4_EXTRA_MEMORY_INFO_0_GA "Cuireann sé níos mó cuimhne ar fáil don chluiche ná mar atá ag an gconsól féin. Cuidíonn sé le cluichí a ritheann as cuimhne le linn aithrise; mura bhfuil gá leis sin, fág mar 'none' é."
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_GA "Dada"
 #define OPTION_VAL_512_GA NULL
 #define OPTION_VAL_1024_GA NULL
 #define OPTION_VAL_2048_GA NULL
@@ -9381,28 +12840,38 @@ struct retro_core_options_v2 options_fr = {
 #define OPTION_VAL_4096_GA NULL
 #define OPTION_VAL_6144_GA NULL
 #define OPTION_VAL_8192_GA NULL
-#define SHADPS4_CONFIRM_BUTTON_LABEL_GA NULL
-#define SHADPS4_CONFIRM_BUTTON_INFO_0_GA NULL
-#define OPTION_VAL_CROSS_GA NULL
-#define OPTION_VAL_CIRCLE_GA NULL
-#define SHADPS4_NETWORK_LABEL_GA NULL
-#define SHADPS4_NETWORK_INFO_0_GA NULL
-#define SHADPS4_CONTROLLERS_LABEL_GA NULL
-#define SHADPS4_CONTROLLERS_INFO_0_GA NULL
-#define SHADPS4_SHOW_SPLASH_LABEL_GA NULL
-#define SHADPS4_SHOW_SPLASH_INFO_0_GA NULL
-#define SHADPS4_RESOLUTION_LABEL_GA NULL
-#define SHADPS4_RESOLUTION_INFO_0_GA NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_GA "Cnaipe Deimhnithe"
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_GA "Léirmhínítear na cnaipí i ndialoga an chórais mar dhearbhú. Is é an cnaipe 'Cros' an leagan amach an Iarthair, agus is é an cnaipe 'Ciorcal' an leagan amach Seapánach."
+#define OPTION_VAL_CROSS_GA "Cros"
+#define OPTION_VAL_CIRCLE_GA "Ciorcal"
+#define SHADPS4_NETWORK_LABEL_GA "Ceangailte leis an Líonra"
+#define SHADPS4_NETWORK_INFO_0_GA "Cuireann sé in iúl don chluiche go bhfuil an consól ceangailte le líonra. Teastaíonn sé seo ó chuid de na cluichí chun tosú, agus fanann cinn eile le seirbhísí ar líne nach bhfuil ar fáil."
+#define SHADPS4_PKG_CONTENT_LABEL_GA "Ábhar an Phacáiste"
+#define SHADPS4_PKG_CONTENT_INFO_0_GA "An chaoi a ritheann cluiche a luchtú mar chomhad PKG. Nuair a ritheann cluiche ó chomhad PKG, léitear na comhaid go díreach ón gcomhad PKG féin, rud a chiallaíonn nach bhfuil gá le spás ar an diosca. Má roghnaítear an cluiche a shuiteáil, díphacáiltear an cluiche, an nuashonrú, agus an t-ábhar breise isteach i bhfillteán an chórais; ritheann an cluiche ón áit sin ansin. Tá an modh seo níos tapúla ó thaobh léitheoireachta de má tá an tiomántán nó an gléas mall, ach tógann sé an oiread spáis is a theastaíonn don chluiche ar fad."
+#define OPTION_VAL_RUN_GA "Rith ó PKG"
+#define OPTION_VAL_INSTALL_GA "Suiteáil"
+#define SHADPS4_CONTROLLERS_LABEL_GA "Rialaitheoirí"
+#define SHADPS4_CONTROLLERS_INFO_0_GA "Cé mhéad rialtóir atá ceangailte leis an gconsól, ó phoirt 1 go 4 an tosaigh. Logálann gach duine acu úsáideoir an uimhir imreora sin isteach, mar a dhéanann rialtóir a phlugáil isteach; athraíonn roinnt cluichí an chaoi a dtosaíonn siad nuair a bhíonn níos mó ná rialtóir amháin ceangailte."
+#define SHADPS4_SHOW_SPLASH_LABEL_GA "Taispeáin Scáileán Tosaithe"
+#define SHADPS4_SHOW_SPLASH_INFO_0_GA "Taispeánann sé íomhá thús an chluiche agus é ag tosú."
+#define SHADPS4_GAME_RESOLUTION_LABEL_GA "Rún"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_GA "Méid an phictiúir, agus méid rindreáil an chluiche. Réamhshocrú: déanann an cluiche rindreáil ag a réiteach féin, agus bíonn an pictiúr den mhéid sin. Má roghnaítear méid atá níos lú ná réiteach dúchais an chluiche, déanann an cluiche rindreáil ag an méid sin; laghdaíonn sé seo an t-ualach ar GPU mall go mór, ach d’fhéadfadh fadhbanna teacht chun cinn le héifeachtaí a bhíonn ag brath ar an méid iomlán. Má roghnaítear méid atá níos mó ná réiteach dúchais an chluiche, déanann an cluiche rindreáil ag a réiteach féin agus déantar an pictiúr a mhéadú. Teastaíonn atosú."
+#define OPTION_VAL_DEFAULT_GA "Réamhshocrú (taifeach an chluiche)"
+#define OPTION_VAL_320X180_GA NULL
+#define OPTION_VAL_480X270_GA NULL
+#define OPTION_VAL_640X360_GA NULL
+#define OPTION_VAL_800X450_GA NULL
+#define OPTION_VAL_960X540_GA NULL
 #define OPTION_VAL_1280X720_GA NULL
 #define OPTION_VAL_1920X1080_GA NULL
 #define OPTION_VAL_2560X1440_GA NULL
 #define OPTION_VAL_3840X2160_GA NULL
-#define SHADPS4_FSR_LABEL_GA NULL
-#define SHADPS4_FSR_INFO_0_GA NULL
-#define SHADPS4_RCAS_LABEL_GA NULL
-#define SHADPS4_RCAS_INFO_0_GA NULL
-#define SHADPS4_RCAS_ATTENUATION_LABEL_GA NULL
-#define SHADPS4_RCAS_ATTENUATION_INFO_0_GA NULL
+#define SHADPS4_FSR_LABEL_GA "Uasghrádú FSR"
+#define SHADPS4_FSR_INFO_0_GA "Déanann sé íomhá an chluiche a scálú go dtí an taifeach aschuir ag baint úsáide as AMD FidelityFX Super Resolution, in áit scagadh simplí."
+#define SHADPS4_RCAS_LABEL_GA "Géarú FSR"
+#define SHADPS4_RCAS_INFO_0_GA "Géaraíonn sé an íomhá tar éis uasghrádú FSR. Ní bhíonn aon éifeacht aige fad is atá uasghrádú FSR díchumasaithe."
+#define SHADPS4_RCAS_ATTENUATION_LABEL_GA "Neart Géaraithe FSR"
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_GA "An méid géaraithe FSR a choinnítear siar: géaraíonn luachanna níos ísle níos mó. Níl aon éifeacht aige nuair a bhíonn géarú FSR díchumasaithe."
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_GA NULL
 #define OPTION_VAL_125_GA NULL
 #define OPTION_VAL_250_GA NULL
@@ -9413,28 +12882,34 @@ struct retro_core_options_v2 options_fr = {
 #define OPTION_VAL_1500_GA NULL
 #define OPTION_VAL_2000_GA NULL
 #define OPTION_VAL_3000_GA NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_GA NULL
-#define SHADPS4_VBLANK_FREQUENCY_INFO_0_GA NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_GA "Minicíocht VBlank"
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_GA "Ráta athnuachana an chonsóil insamhlaithe. Is é 60 Hz an ráta fíor. Má bhíonn luachanna níos airde ann, rithfidh roinnt cluichí níos tapúla nó le ráta frámaí níos airde, ach cuirfidh sé isteach ar chluichí eile."
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_GA NULL
 #define OPTION_VAL_60_GA NULL
 #define OPTION_VAL_90_GA NULL
 #define OPTION_VAL_120_GA NULL
 #define OPTION_VAL_144_GA NULL
 #define OPTION_VAL_240_GA NULL
-#define SHADPS4_READBACKS_LABEL_GA NULL
-#define SHADPS4_READBACKS_INFO_0_GA NULL
-#define OPTION_VAL_RELAXED_GA NULL
-#define OPTION_VAL_PRECISE_GA NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_GA NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_GA NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_GA NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_GA NULL
-#define SHADPS4_SHADER_CACHE_LABEL_GA NULL
-#define SHADPS4_SHADER_CACHE_INFO_0_GA NULL
-#define SHADPS4_SHOW_FPS_LABEL_GA NULL
-#define SHADPS4_SHOW_FPS_INFO_0_GA NULL
-#define SHADPS4_VOLUME_LABEL_GA NULL
-#define SHADPS4_VOLUME_INFO_0_GA NULL
+#define SHADPS4_READBACKS_LABEL_GA "Léamha ar ais ón GPU"
+#define SHADPS4_READBACKS_INFO_0_GA "Cóipeálann sé an méid a tharraing an GPU ar ais go dtí cuimhne an chluiche. Teastaíonn sé seo ó chuid cluichí chun grafaicí cearta a thaispeáint; bíonn tionchar aige ar an luas. Tá Beacht níos moille agus níos cruinne ná Scaoilte."
+#define OPTION_VAL_RELAXED_GA "Suaimhneach"
+#define OPTION_VAL_PRECISE_GA "Beacht"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_GA "Rochtain Dhíreach ar Chuimhne"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_GA "Ligeann sé do scáthaitheoirí cuimhne an chluiche a léamh go díreach. Deisíonn sé grafaicí i roinnt cluichí agus féadann sé cinn eile a chur faoi chois."
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_GA "Íomhánna Líneacha a Léamh Ar Ais"
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_GA "Cóipeálann sé íomhánna a tharraing an GPU ar ais go cuimhne an chluiche nuair a léann an cluiche iad. Ceartaíonn sé grafaicí i gcluichí áirithe; ach bíonn tionchar aige ar an luas."
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_GA "Cóipeáil Maoláin GPU"
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_GA "Déanann sé cóipeanna de mhaoláin ordaithe cluiche nuair a chuirtear isteach iad, ionas nach féidir leis an gcluiche a chéad fhráma eile a scríobh thar fhráma nár tharraing an t-aithriseoir go fóill. Gan é seo, stopann roinnt cluichí mar gheall ar aisiompú atá as ord. Bíonn tionchar beag aige ar an luas."
+#define SHADPS4_EXACT_FLAGS_LABEL_GA "Bratacha CPU Beachta"
+#define SHADPS4_EXACT_FLAGS_INFO_0_GA "Ar ARM, déantar cód x86-64 an insamhlóra a aistriú agus é á rith. Agus é seo ar siúl, oibríonn an t-aistriúchán amach bratacha an LAP go díreach, rud a theastaíonn ó roinnt cluichí: gan é fanann ceol Sonic Mania ciúin. Bíonn an rith níos tapúla má bhíonn sé casta as. Tagann an t-athrú i bhfeidhm nuair a thosaíonn an cluiche."
+#define SHADPS4_GPU_FRAMES_LABEL_GA "Aistriú Fráma chuig an GPU"
+#define SHADPS4_GPU_FRAMES_INFO_0_GA "Taispeánann sé na frámaí críochnaithe go díreach ón GPU, in áit iad a chóipeáil ceann ar cheann trí chuimhne an chórais; laghdaíonn sé seo an costas nuair a bhíonn réitigh aschuir arda i gceist. Teastaíonn tiománaí físe Vulkan ón taobh tosaigh. I gcásanna nach féidir é seo a dhéanamh, fanann an íomhá dubh agus taispeántar teachtaireacht á rá sin."
+#define SHADPS4_SHADER_CACHE_LABEL_GA "Taisce Scáthóirí"
+#define SHADPS4_SHADER_CACHE_INFO_0_GA "Coinníonn sé píblínte scáthaithe tiomsaithe ar an diosca, ionas go mbeidh níos lú preabanna i gcluiche an chéad uair eile a sheoltar é."
+#define SHADPS4_SHOW_FPS_LABEL_GA "Taispeáin an Cuntar FPS"
+#define SHADPS4_SHOW_FPS_INFO_0_GA "Tarraingíonn sé cuntair ráta frámaí an emulatóra féin isteach sa phictiúr."
+#define SHADPS4_VOLUME_LABEL_GA "Toirt"
+#define SHADPS4_VOLUME_INFO_0_GA "Toirt fhuaim an chluiche, roimh thoirt an chomhéadain féin. Os cionn 100%, déantar an fhuaim a mhéadú agus d’fhéadfadh saobhadh tarlú."
 #define OPTION_VAL_0_SHADPS4_VOLUME_GA NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_GA NULL
 #define OPTION_VAL_20_SHADPS4_VOLUME_GA NULL
@@ -9452,16 +12927,16 @@ struct retro_core_options_v2 options_fr = {
 #define OPTION_VAL_300_GA NULL
 #define OPTION_VAL_400_GA NULL
 #define OPTION_VAL_500_SHADPS4_VOLUME_GA NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_GA NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_GA NULL
-#define SHADPS4_TROPHY_POSITION_LABEL_GA NULL
-#define SHADPS4_TROPHY_POSITION_INFO_0_GA NULL
-#define OPTION_VAL_LEFT_GA NULL
-#define OPTION_VAL_RIGHT_GA NULL
-#define OPTION_VAL_TOP_GA NULL
-#define OPTION_VAL_BOTTOM_GA NULL
-#define SHADPS4_TROPHY_DURATION_LABEL_GA NULL
-#define SHADPS4_TROPHY_DURATION_INFO_0_GA NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_GA "Fógraí Trófaithe"
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_GA "Taispeánann sé fógra sa phictiúr nuair a thuilltear trófaí."
+#define SHADPS4_TROPHY_POSITION_LABEL_GA "Suíomh Fógra Trófaithe"
+#define SHADPS4_TROPHY_POSITION_INFO_0_GA "An taobh den phictiúr a mbíonn fógraí trófaithe le feiceáil air."
+#define OPTION_VAL_LEFT_GA "Ar chlé"
+#define OPTION_VAL_RIGHT_GA "Ar dheis"
+#define OPTION_VAL_TOP_GA "Barr"
+#define OPTION_VAL_BOTTOM_GA "Bun"
+#define SHADPS4_TROPHY_DURATION_LABEL_GA "Fad Fógra Trófaithe"
+#define SHADPS4_TROPHY_DURATION_INFO_0_GA "An fhad a fhanann fógra trófaithe le feiceáil."
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_GA NULL
 #define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_GA NULL
 #define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_GA NULL
@@ -9472,11 +12947,11 @@ struct retro_core_options_v2 options_fr = {
 #define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_GA NULL
 #define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_GA NULL
 #define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_GA NULL
-#define SHADPS4_LOG_INFO_0_GA NULL
-#define SHADPS4_LOG_SEPARATE_LABEL_GA NULL
-#define SHADPS4_LOG_SEPARATE_INFO_0_GA NULL
-#define SHADPS4_LOG_SYNC_LABEL_GA NULL
-#define SHADPS4_LOG_SYNC_INFO_0_GA NULL
+#define SHADPS4_LOG_INFO_0_GA "Scríobhtar log an insamhlóra chuig system/shadPS4/log/. Má dhéantar é a mhúchadh, d’fhéadfaí beagán luais a fháil; tá log ag teastáil chun fadhb a thuairisciú."
+#define SHADPS4_LOG_SEPARATE_LABEL_GA "Comhaid Logála ar Leith"
+#define SHADPS4_LOG_SEPARATE_INFO_0_GA "Scríobhann sé loga gach cluiche chuig a chomhad féin, a bhfuil ainm ID an chluiche air, in áit comhad amháin darb ainm shadps4.log."
+#define SHADPS4_LOG_SYNC_LABEL_GA "Sioncronú Logaí"
+#define SHADPS4_LOG_SYNC_INFO_0_GA "Scríobhtar gach líne loga láithreach, ionas nach gcailltear aon rud má tharlaíonn tuairt. Má dhéantar é seo a dhíchumasú, déantar an logáil sa chúlra, rud atá níos tapúla."
 
 struct retro_core_option_v2_category option_cats_ga[] = {
     {
@@ -9627,6 +13102,20 @@ struct retro_core_option_v2_definition option_defs_ga[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_GA,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_GA,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_GA },
+            { "install", OPTION_VAL_INSTALL_GA },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_GA,
         NULL,
@@ -9657,20 +13146,26 @@ struct retro_core_option_v2_definition option_defs_ga[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_GA,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_GA,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_GA,
+        SHADPS4_GAME_RESOLUTION_INFO_0_GA,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_GA },
+            { "320x180",   OPTION_VAL_320X180_GA },
+            { "480x270",   OPTION_VAL_480X270_GA },
+            { "640x360",   OPTION_VAL_640X360_GA },
+            { "800x450",   OPTION_VAL_800X450_GA },
+            { "960x540",   OPTION_VAL_960X540_GA },
             { "1280x720",  OPTION_VAL_1280X720_GA },
             { "1920x1080", OPTION_VAL_1920X1080_GA },
             { "2560x1440", OPTION_VAL_2560X1440_GA },
             { "3840x2160", OPTION_VAL_3840X2160_GA },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -9774,6 +13269,59 @@ struct retro_core_option_v2_definition option_defs_ga[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_GA,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_GA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_GA,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_GA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_GA,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_GA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_GA,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_GA,
         NULL,
         "video",
         {
@@ -9943,56 +13491,56 @@ struct retro_core_options_v2 options_ga = {
 
 /* RETRO_LANGUAGE_GL */
 
-#define CATEGORY_SYSTEM_LABEL_GL NULL
+#define CATEGORY_SYSTEM_LABEL_GL "Sistema"
 #define CATEGORY_SYSTEM_INFO_0_GL NULL
-#define CATEGORY_VIDEO_LABEL_GL NULL
+#define CATEGORY_VIDEO_LABEL_GL "Vídeo"
 #define CATEGORY_VIDEO_INFO_0_GL NULL
-#define CATEGORY_AUDIO_LABEL_GL NULL
+#define CATEGORY_AUDIO_LABEL_GL "Son"
 #define CATEGORY_AUDIO_INFO_0_GL NULL
 #define CATEGORY_TROPHIES_LABEL_GL NULL
 #define CATEGORY_TROPHIES_INFO_0_GL NULL
-#define CATEGORY_LOGGING_LABEL_GL NULL
+#define CATEGORY_LOGGING_LABEL_GL "Rexistro de eventos"
 #define CATEGORY_LOGGING_INFO_0_GL NULL
 #define SHADPS4_NEO_MODE_LABEL_GL NULL
 #define SHADPS4_NEO_MODE_INFO_0_GL NULL
 #define SHADPS4_CONSOLE_LANGUAGE_LABEL_GL NULL
 #define SHADPS4_CONSOLE_LANGUAGE_INFO_0_GL NULL
-#define OPTION_VAL_1_GL NULL
-#define OPTION_VAL_18_GL NULL
+#define OPTION_VAL_1_GL "Inglés (Estados Unidos)"
+#define OPTION_VAL_18_GL "Inglés (Reino Unido)"
 #define OPTION_VAL_21_GL NULL
 #define OPTION_VAL_23_GL NULL
-#define OPTION_VAL_14_GL NULL
+#define OPTION_VAL_14_GL "Danés"
 #define OPTION_VAL_6_GL NULL
-#define OPTION_VAL_12_GL NULL
+#define OPTION_VAL_12_GL "Finés"
 #define OPTION_VAL_22_GL NULL
 #define OPTION_VAL_2_GL NULL
-#define OPTION_VAL_4_GL NULL
+#define OPTION_VAL_4_GL "Alemán"
 #define OPTION_VAL_25_GL NULL
 #define OPTION_VAL_24_GL NULL
 #define OPTION_VAL_29_GL NULL
-#define OPTION_VAL_5_GL NULL
-#define OPTION_VAL_0_GL NULL
+#define OPTION_VAL_5_GL "Italiano"
+#define OPTION_VAL_0_GL "Xaponés"
 #define OPTION_VAL_9_GL NULL
 #define OPTION_VAL_15_GL NULL
-#define OPTION_VAL_16_GL NULL
-#define OPTION_VAL_17_GL NULL
-#define OPTION_VAL_7_GL NULL
+#define OPTION_VAL_16_GL "Polaco"
+#define OPTION_VAL_17_GL "Portugués (do Brasil)"
+#define OPTION_VAL_7_GL "Portugués (Portugal)"
 #define OPTION_VAL_26_GL NULL
 #define OPTION_VAL_8_GL NULL
-#define OPTION_VAL_11_GL NULL
+#define OPTION_VAL_11_GL "Chinés simplificado"
 #define OPTION_VAL_20_GL NULL
 #define OPTION_VAL_3_GL NULL
-#define OPTION_VAL_13_GL NULL
+#define OPTION_VAL_13_GL "Sueco"
 #define OPTION_VAL_27_GL NULL
-#define OPTION_VAL_10_GL NULL
-#define OPTION_VAL_19_GL NULL
+#define OPTION_VAL_10_GL "Chinés tradicional"
+#define OPTION_VAL_19_GL "Turco"
 #define OPTION_VAL_30_GL NULL
 #define OPTION_VAL_28_GL NULL
 #define SHADPS4_DEV_KIT_LABEL_GL NULL
 #define SHADPS4_DEV_KIT_INFO_0_GL NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_GL NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_GL NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_GL NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_GL "Ningún"
 #define OPTION_VAL_512_GL NULL
 #define OPTION_VAL_1024_GL NULL
 #define OPTION_VAL_2048_GL NULL
@@ -10002,16 +13550,26 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_8192_GL NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_GL NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_GL NULL
-#define OPTION_VAL_CROSS_GL NULL
+#define OPTION_VAL_CROSS_GL "Cruz"
 #define OPTION_VAL_CIRCLE_GL NULL
 #define SHADPS4_NETWORK_LABEL_GL NULL
 #define SHADPS4_NETWORK_INFO_0_GL NULL
-#define SHADPS4_CONTROLLERS_LABEL_GL NULL
+#define SHADPS4_PKG_CONTENT_LABEL_GL NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_GL NULL
+#define OPTION_VAL_RUN_GL NULL
+#define OPTION_VAL_INSTALL_GL NULL
+#define SHADPS4_CONTROLLERS_LABEL_GL "Mandos"
 #define SHADPS4_CONTROLLERS_INFO_0_GL NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_GL NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_GL NULL
-#define SHADPS4_RESOLUTION_LABEL_GL NULL
-#define SHADPS4_RESOLUTION_INFO_0_GL NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_GL "Resolución"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_GL NULL
+#define OPTION_VAL_DEFAULT_GL NULL
+#define OPTION_VAL_320X180_GL NULL
+#define OPTION_VAL_480X270_GL NULL
+#define OPTION_VAL_640X360_GL NULL
+#define OPTION_VAL_800X450_GL NULL
+#define OPTION_VAL_960X540_GL NULL
 #define OPTION_VAL_1280X720_GL NULL
 #define OPTION_VAL_1920X1080_GL NULL
 #define OPTION_VAL_2560X1440_GL NULL
@@ -10042,20 +13600,26 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_240_GL NULL
 #define SHADPS4_READBACKS_LABEL_GL NULL
 #define SHADPS4_READBACKS_INFO_0_GL NULL
-#define OPTION_VAL_RELAXED_GL NULL
+#define OPTION_VAL_RELAXED_GL "Relaxado"
 #define OPTION_VAL_PRECISE_GL NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_GL NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_GL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_GL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_GL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_GL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_GL NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_GL NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_GL NULL
+#define SHADPS4_GPU_FRAMES_LABEL_GL NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_GL NULL
 #define SHADPS4_SHADER_CACHE_LABEL_GL NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_GL NULL
 #define SHADPS4_SHOW_FPS_LABEL_GL NULL
 #define SHADPS4_SHOW_FPS_INFO_0_GL NULL
 #define SHADPS4_VOLUME_LABEL_GL NULL
 #define SHADPS4_VOLUME_INFO_0_GL NULL
-#define OPTION_VAL_0_SHADPS4_VOLUME_GL NULL
-#define OPTION_VAL_10_SHADPS4_VOLUME_GL NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_GL "0 %"
+#define OPTION_VAL_10_SHADPS4_VOLUME_GL "10 %"
 #define OPTION_VAL_20_SHADPS4_VOLUME_GL NULL
 #define OPTION_VAL_30_SHADPS4_VOLUME_GL NULL
 #define OPTION_VAL_40_GL NULL
@@ -10075,10 +13639,10 @@ struct retro_core_options_v2 options_ga = {
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_GL NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_GL NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_GL NULL
-#define OPTION_VAL_LEFT_GL NULL
-#define OPTION_VAL_RIGHT_GL NULL
-#define OPTION_VAL_TOP_GL NULL
-#define OPTION_VAL_BOTTOM_GL NULL
+#define OPTION_VAL_LEFT_GL "Esquerda"
+#define OPTION_VAL_RIGHT_GL "Dereita"
+#define OPTION_VAL_TOP_GL "Superior"
+#define OPTION_VAL_BOTTOM_GL "Inferior"
 #define SHADPS4_TROPHY_DURATION_LABEL_GL NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_GL NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_GL NULL
@@ -10246,6 +13810,20 @@ struct retro_core_option_v2_definition option_defs_gl[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_GL,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_GL,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_GL },
+            { "install", OPTION_VAL_INSTALL_GL },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_GL,
         NULL,
@@ -10276,20 +13854,26 @@ struct retro_core_option_v2_definition option_defs_gl[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_GL,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_GL,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_GL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_GL,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_GL },
+            { "320x180",   OPTION_VAL_320X180_GL },
+            { "480x270",   OPTION_VAL_480X270_GL },
+            { "640x360",   OPTION_VAL_640X360_GL },
+            { "800x450",   OPTION_VAL_800X450_GL },
+            { "960x540",   OPTION_VAL_960X540_GL },
             { "1280x720",  OPTION_VAL_1280X720_GL },
             { "1920x1080", OPTION_VAL_1920X1080_GL },
             { "2560x1440", OPTION_VAL_2560X1440_GL },
             { "3840x2160", OPTION_VAL_3840X2160_GL },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -10393,6 +13977,59 @@ struct retro_core_option_v2_definition option_defs_gl[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_GL,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_GL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_GL,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_GL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_GL,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_GL,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_GL,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_GL,
         NULL,
         "video",
         {
@@ -10564,13 +14201,13 @@ struct retro_core_options_v2 options_gl = {
 
 #define CATEGORY_SYSTEM_LABEL_HE NULL
 #define CATEGORY_SYSTEM_INFO_0_HE NULL
-#define CATEGORY_VIDEO_LABEL_HE NULL
+#define CATEGORY_VIDEO_LABEL_HE "וידאו"
 #define CATEGORY_VIDEO_INFO_0_HE NULL
-#define CATEGORY_AUDIO_LABEL_HE NULL
+#define CATEGORY_AUDIO_LABEL_HE "שמע"
 #define CATEGORY_AUDIO_INFO_0_HE NULL
 #define CATEGORY_TROPHIES_LABEL_HE NULL
 #define CATEGORY_TROPHIES_INFO_0_HE NULL
-#define CATEGORY_LOGGING_LABEL_HE NULL
+#define CATEGORY_LOGGING_LABEL_HE "רישום ביומן"
 #define CATEGORY_LOGGING_INFO_0_HE NULL
 #define SHADPS4_NEO_MODE_LABEL_HE NULL
 #define SHADPS4_NEO_MODE_INFO_0_HE NULL
@@ -10611,7 +14248,7 @@ struct retro_core_options_v2 options_gl = {
 #define SHADPS4_DEV_KIT_INFO_0_HE NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_HE NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_HE NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_HE NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_HE "ללא"
 #define OPTION_VAL_512_HE NULL
 #define OPTION_VAL_1024_HE NULL
 #define OPTION_VAL_2048_HE NULL
@@ -10625,12 +14262,22 @@ struct retro_core_options_v2 options_gl = {
 #define OPTION_VAL_CIRCLE_HE NULL
 #define SHADPS4_NETWORK_LABEL_HE NULL
 #define SHADPS4_NETWORK_INFO_0_HE NULL
-#define SHADPS4_CONTROLLERS_LABEL_HE NULL
+#define SHADPS4_PKG_CONTENT_LABEL_HE NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_HE NULL
+#define OPTION_VAL_RUN_HE NULL
+#define OPTION_VAL_INSTALL_HE NULL
+#define SHADPS4_CONTROLLERS_LABEL_HE "בקרים"
 #define SHADPS4_CONTROLLERS_INFO_0_HE NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_HE NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_HE NULL
-#define SHADPS4_RESOLUTION_LABEL_HE NULL
-#define SHADPS4_RESOLUTION_INFO_0_HE NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_HE "רזולוציה"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_HE NULL
+#define OPTION_VAL_DEFAULT_HE NULL
+#define OPTION_VAL_320X180_HE NULL
+#define OPTION_VAL_480X270_HE NULL
+#define OPTION_VAL_640X360_HE NULL
+#define OPTION_VAL_800X450_HE NULL
+#define OPTION_VAL_960X540_HE NULL
 #define OPTION_VAL_1280X720_HE NULL
 #define OPTION_VAL_1920X1080_HE NULL
 #define OPTION_VAL_2560X1440_HE NULL
@@ -10654,24 +14301,30 @@ struct retro_core_options_v2 options_gl = {
 #define SHADPS4_VBLANK_FREQUENCY_LABEL_HE NULL
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_HE NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_HE NULL
-#define OPTION_VAL_60_HE NULL
+#define OPTION_VAL_60_HE "60 הרץ"
 #define OPTION_VAL_90_HE NULL
 #define OPTION_VAL_120_HE NULL
 #define OPTION_VAL_144_HE NULL
 #define OPTION_VAL_240_HE NULL
 #define SHADPS4_READBACKS_LABEL_HE NULL
 #define SHADPS4_READBACKS_INFO_0_HE NULL
-#define OPTION_VAL_RELAXED_HE NULL
+#define OPTION_VAL_RELAXED_HE "גמיש"
 #define OPTION_VAL_PRECISE_HE NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_HE NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_HE NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_HE NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_HE NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_HE NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_HE NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_HE NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_HE NULL
+#define SHADPS4_GPU_FRAMES_LABEL_HE NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_HE NULL
 #define SHADPS4_SHADER_CACHE_LABEL_HE NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_HE NULL
 #define SHADPS4_SHOW_FPS_LABEL_HE NULL
 #define SHADPS4_SHOW_FPS_INFO_0_HE NULL
-#define SHADPS4_VOLUME_LABEL_HE NULL
+#define SHADPS4_VOLUME_LABEL_HE "עוצמת שמע"
 #define SHADPS4_VOLUME_INFO_0_HE NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_HE NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_HE NULL
@@ -10694,9 +14347,9 @@ struct retro_core_options_v2 options_gl = {
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_HE NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_HE NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_HE NULL
-#define OPTION_VAL_LEFT_HE NULL
-#define OPTION_VAL_RIGHT_HE NULL
-#define OPTION_VAL_TOP_HE NULL
+#define OPTION_VAL_LEFT_HE "יד שמאל"
+#define OPTION_VAL_RIGHT_HE "יד ימין"
+#define OPTION_VAL_TOP_HE "לראש הרשימה"
 #define OPTION_VAL_BOTTOM_HE NULL
 #define SHADPS4_TROPHY_DURATION_LABEL_HE NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_HE NULL
@@ -10865,6 +14518,20 @@ struct retro_core_option_v2_definition option_defs_he[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_HE,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_HE,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_HE },
+            { "install", OPTION_VAL_INSTALL_HE },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_HE,
         NULL,
@@ -10895,20 +14562,26 @@ struct retro_core_option_v2_definition option_defs_he[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_HE,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_HE,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_HE,
+        SHADPS4_GAME_RESOLUTION_INFO_0_HE,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_HE },
+            { "320x180",   OPTION_VAL_320X180_HE },
+            { "480x270",   OPTION_VAL_480X270_HE },
+            { "640x360",   OPTION_VAL_640X360_HE },
+            { "800x450",   OPTION_VAL_800X450_HE },
+            { "960x540",   OPTION_VAL_960X540_HE },
             { "1280x720",  OPTION_VAL_1280X720_HE },
             { "1920x1080", OPTION_VAL_1920X1080_HE },
             { "2560x1440", OPTION_VAL_2560X1440_HE },
             { "3840x2160", OPTION_VAL_3840X2160_HE },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -11012,6 +14685,59 @@ struct retro_core_option_v2_definition option_defs_he[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_HE,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_HE,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_HE,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_HE,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_HE,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_HE,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_HE,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_HE,
         NULL,
         "video",
         {
@@ -11179,17 +14905,725 @@ struct retro_core_options_v2 options_he = {
    option_defs_he
 };
 
+/* RETRO_LANGUAGE_HR */
+
+#define CATEGORY_SYSTEM_LABEL_HR "Sustav"
+#define CATEGORY_SYSTEM_INFO_0_HR NULL
+#define CATEGORY_VIDEO_LABEL_HR NULL
+#define CATEGORY_VIDEO_INFO_0_HR NULL
+#define CATEGORY_AUDIO_LABEL_HR "Zvuk"
+#define CATEGORY_AUDIO_INFO_0_HR NULL
+#define CATEGORY_TROPHIES_LABEL_HR NULL
+#define CATEGORY_TROPHIES_INFO_0_HR NULL
+#define CATEGORY_LOGGING_LABEL_HR "Izvještavanje"
+#define CATEGORY_LOGGING_INFO_0_HR NULL
+#define SHADPS4_NEO_MODE_LABEL_HR NULL
+#define SHADPS4_NEO_MODE_INFO_0_HR NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_HR NULL
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_HR NULL
+#define OPTION_VAL_1_HR NULL
+#define OPTION_VAL_18_HR NULL
+#define OPTION_VAL_21_HR NULL
+#define OPTION_VAL_23_HR NULL
+#define OPTION_VAL_14_HR NULL
+#define OPTION_VAL_6_HR NULL
+#define OPTION_VAL_12_HR NULL
+#define OPTION_VAL_22_HR NULL
+#define OPTION_VAL_2_HR NULL
+#define OPTION_VAL_4_HR "Njemački"
+#define OPTION_VAL_25_HR NULL
+#define OPTION_VAL_24_HR NULL
+#define OPTION_VAL_29_HR NULL
+#define OPTION_VAL_5_HR "Talijanski"
+#define OPTION_VAL_0_HR "Japanski"
+#define OPTION_VAL_9_HR NULL
+#define OPTION_VAL_15_HR NULL
+#define OPTION_VAL_16_HR NULL
+#define OPTION_VAL_17_HR NULL
+#define OPTION_VAL_7_HR NULL
+#define OPTION_VAL_26_HR NULL
+#define OPTION_VAL_8_HR NULL
+#define OPTION_VAL_11_HR NULL
+#define OPTION_VAL_20_HR NULL
+#define OPTION_VAL_3_HR NULL
+#define OPTION_VAL_13_HR NULL
+#define OPTION_VAL_27_HR NULL
+#define OPTION_VAL_10_HR NULL
+#define OPTION_VAL_19_HR NULL
+#define OPTION_VAL_30_HR NULL
+#define OPTION_VAL_28_HR NULL
+#define SHADPS4_DEV_KIT_LABEL_HR NULL
+#define SHADPS4_DEV_KIT_INFO_0_HR NULL
+#define SHADPS4_EXTRA_MEMORY_LABEL_HR NULL
+#define SHADPS4_EXTRA_MEMORY_INFO_0_HR NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_HR "Ništa"
+#define OPTION_VAL_512_HR NULL
+#define OPTION_VAL_1024_HR NULL
+#define OPTION_VAL_2048_HR NULL
+#define OPTION_VAL_3072_HR NULL
+#define OPTION_VAL_4096_HR NULL
+#define OPTION_VAL_6144_HR NULL
+#define OPTION_VAL_8192_HR NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_HR NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_HR NULL
+#define OPTION_VAL_CROSS_HR NULL
+#define OPTION_VAL_CIRCLE_HR NULL
+#define SHADPS4_NETWORK_LABEL_HR NULL
+#define SHADPS4_NETWORK_INFO_0_HR NULL
+#define SHADPS4_PKG_CONTENT_LABEL_HR NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_HR NULL
+#define OPTION_VAL_RUN_HR NULL
+#define OPTION_VAL_INSTALL_HR NULL
+#define SHADPS4_CONTROLLERS_LABEL_HR NULL
+#define SHADPS4_CONTROLLERS_INFO_0_HR NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_HR NULL
+#define SHADPS4_SHOW_SPLASH_INFO_0_HR NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_HR NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_HR NULL
+#define OPTION_VAL_DEFAULT_HR NULL
+#define OPTION_VAL_320X180_HR NULL
+#define OPTION_VAL_480X270_HR NULL
+#define OPTION_VAL_640X360_HR NULL
+#define OPTION_VAL_800X450_HR NULL
+#define OPTION_VAL_960X540_HR NULL
+#define OPTION_VAL_1280X720_HR NULL
+#define OPTION_VAL_1920X1080_HR NULL
+#define OPTION_VAL_2560X1440_HR NULL
+#define OPTION_VAL_3840X2160_HR NULL
+#define SHADPS4_FSR_LABEL_HR NULL
+#define SHADPS4_FSR_INFO_0_HR NULL
+#define SHADPS4_RCAS_LABEL_HR NULL
+#define SHADPS4_RCAS_INFO_0_HR NULL
+#define SHADPS4_RCAS_ATTENUATION_LABEL_HR NULL
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_HR NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_HR NULL
+#define OPTION_VAL_125_HR NULL
+#define OPTION_VAL_250_HR NULL
+#define OPTION_VAL_375_HR NULL
+#define OPTION_VAL_500_HR NULL
+#define OPTION_VAL_750_HR NULL
+#define OPTION_VAL_1000_HR NULL
+#define OPTION_VAL_1500_HR NULL
+#define OPTION_VAL_2000_HR NULL
+#define OPTION_VAL_3000_HR NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_HR NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_HR NULL
+#define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_HR NULL
+#define OPTION_VAL_60_HR NULL
+#define OPTION_VAL_90_HR NULL
+#define OPTION_VAL_120_HR NULL
+#define OPTION_VAL_144_HR NULL
+#define OPTION_VAL_240_HR NULL
+#define SHADPS4_READBACKS_LABEL_HR NULL
+#define SHADPS4_READBACKS_INFO_0_HR NULL
+#define OPTION_VAL_RELAXED_HR NULL
+#define OPTION_VAL_PRECISE_HR NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_HR NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_HR NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_HR NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_HR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_HR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_HR NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_HR NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_HR NULL
+#define SHADPS4_GPU_FRAMES_LABEL_HR NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_HR NULL
+#define SHADPS4_SHADER_CACHE_LABEL_HR NULL
+#define SHADPS4_SHADER_CACHE_INFO_0_HR NULL
+#define SHADPS4_SHOW_FPS_LABEL_HR NULL
+#define SHADPS4_SHOW_FPS_INFO_0_HR NULL
+#define SHADPS4_VOLUME_LABEL_HR "Glasnoća"
+#define SHADPS4_VOLUME_INFO_0_HR NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_HR NULL
+#define OPTION_VAL_10_SHADPS4_VOLUME_HR NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_HR NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_HR NULL
+#define OPTION_VAL_40_HR NULL
+#define OPTION_VAL_50_HR NULL
+#define OPTION_VAL_60_SHADPS4_VOLUME_HR NULL
+#define OPTION_VAL_70_HR NULL
+#define OPTION_VAL_80_HR NULL
+#define OPTION_VAL_90_SHADPS4_VOLUME_HR NULL
+#define OPTION_VAL_100_HR NULL
+#define OPTION_VAL_125_SHADPS4_VOLUME_HR NULL
+#define OPTION_VAL_150_HR NULL
+#define OPTION_VAL_200_HR NULL
+#define OPTION_VAL_300_HR NULL
+#define OPTION_VAL_400_HR NULL
+#define OPTION_VAL_500_SHADPS4_VOLUME_HR NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_HR NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_HR NULL
+#define SHADPS4_TROPHY_POSITION_LABEL_HR NULL
+#define SHADPS4_TROPHY_POSITION_INFO_0_HR NULL
+#define OPTION_VAL_LEFT_HR NULL
+#define OPTION_VAL_RIGHT_HR NULL
+#define OPTION_VAL_TOP_HR NULL
+#define OPTION_VAL_BOTTOM_HR "Dolje"
+#define SHADPS4_TROPHY_DURATION_LABEL_HR NULL
+#define SHADPS4_TROPHY_DURATION_INFO_0_HR NULL
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_HR NULL
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_HR NULL
+#define SHADPS4_LOG_INFO_0_HR NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_HR NULL
+#define SHADPS4_LOG_SEPARATE_INFO_0_HR NULL
+#define SHADPS4_LOG_SYNC_LABEL_HR NULL
+#define SHADPS4_LOG_SYNC_INFO_0_HR NULL
+
+struct retro_core_option_v2_category option_cats_hr[] = {
+    {
+        "system",
+        CATEGORY_SYSTEM_LABEL_HR,
+        CATEGORY_SYSTEM_INFO_0_HR
+    },
+    {
+        "video",
+        CATEGORY_VIDEO_LABEL_HR,
+        CATEGORY_VIDEO_INFO_0_HR
+    },
+    {
+        "audio",
+        CATEGORY_AUDIO_LABEL_HR,
+        CATEGORY_AUDIO_INFO_0_HR
+    },
+    {
+        "trophies",
+        CATEGORY_TROPHIES_LABEL_HR,
+        CATEGORY_TROPHIES_INFO_0_HR
+    },
+    {
+        "logging",
+        CATEGORY_LOGGING_LABEL_HR,
+        CATEGORY_LOGGING_INFO_0_HR
+    },
+    { NULL, NULL, NULL },
+};
+struct retro_core_option_v2_definition option_defs_hr[] = {
+    {
+        "shadps4_neo_mode",
+        SHADPS4_NEO_MODE_LABEL_HR,
+        NULL,
+        SHADPS4_NEO_MODE_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_console_language",
+        SHADPS4_CONSOLE_LANGUAGE_LABEL_HR,
+        NULL,
+        SHADPS4_CONSOLE_LANGUAGE_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "1", OPTION_VAL_1_HR },
+            { "18", OPTION_VAL_18_HR },
+            { "21", OPTION_VAL_21_HR },
+            { "23", OPTION_VAL_23_HR },
+            { "14", OPTION_VAL_14_HR },
+            { "6", OPTION_VAL_6_HR },
+            { "12", OPTION_VAL_12_HR },
+            { "22", OPTION_VAL_22_HR },
+            { "2", OPTION_VAL_2_HR },
+            { "4", OPTION_VAL_4_HR },
+            { "25", OPTION_VAL_25_HR },
+            { "24", OPTION_VAL_24_HR },
+            { "29", OPTION_VAL_29_HR },
+            { "5", OPTION_VAL_5_HR },
+            { "0", OPTION_VAL_0_HR },
+            { "9", OPTION_VAL_9_HR },
+            { "15", OPTION_VAL_15_HR },
+            { "16", OPTION_VAL_16_HR },
+            { "17", OPTION_VAL_17_HR },
+            { "7", OPTION_VAL_7_HR },
+            { "26", OPTION_VAL_26_HR },
+            { "8", OPTION_VAL_8_HR },
+            { "11", OPTION_VAL_11_HR },
+            { "20", OPTION_VAL_20_HR },
+            { "3", OPTION_VAL_3_HR },
+            { "13", OPTION_VAL_13_HR },
+            { "27", OPTION_VAL_27_HR },
+            { "10", OPTION_VAL_10_HR },
+            { "19", OPTION_VAL_19_HR },
+            { "30", OPTION_VAL_30_HR },
+            { "28", OPTION_VAL_28_HR },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_dev_kit",
+        SHADPS4_DEV_KIT_LABEL_HR,
+        NULL,
+        SHADPS4_DEV_KIT_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_extra_memory",
+        SHADPS4_EXTRA_MEMORY_LABEL_HR,
+        NULL,
+        SHADPS4_EXTRA_MEMORY_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_HR },
+            { "512", OPTION_VAL_512_HR },
+            { "1024", OPTION_VAL_1024_HR },
+            { "2048", OPTION_VAL_2048_HR },
+            { "3072", OPTION_VAL_3072_HR },
+            { "4096", OPTION_VAL_4096_HR },
+            { "6144", OPTION_VAL_6144_HR },
+            { "8192", OPTION_VAL_8192_HR },
+            { NULL, NULL },
+        },
+        "0"
+    },
+    {
+        "shadps4_confirm_button",
+        SHADPS4_CONFIRM_BUTTON_LABEL_HR,
+        NULL,
+        SHADPS4_CONFIRM_BUTTON_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "cross",  OPTION_VAL_CROSS_HR },
+            { "circle", OPTION_VAL_CIRCLE_HR },
+            { NULL, NULL },
+        },
+        "cross"
+    },
+    {
+        "shadps4_network",
+        SHADPS4_NETWORK_LABEL_HR,
+        NULL,
+        SHADPS4_NETWORK_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_HR,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_HR },
+            { "install", OPTION_VAL_INSTALL_HR },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
+        "shadps4_controllers",
+        SHADPS4_CONTROLLERS_LABEL_HR,
+        NULL,
+        SHADPS4_CONTROLLERS_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "1", NULL },
+            { "2", NULL },
+            { "3", NULL },
+            { "4", NULL },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_show_splash",
+        SHADPS4_SHOW_SPLASH_LABEL_HR,
+        NULL,
+        SHADPS4_SHOW_SPLASH_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_HR,
+        NULL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "default",   OPTION_VAL_DEFAULT_HR },
+            { "320x180",   OPTION_VAL_320X180_HR },
+            { "480x270",   OPTION_VAL_480X270_HR },
+            { "640x360",   OPTION_VAL_640X360_HR },
+            { "800x450",   OPTION_VAL_800X450_HR },
+            { "960x540",   OPTION_VAL_960X540_HR },
+            { "1280x720",  OPTION_VAL_1280X720_HR },
+            { "1920x1080", OPTION_VAL_1920X1080_HR },
+            { "2560x1440", OPTION_VAL_2560X1440_HR },
+            { "3840x2160", OPTION_VAL_3840X2160_HR },
+            { NULL, NULL },
+        },
+        "default"
+    },
+    {
+        "shadps4_fsr",
+        SHADPS4_FSR_LABEL_HR,
+        NULL,
+        SHADPS4_FSR_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_rcas",
+        SHADPS4_RCAS_LABEL_HR,
+        NULL,
+        SHADPS4_RCAS_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "enabled",  NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_rcas_attenuation",
+        SHADPS4_RCAS_ATTENUATION_LABEL_HR,
+        NULL,
+        SHADPS4_RCAS_ATTENUATION_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_HR },
+            { "125", OPTION_VAL_125_HR },
+            { "250", OPTION_VAL_250_HR },
+            { "375", OPTION_VAL_375_HR },
+            { "500", OPTION_VAL_500_HR },
+            { "750", OPTION_VAL_750_HR },
+            { "1000", OPTION_VAL_1000_HR },
+            { "1500", OPTION_VAL_1500_HR },
+            { "2000", OPTION_VAL_2000_HR },
+            { "3000", OPTION_VAL_3000_HR },
+            { NULL, NULL },
+        },
+        "250"
+    },
+    {
+        "shadps4_vblank_frequency",
+        SHADPS4_VBLANK_FREQUENCY_LABEL_HR,
+        NULL,
+        SHADPS4_VBLANK_FREQUENCY_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "30",  OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_HR },
+            { "60",  OPTION_VAL_60_HR },
+            { "90",  OPTION_VAL_90_HR },
+            { "120", OPTION_VAL_120_HR },
+            { "144", OPTION_VAL_144_HR },
+            { "240", OPTION_VAL_240_HR },
+            { NULL, NULL },
+        },
+        "60"
+    },
+    {
+        "shadps4_readbacks",
+        SHADPS4_READBACKS_LABEL_HR,
+        NULL,
+        SHADPS4_READBACKS_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "relaxed",  OPTION_VAL_RELAXED_HR },
+            { "precise",  OPTION_VAL_PRECISE_HR },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_direct_memory_access",
+        SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_HR,
+        NULL,
+        SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_readback_linear_images",
+        SHADPS4_READBACK_LINEAR_IMAGES_LABEL_HR,
+        NULL,
+        SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_HR,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_HR,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_HR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_HR,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_shader_cache",
+        SHADPS4_SHADER_CACHE_LABEL_HR,
+        NULL,
+        SHADPS4_SHADER_CACHE_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_show_fps",
+        SHADPS4_SHOW_FPS_LABEL_HR,
+        NULL,
+        SHADPS4_SHOW_FPS_INFO_0_HR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_volume",
+        SHADPS4_VOLUME_LABEL_HR,
+        NULL,
+        SHADPS4_VOLUME_INFO_0_HR,
+        NULL,
+        "audio",
+        {
+            { "0",   OPTION_VAL_0_SHADPS4_VOLUME_HR },
+            { "10",  OPTION_VAL_10_SHADPS4_VOLUME_HR },
+            { "20",  OPTION_VAL_20_SHADPS4_VOLUME_HR },
+            { "30",  OPTION_VAL_30_SHADPS4_VOLUME_HR },
+            { "40",  OPTION_VAL_40_HR },
+            { "50",  OPTION_VAL_50_HR },
+            { "60",  OPTION_VAL_60_SHADPS4_VOLUME_HR },
+            { "70",  OPTION_VAL_70_HR },
+            { "80",  OPTION_VAL_80_HR },
+            { "90",  OPTION_VAL_90_SHADPS4_VOLUME_HR },
+            { "100", OPTION_VAL_100_HR },
+            { "125", OPTION_VAL_125_SHADPS4_VOLUME_HR },
+            { "150", OPTION_VAL_150_HR },
+            { "200", OPTION_VAL_200_HR },
+            { "300", OPTION_VAL_300_HR },
+            { "400", OPTION_VAL_400_HR },
+            { "500", OPTION_VAL_500_SHADPS4_VOLUME_HR },
+            { NULL, NULL },
+        },
+        "100"
+    },
+    {
+        "shadps4_trophy_notifications",
+        SHADPS4_TROPHY_NOTIFICATIONS_LABEL_HR,
+        NULL,
+        SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_HR,
+        NULL,
+        "trophies",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_trophy_position",
+        SHADPS4_TROPHY_POSITION_LABEL_HR,
+        NULL,
+        SHADPS4_TROPHY_POSITION_INFO_0_HR,
+        NULL,
+        "trophies",
+        {
+            { "left", OPTION_VAL_LEFT_HR },
+            { "right", OPTION_VAL_RIGHT_HR },
+            { "top", OPTION_VAL_TOP_HR },
+            { "bottom", OPTION_VAL_BOTTOM_HR },
+            { NULL, NULL },
+        },
+        "right"
+    },
+    {
+        "shadps4_trophy_duration",
+        SHADPS4_TROPHY_DURATION_LABEL_HR,
+        NULL,
+        SHADPS4_TROPHY_DURATION_INFO_0_HR,
+        NULL,
+        "trophies",
+        {
+            { "1", OPTION_VAL_1_SHADPS4_TROPHY_DURATION_HR },
+            { "2", OPTION_VAL_2_SHADPS4_TROPHY_DURATION_HR },
+            { "3", OPTION_VAL_3_SHADPS4_TROPHY_DURATION_HR },
+            { "4", OPTION_VAL_4_SHADPS4_TROPHY_DURATION_HR },
+            { "5", OPTION_VAL_5_SHADPS4_TROPHY_DURATION_HR },
+            { "6", OPTION_VAL_6_SHADPS4_TROPHY_DURATION_HR },
+            { "7", OPTION_VAL_7_SHADPS4_TROPHY_DURATION_HR },
+            { "8", OPTION_VAL_8_SHADPS4_TROPHY_DURATION_HR },
+            { "9", OPTION_VAL_9_SHADPS4_TROPHY_DURATION_HR },
+            { "10", OPTION_VAL_10_SHADPS4_TROPHY_DURATION_HR },
+            { NULL, NULL },
+        },
+        "6"
+    },
+    {
+        "shadps4_log",
+        CATEGORY_LOGGING_LABEL_HR,
+        NULL,
+        SHADPS4_LOG_INFO_0_HR,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_log_separate",
+        SHADPS4_LOG_SEPARATE_LABEL_HR,
+        NULL,
+        SHADPS4_LOG_SEPARATE_INFO_0_HR,
+        NULL,
+        "logging",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_log_sync",
+        SHADPS4_LOG_SYNC_LABEL_HR,
+        NULL,
+        SHADPS4_LOG_SYNC_INFO_0_HR,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    { NULL, NULL, NULL, NULL, NULL, NULL, { { NULL, NULL } }, NULL },
+};
+struct retro_core_options_v2 options_hr = {
+   option_cats_hr,
+   option_defs_hr
+};
+
 /* RETRO_LANGUAGE_HU */
 
-#define CATEGORY_SYSTEM_LABEL_HU NULL
+#define CATEGORY_SYSTEM_LABEL_HU "Rendszer"
 #define CATEGORY_SYSTEM_INFO_0_HU NULL
-#define CATEGORY_VIDEO_LABEL_HU NULL
+#define CATEGORY_VIDEO_LABEL_HU "Kép"
 #define CATEGORY_VIDEO_INFO_0_HU NULL
-#define CATEGORY_AUDIO_LABEL_HU NULL
+#define CATEGORY_AUDIO_LABEL_HU "Hang"
 #define CATEGORY_AUDIO_INFO_0_HU NULL
 #define CATEGORY_TROPHIES_LABEL_HU NULL
 #define CATEGORY_TROPHIES_INFO_0_HU NULL
-#define CATEGORY_LOGGING_LABEL_HU NULL
+#define CATEGORY_LOGGING_LABEL_HU "Naplózás"
 #define CATEGORY_LOGGING_INFO_0_HU NULL
 #define SHADPS4_NEO_MODE_LABEL_HU NULL
 #define SHADPS4_NEO_MODE_INFO_0_HU NULL
@@ -11204,12 +15638,12 @@ struct retro_core_options_v2 options_he = {
 #define OPTION_VAL_12_HU NULL
 #define OPTION_VAL_22_HU NULL
 #define OPTION_VAL_2_HU NULL
-#define OPTION_VAL_4_HU NULL
+#define OPTION_VAL_4_HU "német"
 #define OPTION_VAL_25_HU NULL
 #define OPTION_VAL_24_HU NULL
 #define OPTION_VAL_29_HU NULL
-#define OPTION_VAL_5_HU NULL
-#define OPTION_VAL_0_HU NULL
+#define OPTION_VAL_5_HU "olasz"
+#define OPTION_VAL_0_HU "japán"
 #define OPTION_VAL_9_HU NULL
 #define OPTION_VAL_15_HU NULL
 #define OPTION_VAL_16_HU NULL
@@ -11230,7 +15664,7 @@ struct retro_core_options_v2 options_he = {
 #define SHADPS4_DEV_KIT_INFO_0_HU NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_HU NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_HU NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_HU NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_HU "Nincs"
 #define OPTION_VAL_512_HU NULL
 #define OPTION_VAL_1024_HU NULL
 #define OPTION_VAL_2048_HU NULL
@@ -11240,16 +15674,26 @@ struct retro_core_options_v2 options_he = {
 #define OPTION_VAL_8192_HU NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_HU NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_HU NULL
-#define OPTION_VAL_CROSS_HU NULL
+#define OPTION_VAL_CROSS_HU "Kereszt"
 #define OPTION_VAL_CIRCLE_HU NULL
 #define SHADPS4_NETWORK_LABEL_HU NULL
 #define SHADPS4_NETWORK_INFO_0_HU NULL
+#define SHADPS4_PKG_CONTENT_LABEL_HU NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_HU NULL
+#define OPTION_VAL_RUN_HU NULL
+#define OPTION_VAL_INSTALL_HU NULL
 #define SHADPS4_CONTROLLERS_LABEL_HU NULL
 #define SHADPS4_CONTROLLERS_INFO_0_HU NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_HU NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_HU NULL
-#define SHADPS4_RESOLUTION_LABEL_HU NULL
-#define SHADPS4_RESOLUTION_INFO_0_HU NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_HU NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_HU NULL
+#define OPTION_VAL_DEFAULT_HU NULL
+#define OPTION_VAL_320X180_HU NULL
+#define OPTION_VAL_480X270_HU NULL
+#define OPTION_VAL_640X360_HU NULL
+#define OPTION_VAL_800X450_HU NULL
+#define OPTION_VAL_960X540_HU NULL
 #define OPTION_VAL_1280X720_HU NULL
 #define OPTION_VAL_1920X1080_HU NULL
 #define OPTION_VAL_2560X1440_HU NULL
@@ -11286,11 +15730,17 @@ struct retro_core_options_v2 options_he = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_HU NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_HU NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_HU NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_HU NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_HU NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_HU NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_HU NULL
+#define SHADPS4_GPU_FRAMES_LABEL_HU NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_HU NULL
 #define SHADPS4_SHADER_CACHE_LABEL_HU NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_HU NULL
 #define SHADPS4_SHOW_FPS_LABEL_HU NULL
 #define SHADPS4_SHOW_FPS_INFO_0_HU NULL
-#define SHADPS4_VOLUME_LABEL_HU NULL
+#define SHADPS4_VOLUME_LABEL_HU "Hangerő"
 #define SHADPS4_VOLUME_INFO_0_HU NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_HU NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_HU NULL
@@ -11315,8 +15765,8 @@ struct retro_core_options_v2 options_he = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_HU NULL
 #define OPTION_VAL_LEFT_HU NULL
 #define OPTION_VAL_RIGHT_HU NULL
-#define OPTION_VAL_TOP_HU NULL
-#define OPTION_VAL_BOTTOM_HU NULL
+#define OPTION_VAL_TOP_HU "Felül"
+#define OPTION_VAL_BOTTOM_HU "Felfordítás"
 #define SHADPS4_TROPHY_DURATION_LABEL_HU NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_HU NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_HU NULL
@@ -11484,6 +15934,20 @@ struct retro_core_option_v2_definition option_defs_hu[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_HU,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_HU,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_HU },
+            { "install", OPTION_VAL_INSTALL_HU },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_HU,
         NULL,
@@ -11514,20 +15978,26 @@ struct retro_core_option_v2_definition option_defs_hu[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_HU,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_HU,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_HU,
+        SHADPS4_GAME_RESOLUTION_INFO_0_HU,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_HU },
+            { "320x180",   OPTION_VAL_320X180_HU },
+            { "480x270",   OPTION_VAL_480X270_HU },
+            { "640x360",   OPTION_VAL_640X360_HU },
+            { "800x450",   OPTION_VAL_800X450_HU },
+            { "960x540",   OPTION_VAL_960X540_HU },
             { "1280x720",  OPTION_VAL_1280X720_HU },
             { "1920x1080", OPTION_VAL_1920X1080_HU },
             { "2560x1440", OPTION_VAL_2560X1440_HU },
             { "3840x2160", OPTION_VAL_3840X2160_HU },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -11631,6 +16101,59 @@ struct retro_core_option_v2_definition option_defs_hu[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_HU,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_HU,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_HU,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_HU,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_HU,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_HU,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_HU,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_HU,
         NULL,
         "video",
         {
@@ -11800,15 +16323,15 @@ struct retro_core_options_v2 options_hu = {
 
 /* RETRO_LANGUAGE_ID */
 
-#define CATEGORY_SYSTEM_LABEL_ID NULL
+#define CATEGORY_SYSTEM_LABEL_ID "Sistem"
 #define CATEGORY_SYSTEM_INFO_0_ID NULL
 #define CATEGORY_VIDEO_LABEL_ID NULL
 #define CATEGORY_VIDEO_INFO_0_ID NULL
-#define CATEGORY_AUDIO_LABEL_ID NULL
+#define CATEGORY_AUDIO_LABEL_ID "Suara"
 #define CATEGORY_AUDIO_INFO_0_ID NULL
 #define CATEGORY_TROPHIES_LABEL_ID NULL
 #define CATEGORY_TROPHIES_INFO_0_ID NULL
-#define CATEGORY_LOGGING_LABEL_ID NULL
+#define CATEGORY_LOGGING_LABEL_ID "Pencatatan Log"
 #define CATEGORY_LOGGING_INFO_0_ID NULL
 #define SHADPS4_NEO_MODE_LABEL_ID NULL
 #define SHADPS4_NEO_MODE_INFO_0_ID NULL
@@ -11823,12 +16346,12 @@ struct retro_core_options_v2 options_hu = {
 #define OPTION_VAL_12_ID NULL
 #define OPTION_VAL_22_ID NULL
 #define OPTION_VAL_2_ID NULL
-#define OPTION_VAL_4_ID NULL
+#define OPTION_VAL_4_ID "Bahasa Jerman"
 #define OPTION_VAL_25_ID NULL
 #define OPTION_VAL_24_ID NULL
 #define OPTION_VAL_29_ID NULL
-#define OPTION_VAL_5_ID NULL
-#define OPTION_VAL_0_ID NULL
+#define OPTION_VAL_5_ID "Bahasa Itali"
+#define OPTION_VAL_0_ID "Bahasa Jepang"
 #define OPTION_VAL_9_ID NULL
 #define OPTION_VAL_15_ID NULL
 #define OPTION_VAL_16_ID NULL
@@ -11849,7 +16372,7 @@ struct retro_core_options_v2 options_hu = {
 #define SHADPS4_DEV_KIT_INFO_0_ID NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_ID NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_ID NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_ID NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_ID "Tak ada"
 #define OPTION_VAL_512_ID NULL
 #define OPTION_VAL_1024_ID NULL
 #define OPTION_VAL_2048_ID NULL
@@ -11859,16 +16382,26 @@ struct retro_core_options_v2 options_hu = {
 #define OPTION_VAL_8192_ID NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_ID NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_ID NULL
-#define OPTION_VAL_CROSS_ID NULL
+#define OPTION_VAL_CROSS_ID "Silang"
 #define OPTION_VAL_CIRCLE_ID NULL
 #define SHADPS4_NETWORK_LABEL_ID NULL
 #define SHADPS4_NETWORK_INFO_0_ID NULL
+#define SHADPS4_PKG_CONTENT_LABEL_ID NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_ID NULL
+#define OPTION_VAL_RUN_ID NULL
+#define OPTION_VAL_INSTALL_ID NULL
 #define SHADPS4_CONTROLLERS_LABEL_ID NULL
 #define SHADPS4_CONTROLLERS_INFO_0_ID NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_ID NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_ID NULL
-#define SHADPS4_RESOLUTION_LABEL_ID NULL
-#define SHADPS4_RESOLUTION_INFO_0_ID NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_ID NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_ID NULL
+#define OPTION_VAL_DEFAULT_ID NULL
+#define OPTION_VAL_320X180_ID NULL
+#define OPTION_VAL_480X270_ID NULL
+#define OPTION_VAL_640X360_ID NULL
+#define OPTION_VAL_800X450_ID NULL
+#define OPTION_VAL_960X540_ID NULL
 #define OPTION_VAL_1280X720_ID NULL
 #define OPTION_VAL_1920X1080_ID NULL
 #define OPTION_VAL_2560X1440_ID NULL
@@ -11905,6 +16438,12 @@ struct retro_core_options_v2 options_hu = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_ID NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_ID NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_ID NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_ID NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_ID NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_ID NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_ID NULL
+#define SHADPS4_GPU_FRAMES_LABEL_ID NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_ID NULL
 #define SHADPS4_SHADER_CACHE_LABEL_ID NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_ID NULL
 #define SHADPS4_SHOW_FPS_LABEL_ID NULL
@@ -12103,6 +16642,20 @@ struct retro_core_option_v2_definition option_defs_id[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_ID,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_ID,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_ID },
+            { "install", OPTION_VAL_INSTALL_ID },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_ID,
         NULL,
@@ -12133,20 +16686,26 @@ struct retro_core_option_v2_definition option_defs_id[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_ID,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_ID,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_ID,
+        SHADPS4_GAME_RESOLUTION_INFO_0_ID,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_ID },
+            { "320x180",   OPTION_VAL_320X180_ID },
+            { "480x270",   OPTION_VAL_480X270_ID },
+            { "640x360",   OPTION_VAL_640X360_ID },
+            { "800x450",   OPTION_VAL_800X450_ID },
+            { "960x540",   OPTION_VAL_960X540_ID },
             { "1280x720",  OPTION_VAL_1280X720_ID },
             { "1920x1080", OPTION_VAL_1920X1080_ID },
             { "2560x1440", OPTION_VAL_2560X1440_ID },
             { "3840x2160", OPTION_VAL_3840X2160_ID },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -12250,6 +16809,59 @@ struct retro_core_option_v2_definition option_defs_id[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_ID,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_ID,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_ID,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_ID,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_ID,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_ID,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_ID,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_ID,
         NULL,
         "video",
         {
@@ -12419,7 +17031,7 @@ struct retro_core_options_v2 options_id = {
 
 /* RETRO_LANGUAGE_IT */
 
-#define CATEGORY_SYSTEM_LABEL_IT NULL
+#define CATEGORY_SYSTEM_LABEL_IT "Sistema"
 #define CATEGORY_SYSTEM_INFO_0_IT NULL
 #define CATEGORY_VIDEO_LABEL_IT NULL
 #define CATEGORY_VIDEO_INFO_0_IT NULL
@@ -12427,7 +17039,7 @@ struct retro_core_options_v2 options_id = {
 #define CATEGORY_AUDIO_INFO_0_IT NULL
 #define CATEGORY_TROPHIES_LABEL_IT NULL
 #define CATEGORY_TROPHIES_INFO_0_IT NULL
-#define CATEGORY_LOGGING_LABEL_IT NULL
+#define CATEGORY_LOGGING_LABEL_IT "Registrazione dei log"
 #define CATEGORY_LOGGING_INFO_0_IT NULL
 #define SHADPS4_NEO_MODE_LABEL_IT NULL
 #define SHADPS4_NEO_MODE_INFO_0_IT NULL
@@ -12438,23 +17050,23 @@ struct retro_core_options_v2 options_id = {
 #define OPTION_VAL_21_IT NULL
 #define OPTION_VAL_23_IT NULL
 #define OPTION_VAL_14_IT NULL
-#define OPTION_VAL_6_IT NULL
+#define OPTION_VAL_6_IT "Olandese"
 #define OPTION_VAL_12_IT NULL
 #define OPTION_VAL_22_IT NULL
 #define OPTION_VAL_2_IT NULL
-#define OPTION_VAL_4_IT NULL
+#define OPTION_VAL_4_IT "Tedesco"
 #define OPTION_VAL_25_IT NULL
 #define OPTION_VAL_24_IT NULL
 #define OPTION_VAL_29_IT NULL
-#define OPTION_VAL_5_IT NULL
-#define OPTION_VAL_0_IT NULL
-#define OPTION_VAL_9_IT NULL
+#define OPTION_VAL_5_IT "Italiano"
+#define OPTION_VAL_0_IT "Giapponese"
+#define OPTION_VAL_9_IT "Coreano"
 #define OPTION_VAL_15_IT NULL
 #define OPTION_VAL_16_IT NULL
 #define OPTION_VAL_17_IT NULL
 #define OPTION_VAL_7_IT NULL
 #define OPTION_VAL_26_IT NULL
-#define OPTION_VAL_8_IT NULL
+#define OPTION_VAL_8_IT "Russo"
 #define OPTION_VAL_11_IT NULL
 #define OPTION_VAL_20_IT NULL
 #define OPTION_VAL_3_IT NULL
@@ -12468,7 +17080,7 @@ struct retro_core_options_v2 options_id = {
 #define SHADPS4_DEV_KIT_INFO_0_IT NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_IT NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_IT NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_IT NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_IT "Nessuno"
 #define OPTION_VAL_512_IT NULL
 #define OPTION_VAL_1024_IT NULL
 #define OPTION_VAL_2048_IT NULL
@@ -12478,16 +17090,26 @@ struct retro_core_options_v2 options_id = {
 #define OPTION_VAL_8192_IT NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_IT NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_IT NULL
-#define OPTION_VAL_CROSS_IT NULL
+#define OPTION_VAL_CROSS_IT "Croce"
 #define OPTION_VAL_CIRCLE_IT NULL
 #define SHADPS4_NETWORK_LABEL_IT NULL
 #define SHADPS4_NETWORK_INFO_0_IT NULL
+#define SHADPS4_PKG_CONTENT_LABEL_IT NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_IT NULL
+#define OPTION_VAL_RUN_IT NULL
+#define OPTION_VAL_INSTALL_IT NULL
 #define SHADPS4_CONTROLLERS_LABEL_IT NULL
 #define SHADPS4_CONTROLLERS_INFO_0_IT NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_IT NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_IT NULL
-#define SHADPS4_RESOLUTION_LABEL_IT NULL
-#define SHADPS4_RESOLUTION_INFO_0_IT NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_IT "Risoluzione"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_IT NULL
+#define OPTION_VAL_DEFAULT_IT NULL
+#define OPTION_VAL_320X180_IT NULL
+#define OPTION_VAL_480X270_IT NULL
+#define OPTION_VAL_640X360_IT NULL
+#define OPTION_VAL_800X450_IT NULL
+#define OPTION_VAL_960X540_IT NULL
 #define OPTION_VAL_1280X720_IT NULL
 #define OPTION_VAL_1920X1080_IT NULL
 #define OPTION_VAL_2560X1440_IT NULL
@@ -12524,6 +17146,12 @@ struct retro_core_options_v2 options_id = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_IT NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_IT NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_IT NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_IT NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_IT NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_IT NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_IT NULL
+#define SHADPS4_GPU_FRAMES_LABEL_IT NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_IT NULL
 #define SHADPS4_SHADER_CACHE_LABEL_IT NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_IT NULL
 #define SHADPS4_SHOW_FPS_LABEL_IT NULL
@@ -12553,8 +17181,8 @@ struct retro_core_options_v2 options_id = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_IT NULL
 #define OPTION_VAL_LEFT_IT NULL
 #define OPTION_VAL_RIGHT_IT NULL
-#define OPTION_VAL_TOP_IT NULL
-#define OPTION_VAL_BOTTOM_IT NULL
+#define OPTION_VAL_TOP_IT "Alto"
+#define OPTION_VAL_BOTTOM_IT "Inferiore"
 #define SHADPS4_TROPHY_DURATION_LABEL_IT NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_IT NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_IT NULL
@@ -12722,6 +17350,20 @@ struct retro_core_option_v2_definition option_defs_it[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_IT,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_IT,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_IT },
+            { "install", OPTION_VAL_INSTALL_IT },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_IT,
         NULL,
@@ -12752,20 +17394,26 @@ struct retro_core_option_v2_definition option_defs_it[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_IT,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_IT,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_IT,
+        SHADPS4_GAME_RESOLUTION_INFO_0_IT,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_IT },
+            { "320x180",   OPTION_VAL_320X180_IT },
+            { "480x270",   OPTION_VAL_480X270_IT },
+            { "640x360",   OPTION_VAL_640X360_IT },
+            { "800x450",   OPTION_VAL_800X450_IT },
+            { "960x540",   OPTION_VAL_960X540_IT },
             { "1280x720",  OPTION_VAL_1280X720_IT },
             { "1920x1080", OPTION_VAL_1920X1080_IT },
             { "2560x1440", OPTION_VAL_2560X1440_IT },
             { "3840x2160", OPTION_VAL_3840X2160_IT },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -12869,6 +17517,59 @@ struct retro_core_option_v2_definition option_defs_it[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_IT,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_IT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_IT,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_IT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_IT,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_IT,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_IT,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_IT,
         NULL,
         "video",
         {
@@ -13038,15 +17739,15 @@ struct retro_core_options_v2 options_it = {
 
 /* RETRO_LANGUAGE_JA */
 
-#define CATEGORY_SYSTEM_LABEL_JA NULL
+#define CATEGORY_SYSTEM_LABEL_JA "システム"
 #define CATEGORY_SYSTEM_INFO_0_JA NULL
-#define CATEGORY_VIDEO_LABEL_JA NULL
+#define CATEGORY_VIDEO_LABEL_JA "ビデオ"
 #define CATEGORY_VIDEO_INFO_0_JA NULL
-#define CATEGORY_AUDIO_LABEL_JA NULL
+#define CATEGORY_AUDIO_LABEL_JA "オーディオ"
 #define CATEGORY_AUDIO_INFO_0_JA NULL
 #define CATEGORY_TROPHIES_LABEL_JA NULL
 #define CATEGORY_TROPHIES_INFO_0_JA NULL
-#define CATEGORY_LOGGING_LABEL_JA NULL
+#define CATEGORY_LOGGING_LABEL_JA "ログ"
 #define CATEGORY_LOGGING_INFO_0_JA NULL
 #define SHADPS4_NEO_MODE_LABEL_JA NULL
 #define SHADPS4_NEO_MODE_INFO_0_JA NULL
@@ -13061,12 +17762,12 @@ struct retro_core_options_v2 options_it = {
 #define OPTION_VAL_12_JA NULL
 #define OPTION_VAL_22_JA NULL
 #define OPTION_VAL_2_JA NULL
-#define OPTION_VAL_4_JA NULL
+#define OPTION_VAL_4_JA "ドイツ語"
 #define OPTION_VAL_25_JA NULL
 #define OPTION_VAL_24_JA NULL
 #define OPTION_VAL_29_JA NULL
-#define OPTION_VAL_5_JA NULL
-#define OPTION_VAL_0_JA NULL
+#define OPTION_VAL_5_JA "イタリア語"
+#define OPTION_VAL_0_JA "日本語"
 #define OPTION_VAL_9_JA NULL
 #define OPTION_VAL_15_JA NULL
 #define OPTION_VAL_16_JA NULL
@@ -13087,7 +17788,7 @@ struct retro_core_options_v2 options_it = {
 #define SHADPS4_DEV_KIT_INFO_0_JA NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_JA NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_JA NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_JA NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_JA "なし"
 #define OPTION_VAL_512_JA NULL
 #define OPTION_VAL_1024_JA NULL
 #define OPTION_VAL_2048_JA NULL
@@ -13097,16 +17798,26 @@ struct retro_core_options_v2 options_it = {
 #define OPTION_VAL_8192_JA NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_JA NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_JA NULL
-#define OPTION_VAL_CROSS_JA NULL
+#define OPTION_VAL_CROSS_JA "クロス"
 #define OPTION_VAL_CIRCLE_JA NULL
 #define SHADPS4_NETWORK_LABEL_JA NULL
 #define SHADPS4_NETWORK_INFO_0_JA NULL
+#define SHADPS4_PKG_CONTENT_LABEL_JA NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_JA NULL
+#define OPTION_VAL_RUN_JA NULL
+#define OPTION_VAL_INSTALL_JA NULL
 #define SHADPS4_CONTROLLERS_LABEL_JA NULL
 #define SHADPS4_CONTROLLERS_INFO_0_JA NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_JA NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_JA NULL
-#define SHADPS4_RESOLUTION_LABEL_JA NULL
-#define SHADPS4_RESOLUTION_INFO_0_JA NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_JA NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_JA NULL
+#define OPTION_VAL_DEFAULT_JA NULL
+#define OPTION_VAL_320X180_JA NULL
+#define OPTION_VAL_480X270_JA NULL
+#define OPTION_VAL_640X360_JA NULL
+#define OPTION_VAL_800X450_JA NULL
+#define OPTION_VAL_960X540_JA NULL
 #define OPTION_VAL_1280X720_JA NULL
 #define OPTION_VAL_1920X1080_JA NULL
 #define OPTION_VAL_2560X1440_JA NULL
@@ -13143,11 +17854,17 @@ struct retro_core_options_v2 options_it = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_JA NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_JA NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_JA NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_JA NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_JA NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_JA NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_JA NULL
+#define SHADPS4_GPU_FRAMES_LABEL_JA NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_JA NULL
 #define SHADPS4_SHADER_CACHE_LABEL_JA NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_JA NULL
 #define SHADPS4_SHOW_FPS_LABEL_JA NULL
 #define SHADPS4_SHOW_FPS_INFO_0_JA NULL
-#define SHADPS4_VOLUME_LABEL_JA NULL
+#define SHADPS4_VOLUME_LABEL_JA "音量"
 #define SHADPS4_VOLUME_INFO_0_JA NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_JA NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_JA NULL
@@ -13172,8 +17889,8 @@ struct retro_core_options_v2 options_it = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_JA NULL
 #define OPTION_VAL_LEFT_JA NULL
 #define OPTION_VAL_RIGHT_JA NULL
-#define OPTION_VAL_TOP_JA NULL
-#define OPTION_VAL_BOTTOM_JA NULL
+#define OPTION_VAL_TOP_JA "先頭"
+#define OPTION_VAL_BOTTOM_JA "下"
 #define SHADPS4_TROPHY_DURATION_LABEL_JA NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_JA NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_JA NULL
@@ -13341,6 +18058,20 @@ struct retro_core_option_v2_definition option_defs_ja[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_JA,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_JA,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_JA },
+            { "install", OPTION_VAL_INSTALL_JA },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_JA,
         NULL,
@@ -13371,20 +18102,26 @@ struct retro_core_option_v2_definition option_defs_ja[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_JA,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_JA,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_JA,
+        SHADPS4_GAME_RESOLUTION_INFO_0_JA,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_JA },
+            { "320x180",   OPTION_VAL_320X180_JA },
+            { "480x270",   OPTION_VAL_480X270_JA },
+            { "640x360",   OPTION_VAL_640X360_JA },
+            { "800x450",   OPTION_VAL_800X450_JA },
+            { "960x540",   OPTION_VAL_960X540_JA },
             { "1280x720",  OPTION_VAL_1280X720_JA },
             { "1920x1080", OPTION_VAL_1920X1080_JA },
             { "2560x1440", OPTION_VAL_2560X1440_JA },
             { "3840x2160", OPTION_VAL_3840X2160_JA },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -13488,6 +18225,59 @@ struct retro_core_option_v2_definition option_defs_ja[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_JA,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_JA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_JA,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_JA,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_JA,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_JA,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_JA,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_JA,
         NULL,
         "video",
         {
@@ -13657,15 +18447,15 @@ struct retro_core_options_v2 options_ja = {
 
 /* RETRO_LANGUAGE_KO */
 
-#define CATEGORY_SYSTEM_LABEL_KO NULL
+#define CATEGORY_SYSTEM_LABEL_KO "시스템"
 #define CATEGORY_SYSTEM_INFO_0_KO NULL
-#define CATEGORY_VIDEO_LABEL_KO NULL
+#define CATEGORY_VIDEO_LABEL_KO "비디오"
 #define CATEGORY_VIDEO_INFO_0_KO NULL
-#define CATEGORY_AUDIO_LABEL_KO NULL
+#define CATEGORY_AUDIO_LABEL_KO "오디오"
 #define CATEGORY_AUDIO_INFO_0_KO NULL
 #define CATEGORY_TROPHIES_LABEL_KO NULL
 #define CATEGORY_TROPHIES_INFO_0_KO NULL
-#define CATEGORY_LOGGING_LABEL_KO NULL
+#define CATEGORY_LOGGING_LABEL_KO "로그"
 #define CATEGORY_LOGGING_INFO_0_KO NULL
 #define SHADPS4_NEO_MODE_LABEL_KO NULL
 #define SHADPS4_NEO_MODE_INFO_0_KO NULL
@@ -13676,29 +18466,29 @@ struct retro_core_options_v2 options_ja = {
 #define OPTION_VAL_21_KO NULL
 #define OPTION_VAL_23_KO NULL
 #define OPTION_VAL_14_KO NULL
-#define OPTION_VAL_6_KO NULL
+#define OPTION_VAL_6_KO "네덜란드어"
 #define OPTION_VAL_12_KO NULL
 #define OPTION_VAL_22_KO NULL
 #define OPTION_VAL_2_KO NULL
-#define OPTION_VAL_4_KO NULL
+#define OPTION_VAL_4_KO "독일어"
 #define OPTION_VAL_25_KO NULL
 #define OPTION_VAL_24_KO NULL
 #define OPTION_VAL_29_KO NULL
-#define OPTION_VAL_5_KO NULL
-#define OPTION_VAL_0_KO NULL
-#define OPTION_VAL_9_KO NULL
+#define OPTION_VAL_5_KO "이탈리아어"
+#define OPTION_VAL_0_KO "일본어"
+#define OPTION_VAL_9_KO "한국어"
 #define OPTION_VAL_15_KO NULL
-#define OPTION_VAL_16_KO NULL
+#define OPTION_VAL_16_KO "폴란드어"
 #define OPTION_VAL_17_KO NULL
 #define OPTION_VAL_7_KO NULL
 #define OPTION_VAL_26_KO NULL
-#define OPTION_VAL_8_KO NULL
-#define OPTION_VAL_11_KO NULL
+#define OPTION_VAL_8_KO "러시아어"
+#define OPTION_VAL_11_KO "중국어(간체)"
 #define OPTION_VAL_20_KO NULL
 #define OPTION_VAL_3_KO NULL
 #define OPTION_VAL_13_KO NULL
 #define OPTION_VAL_27_KO NULL
-#define OPTION_VAL_10_KO NULL
+#define OPTION_VAL_10_KO "중국어(번체)"
 #define OPTION_VAL_19_KO NULL
 #define OPTION_VAL_30_KO NULL
 #define OPTION_VAL_28_KO NULL
@@ -13706,26 +18496,36 @@ struct retro_core_options_v2 options_ja = {
 #define SHADPS4_DEV_KIT_INFO_0_KO NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_KO NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_KO NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_KO NULL
-#define OPTION_VAL_512_KO NULL
-#define OPTION_VAL_1024_KO NULL
-#define OPTION_VAL_2048_KO NULL
-#define OPTION_VAL_3072_KO NULL
-#define OPTION_VAL_4096_KO NULL
-#define OPTION_VAL_6144_KO NULL
-#define OPTION_VAL_8192_KO NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_KO "없음"
+#define OPTION_VAL_512_KO "512MB"
+#define OPTION_VAL_1024_KO "1GB"
+#define OPTION_VAL_2048_KO "2GB"
+#define OPTION_VAL_3072_KO "3GB"
+#define OPTION_VAL_4096_KO "4GB"
+#define OPTION_VAL_6144_KO "6GB"
+#define OPTION_VAL_8192_KO "8GB"
 #define SHADPS4_CONFIRM_BUTTON_LABEL_KO NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_KO NULL
-#define OPTION_VAL_CROSS_KO NULL
+#define OPTION_VAL_CROSS_KO "십자"
 #define OPTION_VAL_CIRCLE_KO NULL
 #define SHADPS4_NETWORK_LABEL_KO NULL
 #define SHADPS4_NETWORK_INFO_0_KO NULL
+#define SHADPS4_PKG_CONTENT_LABEL_KO NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_KO NULL
+#define OPTION_VAL_RUN_KO NULL
+#define OPTION_VAL_INSTALL_KO NULL
 #define SHADPS4_CONTROLLERS_LABEL_KO NULL
 #define SHADPS4_CONTROLLERS_INFO_0_KO NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_KO NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_KO NULL
-#define SHADPS4_RESOLUTION_LABEL_KO NULL
-#define SHADPS4_RESOLUTION_INFO_0_KO NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_KO "해상도"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_KO NULL
+#define OPTION_VAL_DEFAULT_KO NULL
+#define OPTION_VAL_320X180_KO NULL
+#define OPTION_VAL_480X270_KO NULL
+#define OPTION_VAL_640X360_KO NULL
+#define OPTION_VAL_800X450_KO NULL
+#define OPTION_VAL_960X540_KO NULL
 #define OPTION_VAL_1280X720_KO NULL
 #define OPTION_VAL_1920X1080_KO NULL
 #define OPTION_VAL_2560X1440_KO NULL
@@ -13756,17 +18556,23 @@ struct retro_core_options_v2 options_ja = {
 #define OPTION_VAL_240_KO NULL
 #define SHADPS4_READBACKS_LABEL_KO NULL
 #define SHADPS4_READBACKS_INFO_0_KO NULL
-#define OPTION_VAL_RELAXED_KO NULL
+#define OPTION_VAL_RELAXED_KO "여유롭게"
 #define OPTION_VAL_PRECISE_KO NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_KO NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_KO NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_KO NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_KO NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_KO NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_KO NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_KO NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_KO NULL
+#define SHADPS4_GPU_FRAMES_LABEL_KO NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_KO NULL
 #define SHADPS4_SHADER_CACHE_LABEL_KO NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_KO NULL
 #define SHADPS4_SHOW_FPS_LABEL_KO NULL
 #define SHADPS4_SHOW_FPS_INFO_0_KO NULL
-#define SHADPS4_VOLUME_LABEL_KO NULL
+#define SHADPS4_VOLUME_LABEL_KO "볼륨"
 #define SHADPS4_VOLUME_INFO_0_KO NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_KO NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_KO NULL
@@ -13789,10 +18595,10 @@ struct retro_core_options_v2 options_ja = {
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_KO NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_KO NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_KO NULL
-#define OPTION_VAL_LEFT_KO NULL
-#define OPTION_VAL_RIGHT_KO NULL
-#define OPTION_VAL_TOP_KO NULL
-#define OPTION_VAL_BOTTOM_KO NULL
+#define OPTION_VAL_LEFT_KO "왼쪽"
+#define OPTION_VAL_RIGHT_KO "오른쪽"
+#define OPTION_VAL_TOP_KO "상단"
+#define OPTION_VAL_BOTTOM_KO "아래"
 #define SHADPS4_TROPHY_DURATION_LABEL_KO NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_KO NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_KO NULL
@@ -13960,6 +18766,20 @@ struct retro_core_option_v2_definition option_defs_ko[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_KO,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_KO,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_KO },
+            { "install", OPTION_VAL_INSTALL_KO },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_KO,
         NULL,
@@ -13990,20 +18810,26 @@ struct retro_core_option_v2_definition option_defs_ko[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_KO,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_KO,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_KO,
+        SHADPS4_GAME_RESOLUTION_INFO_0_KO,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_KO },
+            { "320x180",   OPTION_VAL_320X180_KO },
+            { "480x270",   OPTION_VAL_480X270_KO },
+            { "640x360",   OPTION_VAL_640X360_KO },
+            { "800x450",   OPTION_VAL_800X450_KO },
+            { "960x540",   OPTION_VAL_960X540_KO },
             { "1280x720",  OPTION_VAL_1280X720_KO },
             { "1920x1080", OPTION_VAL_1920X1080_KO },
             { "2560x1440", OPTION_VAL_2560X1440_KO },
             { "3840x2160", OPTION_VAL_3840X2160_KO },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -14107,6 +18933,59 @@ struct retro_core_option_v2_definition option_defs_ko[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_KO,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_KO,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_KO,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_KO,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_KO,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_KO,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_KO,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_KO,
         NULL,
         "video",
         {
@@ -14276,15 +19155,15 @@ struct retro_core_options_v2 options_ko = {
 
 /* RETRO_LANGUAGE_NL */
 
-#define CATEGORY_SYSTEM_LABEL_NL NULL
+#define CATEGORY_SYSTEM_LABEL_NL "Systeem"
 #define CATEGORY_SYSTEM_INFO_0_NL NULL
 #define CATEGORY_VIDEO_LABEL_NL NULL
 #define CATEGORY_VIDEO_INFO_0_NL NULL
-#define CATEGORY_AUDIO_LABEL_NL NULL
+#define CATEGORY_AUDIO_LABEL_NL "Geluid"
 #define CATEGORY_AUDIO_INFO_0_NL NULL
 #define CATEGORY_TROPHIES_LABEL_NL NULL
 #define CATEGORY_TROPHIES_INFO_0_NL NULL
-#define CATEGORY_LOGGING_LABEL_NL NULL
+#define CATEGORY_LOGGING_LABEL_NL "Loggen"
 #define CATEGORY_LOGGING_INFO_0_NL NULL
 #define SHADPS4_NEO_MODE_LABEL_NL NULL
 #define SHADPS4_NEO_MODE_INFO_0_NL NULL
@@ -14299,12 +19178,12 @@ struct retro_core_options_v2 options_ko = {
 #define OPTION_VAL_12_NL NULL
 #define OPTION_VAL_22_NL NULL
 #define OPTION_VAL_2_NL NULL
-#define OPTION_VAL_4_NL NULL
+#define OPTION_VAL_4_NL "Duits"
 #define OPTION_VAL_25_NL NULL
 #define OPTION_VAL_24_NL NULL
 #define OPTION_VAL_29_NL NULL
-#define OPTION_VAL_5_NL NULL
-#define OPTION_VAL_0_NL NULL
+#define OPTION_VAL_5_NL "Italiaans"
+#define OPTION_VAL_0_NL "Japans"
 #define OPTION_VAL_9_NL NULL
 #define OPTION_VAL_15_NL NULL
 #define OPTION_VAL_16_NL NULL
@@ -14325,7 +19204,7 @@ struct retro_core_options_v2 options_ko = {
 #define SHADPS4_DEV_KIT_INFO_0_NL NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_NL NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_NL NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_NL NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_NL "Geen"
 #define OPTION_VAL_512_NL NULL
 #define OPTION_VAL_1024_NL NULL
 #define OPTION_VAL_2048_NL NULL
@@ -14339,12 +19218,22 @@ struct retro_core_options_v2 options_ko = {
 #define OPTION_VAL_CIRCLE_NL NULL
 #define SHADPS4_NETWORK_LABEL_NL NULL
 #define SHADPS4_NETWORK_INFO_0_NL NULL
+#define SHADPS4_PKG_CONTENT_LABEL_NL NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_NL NULL
+#define OPTION_VAL_RUN_NL NULL
+#define OPTION_VAL_INSTALL_NL NULL
 #define SHADPS4_CONTROLLERS_LABEL_NL NULL
 #define SHADPS4_CONTROLLERS_INFO_0_NL NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_NL NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_NL NULL
-#define SHADPS4_RESOLUTION_LABEL_NL NULL
-#define SHADPS4_RESOLUTION_INFO_0_NL NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_NL NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_NL NULL
+#define OPTION_VAL_DEFAULT_NL NULL
+#define OPTION_VAL_320X180_NL NULL
+#define OPTION_VAL_480X270_NL NULL
+#define OPTION_VAL_640X360_NL NULL
+#define OPTION_VAL_800X450_NL NULL
+#define OPTION_VAL_960X540_NL NULL
 #define OPTION_VAL_1280X720_NL NULL
 #define OPTION_VAL_1920X1080_NL NULL
 #define OPTION_VAL_2560X1440_NL NULL
@@ -14381,6 +19270,12 @@ struct retro_core_options_v2 options_ko = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_NL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_NL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_NL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_NL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_NL NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_NL NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_NL NULL
+#define SHADPS4_GPU_FRAMES_LABEL_NL NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_NL NULL
 #define SHADPS4_SHADER_CACHE_LABEL_NL NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_NL NULL
 #define SHADPS4_SHOW_FPS_LABEL_NL NULL
@@ -14410,7 +19305,7 @@ struct retro_core_options_v2 options_ko = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_NL NULL
 #define OPTION_VAL_LEFT_NL NULL
 #define OPTION_VAL_RIGHT_NL NULL
-#define OPTION_VAL_TOP_NL NULL
+#define OPTION_VAL_TOP_NL "Bovenaan"
 #define OPTION_VAL_BOTTOM_NL NULL
 #define SHADPS4_TROPHY_DURATION_LABEL_NL NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_NL NULL
@@ -14579,6 +19474,20 @@ struct retro_core_option_v2_definition option_defs_nl[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_NL,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_NL,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_NL },
+            { "install", OPTION_VAL_INSTALL_NL },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_NL,
         NULL,
@@ -14609,20 +19518,26 @@ struct retro_core_option_v2_definition option_defs_nl[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_NL,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_NL,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_NL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_NL,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_NL },
+            { "320x180",   OPTION_VAL_320X180_NL },
+            { "480x270",   OPTION_VAL_480X270_NL },
+            { "640x360",   OPTION_VAL_640X360_NL },
+            { "800x450",   OPTION_VAL_800X450_NL },
+            { "960x540",   OPTION_VAL_960X540_NL },
             { "1280x720",  OPTION_VAL_1280X720_NL },
             { "1920x1080", OPTION_VAL_1920X1080_NL },
             { "2560x1440", OPTION_VAL_2560X1440_NL },
             { "3840x2160", OPTION_VAL_3840X2160_NL },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -14726,6 +19641,59 @@ struct retro_core_option_v2_definition option_defs_nl[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_NL,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_NL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_NL,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_NL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_NL,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_NL,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_NL,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_NL,
         NULL,
         "video",
         {
@@ -14899,7 +19867,7 @@ struct retro_core_options_v2 options_nl = {
 #define CATEGORY_SYSTEM_INFO_0_NO NULL
 #define CATEGORY_VIDEO_LABEL_NO NULL
 #define CATEGORY_VIDEO_INFO_0_NO NULL
-#define CATEGORY_AUDIO_LABEL_NO NULL
+#define CATEGORY_AUDIO_LABEL_NO "Lyd"
 #define CATEGORY_AUDIO_INFO_0_NO NULL
 #define CATEGORY_TROPHIES_LABEL_NO NULL
 #define CATEGORY_TROPHIES_INFO_0_NO NULL
@@ -14944,7 +19912,7 @@ struct retro_core_options_v2 options_nl = {
 #define SHADPS4_DEV_KIT_INFO_0_NO NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_NO NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_NO NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_NO NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_NO "Ingen"
 #define OPTION_VAL_512_NO NULL
 #define OPTION_VAL_1024_NO NULL
 #define OPTION_VAL_2048_NO NULL
@@ -14958,12 +19926,22 @@ struct retro_core_options_v2 options_nl = {
 #define OPTION_VAL_CIRCLE_NO NULL
 #define SHADPS4_NETWORK_LABEL_NO NULL
 #define SHADPS4_NETWORK_INFO_0_NO NULL
+#define SHADPS4_PKG_CONTENT_LABEL_NO NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_NO NULL
+#define OPTION_VAL_RUN_NO NULL
+#define OPTION_VAL_INSTALL_NO NULL
 #define SHADPS4_CONTROLLERS_LABEL_NO NULL
 #define SHADPS4_CONTROLLERS_INFO_0_NO NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_NO NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_NO NULL
-#define SHADPS4_RESOLUTION_LABEL_NO NULL
-#define SHADPS4_RESOLUTION_INFO_0_NO NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_NO NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_NO NULL
+#define OPTION_VAL_DEFAULT_NO NULL
+#define OPTION_VAL_320X180_NO NULL
+#define OPTION_VAL_480X270_NO NULL
+#define OPTION_VAL_640X360_NO NULL
+#define OPTION_VAL_800X450_NO NULL
+#define OPTION_VAL_960X540_NO NULL
 #define OPTION_VAL_1280X720_NO NULL
 #define OPTION_VAL_1920X1080_NO NULL
 #define OPTION_VAL_2560X1440_NO NULL
@@ -15000,11 +19978,17 @@ struct retro_core_options_v2 options_nl = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_NO NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_NO NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_NO NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_NO NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_NO NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_NO NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_NO NULL
+#define SHADPS4_GPU_FRAMES_LABEL_NO NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_NO NULL
 #define SHADPS4_SHADER_CACHE_LABEL_NO NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_NO NULL
 #define SHADPS4_SHOW_FPS_LABEL_NO NULL
 #define SHADPS4_SHOW_FPS_INFO_0_NO NULL
-#define SHADPS4_VOLUME_LABEL_NO NULL
+#define SHADPS4_VOLUME_LABEL_NO "Volum"
 #define SHADPS4_VOLUME_INFO_0_NO NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_NO NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_NO NULL
@@ -15198,6 +20182,20 @@ struct retro_core_option_v2_definition option_defs_no[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_NO,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_NO,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_NO },
+            { "install", OPTION_VAL_INSTALL_NO },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_NO,
         NULL,
@@ -15228,20 +20226,26 @@ struct retro_core_option_v2_definition option_defs_no[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_NO,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_NO,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_NO,
+        SHADPS4_GAME_RESOLUTION_INFO_0_NO,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_NO },
+            { "320x180",   OPTION_VAL_320X180_NO },
+            { "480x270",   OPTION_VAL_480X270_NO },
+            { "640x360",   OPTION_VAL_640X360_NO },
+            { "800x450",   OPTION_VAL_800X450_NO },
+            { "960x540",   OPTION_VAL_960X540_NO },
             { "1280x720",  OPTION_VAL_1280X720_NO },
             { "1920x1080", OPTION_VAL_1920X1080_NO },
             { "2560x1440", OPTION_VAL_2560X1440_NO },
             { "3840x2160", OPTION_VAL_3840X2160_NO },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -15345,6 +20349,59 @@ struct retro_core_option_v2_definition option_defs_no[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_NO,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_NO,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_NO,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_NO,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_NO,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_NO,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_NO,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_NO,
         NULL,
         "video",
         {
@@ -15512,17 +20569,725 @@ struct retro_core_options_v2 options_no = {
    option_defs_no
 };
 
+/* RETRO_LANGUAGE_OR */
+
+#define CATEGORY_SYSTEM_LABEL_OR NULL
+#define CATEGORY_SYSTEM_INFO_0_OR NULL
+#define CATEGORY_VIDEO_LABEL_OR "ଵିଡ଼ିଓ"
+#define CATEGORY_VIDEO_INFO_0_OR NULL
+#define CATEGORY_AUDIO_LABEL_OR "ଅଡ଼ିଓ"
+#define CATEGORY_AUDIO_INFO_0_OR NULL
+#define CATEGORY_TROPHIES_LABEL_OR NULL
+#define CATEGORY_TROPHIES_INFO_0_OR NULL
+#define CATEGORY_LOGGING_LABEL_OR NULL
+#define CATEGORY_LOGGING_INFO_0_OR NULL
+#define SHADPS4_NEO_MODE_LABEL_OR NULL
+#define SHADPS4_NEO_MODE_INFO_0_OR NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_OR NULL
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_OR NULL
+#define OPTION_VAL_1_OR NULL
+#define OPTION_VAL_18_OR NULL
+#define OPTION_VAL_21_OR NULL
+#define OPTION_VAL_23_OR NULL
+#define OPTION_VAL_14_OR NULL
+#define OPTION_VAL_6_OR NULL
+#define OPTION_VAL_12_OR NULL
+#define OPTION_VAL_22_OR NULL
+#define OPTION_VAL_2_OR NULL
+#define OPTION_VAL_4_OR NULL
+#define OPTION_VAL_25_OR NULL
+#define OPTION_VAL_24_OR NULL
+#define OPTION_VAL_29_OR NULL
+#define OPTION_VAL_5_OR NULL
+#define OPTION_VAL_0_OR NULL
+#define OPTION_VAL_9_OR NULL
+#define OPTION_VAL_15_OR NULL
+#define OPTION_VAL_16_OR NULL
+#define OPTION_VAL_17_OR NULL
+#define OPTION_VAL_7_OR NULL
+#define OPTION_VAL_26_OR NULL
+#define OPTION_VAL_8_OR NULL
+#define OPTION_VAL_11_OR NULL
+#define OPTION_VAL_20_OR NULL
+#define OPTION_VAL_3_OR NULL
+#define OPTION_VAL_13_OR NULL
+#define OPTION_VAL_27_OR NULL
+#define OPTION_VAL_10_OR NULL
+#define OPTION_VAL_19_OR NULL
+#define OPTION_VAL_30_OR NULL
+#define OPTION_VAL_28_OR NULL
+#define SHADPS4_DEV_KIT_LABEL_OR NULL
+#define SHADPS4_DEV_KIT_INFO_0_OR NULL
+#define SHADPS4_EXTRA_MEMORY_LABEL_OR NULL
+#define SHADPS4_EXTRA_MEMORY_INFO_0_OR NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_OR NULL
+#define OPTION_VAL_512_OR NULL
+#define OPTION_VAL_1024_OR NULL
+#define OPTION_VAL_2048_OR NULL
+#define OPTION_VAL_3072_OR NULL
+#define OPTION_VAL_4096_OR NULL
+#define OPTION_VAL_6144_OR NULL
+#define OPTION_VAL_8192_OR NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_OR NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_OR NULL
+#define OPTION_VAL_CROSS_OR NULL
+#define OPTION_VAL_CIRCLE_OR NULL
+#define SHADPS4_NETWORK_LABEL_OR NULL
+#define SHADPS4_NETWORK_INFO_0_OR NULL
+#define SHADPS4_PKG_CONTENT_LABEL_OR NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_OR NULL
+#define OPTION_VAL_RUN_OR NULL
+#define OPTION_VAL_INSTALL_OR NULL
+#define SHADPS4_CONTROLLERS_LABEL_OR NULL
+#define SHADPS4_CONTROLLERS_INFO_0_OR NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_OR NULL
+#define SHADPS4_SHOW_SPLASH_INFO_0_OR NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_OR NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_OR NULL
+#define OPTION_VAL_DEFAULT_OR NULL
+#define OPTION_VAL_320X180_OR NULL
+#define OPTION_VAL_480X270_OR NULL
+#define OPTION_VAL_640X360_OR NULL
+#define OPTION_VAL_800X450_OR NULL
+#define OPTION_VAL_960X540_OR NULL
+#define OPTION_VAL_1280X720_OR NULL
+#define OPTION_VAL_1920X1080_OR NULL
+#define OPTION_VAL_2560X1440_OR NULL
+#define OPTION_VAL_3840X2160_OR NULL
+#define SHADPS4_FSR_LABEL_OR NULL
+#define SHADPS4_FSR_INFO_0_OR NULL
+#define SHADPS4_RCAS_LABEL_OR NULL
+#define SHADPS4_RCAS_INFO_0_OR NULL
+#define SHADPS4_RCAS_ATTENUATION_LABEL_OR NULL
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_OR NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_OR NULL
+#define OPTION_VAL_125_OR NULL
+#define OPTION_VAL_250_OR NULL
+#define OPTION_VAL_375_OR NULL
+#define OPTION_VAL_500_OR NULL
+#define OPTION_VAL_750_OR NULL
+#define OPTION_VAL_1000_OR NULL
+#define OPTION_VAL_1500_OR NULL
+#define OPTION_VAL_2000_OR NULL
+#define OPTION_VAL_3000_OR NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_OR NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_OR NULL
+#define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_OR NULL
+#define OPTION_VAL_60_OR NULL
+#define OPTION_VAL_90_OR NULL
+#define OPTION_VAL_120_OR NULL
+#define OPTION_VAL_144_OR NULL
+#define OPTION_VAL_240_OR NULL
+#define SHADPS4_READBACKS_LABEL_OR NULL
+#define SHADPS4_READBACKS_INFO_0_OR NULL
+#define OPTION_VAL_RELAXED_OR NULL
+#define OPTION_VAL_PRECISE_OR NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_OR NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_OR NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_OR NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_OR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_OR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_OR NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_OR NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_OR NULL
+#define SHADPS4_GPU_FRAMES_LABEL_OR NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_OR NULL
+#define SHADPS4_SHADER_CACHE_LABEL_OR NULL
+#define SHADPS4_SHADER_CACHE_INFO_0_OR NULL
+#define SHADPS4_SHOW_FPS_LABEL_OR NULL
+#define SHADPS4_SHOW_FPS_INFO_0_OR NULL
+#define SHADPS4_VOLUME_LABEL_OR NULL
+#define SHADPS4_VOLUME_INFO_0_OR NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_OR NULL
+#define OPTION_VAL_10_SHADPS4_VOLUME_OR NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_OR NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_OR NULL
+#define OPTION_VAL_40_OR NULL
+#define OPTION_VAL_50_OR NULL
+#define OPTION_VAL_60_SHADPS4_VOLUME_OR NULL
+#define OPTION_VAL_70_OR NULL
+#define OPTION_VAL_80_OR NULL
+#define OPTION_VAL_90_SHADPS4_VOLUME_OR NULL
+#define OPTION_VAL_100_OR NULL
+#define OPTION_VAL_125_SHADPS4_VOLUME_OR NULL
+#define OPTION_VAL_150_OR NULL
+#define OPTION_VAL_200_OR NULL
+#define OPTION_VAL_300_OR NULL
+#define OPTION_VAL_400_OR NULL
+#define OPTION_VAL_500_SHADPS4_VOLUME_OR NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_OR NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_OR NULL
+#define SHADPS4_TROPHY_POSITION_LABEL_OR NULL
+#define SHADPS4_TROPHY_POSITION_INFO_0_OR NULL
+#define OPTION_VAL_LEFT_OR NULL
+#define OPTION_VAL_RIGHT_OR NULL
+#define OPTION_VAL_TOP_OR NULL
+#define OPTION_VAL_BOTTOM_OR NULL
+#define SHADPS4_TROPHY_DURATION_LABEL_OR NULL
+#define SHADPS4_TROPHY_DURATION_INFO_0_OR NULL
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_OR NULL
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_OR NULL
+#define SHADPS4_LOG_INFO_0_OR NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_OR NULL
+#define SHADPS4_LOG_SEPARATE_INFO_0_OR NULL
+#define SHADPS4_LOG_SYNC_LABEL_OR NULL
+#define SHADPS4_LOG_SYNC_INFO_0_OR NULL
+
+struct retro_core_option_v2_category option_cats_or[] = {
+    {
+        "system",
+        CATEGORY_SYSTEM_LABEL_OR,
+        CATEGORY_SYSTEM_INFO_0_OR
+    },
+    {
+        "video",
+        CATEGORY_VIDEO_LABEL_OR,
+        CATEGORY_VIDEO_INFO_0_OR
+    },
+    {
+        "audio",
+        CATEGORY_AUDIO_LABEL_OR,
+        CATEGORY_AUDIO_INFO_0_OR
+    },
+    {
+        "trophies",
+        CATEGORY_TROPHIES_LABEL_OR,
+        CATEGORY_TROPHIES_INFO_0_OR
+    },
+    {
+        "logging",
+        CATEGORY_LOGGING_LABEL_OR,
+        CATEGORY_LOGGING_INFO_0_OR
+    },
+    { NULL, NULL, NULL },
+};
+struct retro_core_option_v2_definition option_defs_or[] = {
+    {
+        "shadps4_neo_mode",
+        SHADPS4_NEO_MODE_LABEL_OR,
+        NULL,
+        SHADPS4_NEO_MODE_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_console_language",
+        SHADPS4_CONSOLE_LANGUAGE_LABEL_OR,
+        NULL,
+        SHADPS4_CONSOLE_LANGUAGE_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "1", OPTION_VAL_1_OR },
+            { "18", OPTION_VAL_18_OR },
+            { "21", OPTION_VAL_21_OR },
+            { "23", OPTION_VAL_23_OR },
+            { "14", OPTION_VAL_14_OR },
+            { "6", OPTION_VAL_6_OR },
+            { "12", OPTION_VAL_12_OR },
+            { "22", OPTION_VAL_22_OR },
+            { "2", OPTION_VAL_2_OR },
+            { "4", OPTION_VAL_4_OR },
+            { "25", OPTION_VAL_25_OR },
+            { "24", OPTION_VAL_24_OR },
+            { "29", OPTION_VAL_29_OR },
+            { "5", OPTION_VAL_5_OR },
+            { "0", OPTION_VAL_0_OR },
+            { "9", OPTION_VAL_9_OR },
+            { "15", OPTION_VAL_15_OR },
+            { "16", OPTION_VAL_16_OR },
+            { "17", OPTION_VAL_17_OR },
+            { "7", OPTION_VAL_7_OR },
+            { "26", OPTION_VAL_26_OR },
+            { "8", OPTION_VAL_8_OR },
+            { "11", OPTION_VAL_11_OR },
+            { "20", OPTION_VAL_20_OR },
+            { "3", OPTION_VAL_3_OR },
+            { "13", OPTION_VAL_13_OR },
+            { "27", OPTION_VAL_27_OR },
+            { "10", OPTION_VAL_10_OR },
+            { "19", OPTION_VAL_19_OR },
+            { "30", OPTION_VAL_30_OR },
+            { "28", OPTION_VAL_28_OR },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_dev_kit",
+        SHADPS4_DEV_KIT_LABEL_OR,
+        NULL,
+        SHADPS4_DEV_KIT_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_extra_memory",
+        SHADPS4_EXTRA_MEMORY_LABEL_OR,
+        NULL,
+        SHADPS4_EXTRA_MEMORY_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_OR },
+            { "512", OPTION_VAL_512_OR },
+            { "1024", OPTION_VAL_1024_OR },
+            { "2048", OPTION_VAL_2048_OR },
+            { "3072", OPTION_VAL_3072_OR },
+            { "4096", OPTION_VAL_4096_OR },
+            { "6144", OPTION_VAL_6144_OR },
+            { "8192", OPTION_VAL_8192_OR },
+            { NULL, NULL },
+        },
+        "0"
+    },
+    {
+        "shadps4_confirm_button",
+        SHADPS4_CONFIRM_BUTTON_LABEL_OR,
+        NULL,
+        SHADPS4_CONFIRM_BUTTON_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "cross",  OPTION_VAL_CROSS_OR },
+            { "circle", OPTION_VAL_CIRCLE_OR },
+            { NULL, NULL },
+        },
+        "cross"
+    },
+    {
+        "shadps4_network",
+        SHADPS4_NETWORK_LABEL_OR,
+        NULL,
+        SHADPS4_NETWORK_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_OR,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_OR },
+            { "install", OPTION_VAL_INSTALL_OR },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
+        "shadps4_controllers",
+        SHADPS4_CONTROLLERS_LABEL_OR,
+        NULL,
+        SHADPS4_CONTROLLERS_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "1", NULL },
+            { "2", NULL },
+            { "3", NULL },
+            { "4", NULL },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_show_splash",
+        SHADPS4_SHOW_SPLASH_LABEL_OR,
+        NULL,
+        SHADPS4_SHOW_SPLASH_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_OR,
+        NULL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "default",   OPTION_VAL_DEFAULT_OR },
+            { "320x180",   OPTION_VAL_320X180_OR },
+            { "480x270",   OPTION_VAL_480X270_OR },
+            { "640x360",   OPTION_VAL_640X360_OR },
+            { "800x450",   OPTION_VAL_800X450_OR },
+            { "960x540",   OPTION_VAL_960X540_OR },
+            { "1280x720",  OPTION_VAL_1280X720_OR },
+            { "1920x1080", OPTION_VAL_1920X1080_OR },
+            { "2560x1440", OPTION_VAL_2560X1440_OR },
+            { "3840x2160", OPTION_VAL_3840X2160_OR },
+            { NULL, NULL },
+        },
+        "default"
+    },
+    {
+        "shadps4_fsr",
+        SHADPS4_FSR_LABEL_OR,
+        NULL,
+        SHADPS4_FSR_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_rcas",
+        SHADPS4_RCAS_LABEL_OR,
+        NULL,
+        SHADPS4_RCAS_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "enabled",  NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_rcas_attenuation",
+        SHADPS4_RCAS_ATTENUATION_LABEL_OR,
+        NULL,
+        SHADPS4_RCAS_ATTENUATION_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_OR },
+            { "125", OPTION_VAL_125_OR },
+            { "250", OPTION_VAL_250_OR },
+            { "375", OPTION_VAL_375_OR },
+            { "500", OPTION_VAL_500_OR },
+            { "750", OPTION_VAL_750_OR },
+            { "1000", OPTION_VAL_1000_OR },
+            { "1500", OPTION_VAL_1500_OR },
+            { "2000", OPTION_VAL_2000_OR },
+            { "3000", OPTION_VAL_3000_OR },
+            { NULL, NULL },
+        },
+        "250"
+    },
+    {
+        "shadps4_vblank_frequency",
+        SHADPS4_VBLANK_FREQUENCY_LABEL_OR,
+        NULL,
+        SHADPS4_VBLANK_FREQUENCY_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "30",  OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_OR },
+            { "60",  OPTION_VAL_60_OR },
+            { "90",  OPTION_VAL_90_OR },
+            { "120", OPTION_VAL_120_OR },
+            { "144", OPTION_VAL_144_OR },
+            { "240", OPTION_VAL_240_OR },
+            { NULL, NULL },
+        },
+        "60"
+    },
+    {
+        "shadps4_readbacks",
+        SHADPS4_READBACKS_LABEL_OR,
+        NULL,
+        SHADPS4_READBACKS_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "relaxed",  OPTION_VAL_RELAXED_OR },
+            { "precise",  OPTION_VAL_PRECISE_OR },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_direct_memory_access",
+        SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_OR,
+        NULL,
+        SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_readback_linear_images",
+        SHADPS4_READBACK_LINEAR_IMAGES_LABEL_OR,
+        NULL,
+        SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_OR,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_OR,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_OR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_OR,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_shader_cache",
+        SHADPS4_SHADER_CACHE_LABEL_OR,
+        NULL,
+        SHADPS4_SHADER_CACHE_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_show_fps",
+        SHADPS4_SHOW_FPS_LABEL_OR,
+        NULL,
+        SHADPS4_SHOW_FPS_INFO_0_OR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_volume",
+        SHADPS4_VOLUME_LABEL_OR,
+        NULL,
+        SHADPS4_VOLUME_INFO_0_OR,
+        NULL,
+        "audio",
+        {
+            { "0",   OPTION_VAL_0_SHADPS4_VOLUME_OR },
+            { "10",  OPTION_VAL_10_SHADPS4_VOLUME_OR },
+            { "20",  OPTION_VAL_20_SHADPS4_VOLUME_OR },
+            { "30",  OPTION_VAL_30_SHADPS4_VOLUME_OR },
+            { "40",  OPTION_VAL_40_OR },
+            { "50",  OPTION_VAL_50_OR },
+            { "60",  OPTION_VAL_60_SHADPS4_VOLUME_OR },
+            { "70",  OPTION_VAL_70_OR },
+            { "80",  OPTION_VAL_80_OR },
+            { "90",  OPTION_VAL_90_SHADPS4_VOLUME_OR },
+            { "100", OPTION_VAL_100_OR },
+            { "125", OPTION_VAL_125_SHADPS4_VOLUME_OR },
+            { "150", OPTION_VAL_150_OR },
+            { "200", OPTION_VAL_200_OR },
+            { "300", OPTION_VAL_300_OR },
+            { "400", OPTION_VAL_400_OR },
+            { "500", OPTION_VAL_500_SHADPS4_VOLUME_OR },
+            { NULL, NULL },
+        },
+        "100"
+    },
+    {
+        "shadps4_trophy_notifications",
+        SHADPS4_TROPHY_NOTIFICATIONS_LABEL_OR,
+        NULL,
+        SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_OR,
+        NULL,
+        "trophies",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_trophy_position",
+        SHADPS4_TROPHY_POSITION_LABEL_OR,
+        NULL,
+        SHADPS4_TROPHY_POSITION_INFO_0_OR,
+        NULL,
+        "trophies",
+        {
+            { "left", OPTION_VAL_LEFT_OR },
+            { "right", OPTION_VAL_RIGHT_OR },
+            { "top", OPTION_VAL_TOP_OR },
+            { "bottom", OPTION_VAL_BOTTOM_OR },
+            { NULL, NULL },
+        },
+        "right"
+    },
+    {
+        "shadps4_trophy_duration",
+        SHADPS4_TROPHY_DURATION_LABEL_OR,
+        NULL,
+        SHADPS4_TROPHY_DURATION_INFO_0_OR,
+        NULL,
+        "trophies",
+        {
+            { "1", OPTION_VAL_1_SHADPS4_TROPHY_DURATION_OR },
+            { "2", OPTION_VAL_2_SHADPS4_TROPHY_DURATION_OR },
+            { "3", OPTION_VAL_3_SHADPS4_TROPHY_DURATION_OR },
+            { "4", OPTION_VAL_4_SHADPS4_TROPHY_DURATION_OR },
+            { "5", OPTION_VAL_5_SHADPS4_TROPHY_DURATION_OR },
+            { "6", OPTION_VAL_6_SHADPS4_TROPHY_DURATION_OR },
+            { "7", OPTION_VAL_7_SHADPS4_TROPHY_DURATION_OR },
+            { "8", OPTION_VAL_8_SHADPS4_TROPHY_DURATION_OR },
+            { "9", OPTION_VAL_9_SHADPS4_TROPHY_DURATION_OR },
+            { "10", OPTION_VAL_10_SHADPS4_TROPHY_DURATION_OR },
+            { NULL, NULL },
+        },
+        "6"
+    },
+    {
+        "shadps4_log",
+        CATEGORY_LOGGING_LABEL_OR,
+        NULL,
+        SHADPS4_LOG_INFO_0_OR,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_log_separate",
+        SHADPS4_LOG_SEPARATE_LABEL_OR,
+        NULL,
+        SHADPS4_LOG_SEPARATE_INFO_0_OR,
+        NULL,
+        "logging",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_log_sync",
+        SHADPS4_LOG_SYNC_LABEL_OR,
+        NULL,
+        SHADPS4_LOG_SYNC_INFO_0_OR,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    { NULL, NULL, NULL, NULL, NULL, NULL, { { NULL, NULL } }, NULL },
+};
+struct retro_core_options_v2 options_or = {
+   option_cats_or,
+   option_defs_or
+};
+
 /* RETRO_LANGUAGE_PL */
 
 #define CATEGORY_SYSTEM_LABEL_PL NULL
 #define CATEGORY_SYSTEM_INFO_0_PL NULL
-#define CATEGORY_VIDEO_LABEL_PL NULL
+#define CATEGORY_VIDEO_LABEL_PL "Wideo"
 #define CATEGORY_VIDEO_INFO_0_PL NULL
-#define CATEGORY_AUDIO_LABEL_PL NULL
+#define CATEGORY_AUDIO_LABEL_PL "Dźwięk"
 #define CATEGORY_AUDIO_INFO_0_PL NULL
 #define CATEGORY_TROPHIES_LABEL_PL NULL
 #define CATEGORY_TROPHIES_INFO_0_PL NULL
-#define CATEGORY_LOGGING_LABEL_PL NULL
+#define CATEGORY_LOGGING_LABEL_PL "Logowanie"
 #define CATEGORY_LOGGING_INFO_0_PL NULL
 #define SHADPS4_NEO_MODE_LABEL_PL NULL
 #define SHADPS4_NEO_MODE_INFO_0_PL NULL
@@ -15537,12 +21302,12 @@ struct retro_core_options_v2 options_no = {
 #define OPTION_VAL_12_PL NULL
 #define OPTION_VAL_22_PL NULL
 #define OPTION_VAL_2_PL NULL
-#define OPTION_VAL_4_PL NULL
+#define OPTION_VAL_4_PL "niemiecki"
 #define OPTION_VAL_25_PL NULL
 #define OPTION_VAL_24_PL NULL
 #define OPTION_VAL_29_PL NULL
-#define OPTION_VAL_5_PL NULL
-#define OPTION_VAL_0_PL NULL
+#define OPTION_VAL_5_PL "włoski"
+#define OPTION_VAL_0_PL "japoński"
 #define OPTION_VAL_9_PL NULL
 #define OPTION_VAL_15_PL NULL
 #define OPTION_VAL_16_PL NULL
@@ -15563,7 +21328,7 @@ struct retro_core_options_v2 options_no = {
 #define SHADPS4_DEV_KIT_INFO_0_PL NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_PL NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_PL NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_PL NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_PL "Brak"
 #define OPTION_VAL_512_PL NULL
 #define OPTION_VAL_1024_PL NULL
 #define OPTION_VAL_2048_PL NULL
@@ -15573,16 +21338,26 @@ struct retro_core_options_v2 options_no = {
 #define OPTION_VAL_8192_PL NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_PL NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_PL NULL
-#define OPTION_VAL_CROSS_PL NULL
+#define OPTION_VAL_CROSS_PL "Krzyżyk"
 #define OPTION_VAL_CIRCLE_PL NULL
 #define SHADPS4_NETWORK_LABEL_PL NULL
 #define SHADPS4_NETWORK_INFO_0_PL NULL
+#define SHADPS4_PKG_CONTENT_LABEL_PL NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_PL NULL
+#define OPTION_VAL_RUN_PL NULL
+#define OPTION_VAL_INSTALL_PL NULL
 #define SHADPS4_CONTROLLERS_LABEL_PL NULL
 #define SHADPS4_CONTROLLERS_INFO_0_PL NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_PL NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_PL NULL
-#define SHADPS4_RESOLUTION_LABEL_PL NULL
-#define SHADPS4_RESOLUTION_INFO_0_PL NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_PL "Rozdzielczość"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_PL NULL
+#define OPTION_VAL_DEFAULT_PL NULL
+#define OPTION_VAL_320X180_PL NULL
+#define OPTION_VAL_480X270_PL NULL
+#define OPTION_VAL_640X360_PL NULL
+#define OPTION_VAL_800X450_PL NULL
+#define OPTION_VAL_960X540_PL NULL
 #define OPTION_VAL_1280X720_PL NULL
 #define OPTION_VAL_1920X1080_PL NULL
 #define OPTION_VAL_2560X1440_PL NULL
@@ -15619,21 +21394,27 @@ struct retro_core_options_v2 options_no = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_PL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_PL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_PL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_PL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_PL NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_PL NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_PL NULL
+#define SHADPS4_GPU_FRAMES_LABEL_PL NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_PL NULL
 #define SHADPS4_SHADER_CACHE_LABEL_PL NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_PL NULL
 #define SHADPS4_SHOW_FPS_LABEL_PL NULL
 #define SHADPS4_SHOW_FPS_INFO_0_PL NULL
-#define SHADPS4_VOLUME_LABEL_PL NULL
+#define SHADPS4_VOLUME_LABEL_PL "Głośność"
 #define SHADPS4_VOLUME_INFO_0_PL NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_PL NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_PL NULL
 #define OPTION_VAL_20_SHADPS4_VOLUME_PL NULL
-#define OPTION_VAL_30_SHADPS4_VOLUME_PL NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_PL "30 %"
 #define OPTION_VAL_40_PL NULL
-#define OPTION_VAL_50_PL NULL
-#define OPTION_VAL_60_SHADPS4_VOLUME_PL NULL
+#define OPTION_VAL_50_PL "50 %"
+#define OPTION_VAL_60_SHADPS4_VOLUME_PL "60 %"
 #define OPTION_VAL_70_PL NULL
-#define OPTION_VAL_80_PL NULL
+#define OPTION_VAL_80_PL "80 %"
 #define OPTION_VAL_90_SHADPS4_VOLUME_PL NULL
 #define OPTION_VAL_100_PL NULL
 #define OPTION_VAL_125_SHADPS4_VOLUME_PL NULL
@@ -15646,10 +21427,10 @@ struct retro_core_options_v2 options_no = {
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_PL NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_PL NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_PL NULL
-#define OPTION_VAL_LEFT_PL NULL
-#define OPTION_VAL_RIGHT_PL NULL
-#define OPTION_VAL_TOP_PL NULL
-#define OPTION_VAL_BOTTOM_PL NULL
+#define OPTION_VAL_LEFT_PL "Lewo"
+#define OPTION_VAL_RIGHT_PL "Prawo"
+#define OPTION_VAL_TOP_PL "Góra"
+#define OPTION_VAL_BOTTOM_PL "Spód"
 #define SHADPS4_TROPHY_DURATION_LABEL_PL NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_PL NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_PL NULL
@@ -15817,6 +21598,20 @@ struct retro_core_option_v2_definition option_defs_pl[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_PL,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_PL,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_PL },
+            { "install", OPTION_VAL_INSTALL_PL },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_PL,
         NULL,
@@ -15847,20 +21642,26 @@ struct retro_core_option_v2_definition option_defs_pl[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_PL,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_PL,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_PL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_PL,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_PL },
+            { "320x180",   OPTION_VAL_320X180_PL },
+            { "480x270",   OPTION_VAL_480X270_PL },
+            { "640x360",   OPTION_VAL_640X360_PL },
+            { "800x450",   OPTION_VAL_800X450_PL },
+            { "960x540",   OPTION_VAL_960X540_PL },
             { "1280x720",  OPTION_VAL_1280X720_PL },
             { "1920x1080", OPTION_VAL_1920X1080_PL },
             { "2560x1440", OPTION_VAL_2560X1440_PL },
             { "3840x2160", OPTION_VAL_3840X2160_PL },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -15964,6 +21765,59 @@ struct retro_core_option_v2_definition option_defs_pl[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_PL,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_PL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_PL,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_PL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_PL,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_PL,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_PL,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_PL,
         NULL,
         "video",
         {
@@ -16133,56 +21987,56 @@ struct retro_core_options_v2 options_pl = {
 
 /* RETRO_LANGUAGE_PT_BR */
 
-#define CATEGORY_SYSTEM_LABEL_PT_BR NULL
-#define CATEGORY_SYSTEM_INFO_0_PT_BR NULL
-#define CATEGORY_VIDEO_LABEL_PT_BR NULL
-#define CATEGORY_VIDEO_INFO_0_PT_BR NULL
-#define CATEGORY_AUDIO_LABEL_PT_BR NULL
-#define CATEGORY_AUDIO_INFO_0_PT_BR NULL
-#define CATEGORY_TROPHIES_LABEL_PT_BR NULL
-#define CATEGORY_TROPHIES_INFO_0_PT_BR NULL
-#define CATEGORY_LOGGING_LABEL_PT_BR NULL
-#define CATEGORY_LOGGING_INFO_0_PT_BR NULL
-#define SHADPS4_NEO_MODE_LABEL_PT_BR NULL
-#define SHADPS4_NEO_MODE_INFO_0_PT_BR NULL
-#define SHADPS4_CONSOLE_LANGUAGE_LABEL_PT_BR NULL
-#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_PT_BR NULL
-#define OPTION_VAL_1_PT_BR NULL
-#define OPTION_VAL_18_PT_BR NULL
-#define OPTION_VAL_21_PT_BR NULL
-#define OPTION_VAL_23_PT_BR NULL
-#define OPTION_VAL_14_PT_BR NULL
-#define OPTION_VAL_6_PT_BR NULL
-#define OPTION_VAL_12_PT_BR NULL
-#define OPTION_VAL_22_PT_BR NULL
-#define OPTION_VAL_2_PT_BR NULL
-#define OPTION_VAL_4_PT_BR NULL
-#define OPTION_VAL_25_PT_BR NULL
-#define OPTION_VAL_24_PT_BR NULL
-#define OPTION_VAL_29_PT_BR NULL
-#define OPTION_VAL_5_PT_BR NULL
-#define OPTION_VAL_0_PT_BR NULL
-#define OPTION_VAL_9_PT_BR NULL
-#define OPTION_VAL_15_PT_BR NULL
-#define OPTION_VAL_16_PT_BR NULL
-#define OPTION_VAL_17_PT_BR NULL
-#define OPTION_VAL_7_PT_BR NULL
-#define OPTION_VAL_26_PT_BR NULL
-#define OPTION_VAL_8_PT_BR NULL
-#define OPTION_VAL_11_PT_BR NULL
-#define OPTION_VAL_20_PT_BR NULL
-#define OPTION_VAL_3_PT_BR NULL
-#define OPTION_VAL_13_PT_BR NULL
-#define OPTION_VAL_27_PT_BR NULL
-#define OPTION_VAL_10_PT_BR NULL
-#define OPTION_VAL_19_PT_BR NULL
-#define OPTION_VAL_30_PT_BR NULL
-#define OPTION_VAL_28_PT_BR NULL
+#define CATEGORY_SYSTEM_LABEL_PT_BR "Sistema"
+#define CATEGORY_SYSTEM_INFO_0_PT_BR "Configurações de console emulado."
+#define CATEGORY_VIDEO_LABEL_PT_BR "Vídeo"
+#define CATEGORY_VIDEO_INFO_0_PT_BR "Configurações de imagem: tamanho, escala e tempo de quadro."
+#define CATEGORY_AUDIO_LABEL_PT_BR "Áudio"
+#define CATEGORY_AUDIO_INFO_0_PT_BR "Configurações de áudio."
+#define CATEGORY_TROPHIES_LABEL_PT_BR "Troféus"
+#define CATEGORY_TROPHIES_INFO_0_PT_BR "Configurações das notificações de troféus."
+#define CATEGORY_LOGGING_LABEL_PT_BR "Registro de eventos"
+#define CATEGORY_LOGGING_INFO_0_PT_BR "Configurações de registro do emulador."
+#define SHADPS4_NEO_MODE_LABEL_PT_BR "Modo PS4 Pro"
+#define SHADPS4_NEO_MODE_INFO_0_PT_BR "Executa o jogo como em um PS4 Pro. Os jogos com suporte ao Pro podem renderizar em uma resolução ou taxa de quadros mais alta; alguns jogos podem ficar menos estáveis."
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_PT_BR "Idioma do console"
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_PT_BR "O idioma que o console informa ao jogo. Alguns jogos usam o idioma para alterar seus textos e vozes."
+#define OPTION_VAL_1_PT_BR "Inglês (Estados Unidos)"
+#define OPTION_VAL_18_PT_BR "Inglês (Reino Unido)"
+#define OPTION_VAL_21_PT_BR "Árabe"
+#define OPTION_VAL_23_PT_BR "Tcheco"
+#define OPTION_VAL_14_PT_BR "Dinamarquês"
+#define OPTION_VAL_6_PT_BR "Holandês"
+#define OPTION_VAL_12_PT_BR "Finlandês"
+#define OPTION_VAL_22_PT_BR "Francês (Canadá)"
+#define OPTION_VAL_2_PT_BR "Francês (França)"
+#define OPTION_VAL_4_PT_BR "Alemão"
+#define OPTION_VAL_25_PT_BR "Grego"
+#define OPTION_VAL_24_PT_BR "Húngaro"
+#define OPTION_VAL_29_PT_BR "Indonésio"
+#define OPTION_VAL_5_PT_BR "Italiano"
+#define OPTION_VAL_0_PT_BR "Japonês"
+#define OPTION_VAL_9_PT_BR "Coreano"
+#define OPTION_VAL_15_PT_BR "Norueguês (Bokmål)"
+#define OPTION_VAL_16_PT_BR "Polonês"
+#define OPTION_VAL_17_PT_BR "Português (Brasil)"
+#define OPTION_VAL_7_PT_BR "Português (Portugal)"
+#define OPTION_VAL_26_PT_BR "Romeno"
+#define OPTION_VAL_8_PT_BR "Russo"
+#define OPTION_VAL_11_PT_BR "Chinês simplificado"
+#define OPTION_VAL_20_PT_BR "Espanhol (América Latina)"
+#define OPTION_VAL_3_PT_BR "Espanhol (Espanha)"
+#define OPTION_VAL_13_PT_BR "Sueco"
+#define OPTION_VAL_27_PT_BR "Tailandês"
+#define OPTION_VAL_10_PT_BR "Chinês tradicional"
+#define OPTION_VAL_19_PT_BR "Turco"
+#define OPTION_VAL_30_PT_BR "Ucraniano"
+#define OPTION_VAL_28_PT_BR "Vietnamita"
 #define SHADPS4_DEV_KIT_LABEL_PT_BR NULL
 #define SHADPS4_DEV_KIT_INFO_0_PT_BR NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_PT_BR NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_PT_BR NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_PT_BR NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_PT_BR "Nenhum"
 #define OPTION_VAL_512_PT_BR NULL
 #define OPTION_VAL_1024_PT_BR NULL
 #define OPTION_VAL_2048_PT_BR NULL
@@ -16192,16 +22046,26 @@ struct retro_core_options_v2 options_pl = {
 #define OPTION_VAL_8192_PT_BR NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_PT_BR NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_PT_BR NULL
-#define OPTION_VAL_CROSS_PT_BR NULL
+#define OPTION_VAL_CROSS_PT_BR "Mira de cruz"
 #define OPTION_VAL_CIRCLE_PT_BR NULL
 #define SHADPS4_NETWORK_LABEL_PT_BR NULL
 #define SHADPS4_NETWORK_INFO_0_PT_BR NULL
-#define SHADPS4_CONTROLLERS_LABEL_PT_BR NULL
+#define SHADPS4_PKG_CONTENT_LABEL_PT_BR NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_PT_BR NULL
+#define OPTION_VAL_RUN_PT_BR NULL
+#define OPTION_VAL_INSTALL_PT_BR NULL
+#define SHADPS4_CONTROLLERS_LABEL_PT_BR "Controles"
 #define SHADPS4_CONTROLLERS_INFO_0_PT_BR NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_PT_BR NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_PT_BR NULL
-#define SHADPS4_RESOLUTION_LABEL_PT_BR NULL
-#define SHADPS4_RESOLUTION_INFO_0_PT_BR NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_PT_BR "Resolução"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_PT_BR NULL
+#define OPTION_VAL_DEFAULT_PT_BR NULL
+#define OPTION_VAL_320X180_PT_BR NULL
+#define OPTION_VAL_480X270_PT_BR NULL
+#define OPTION_VAL_640X360_PT_BR NULL
+#define OPTION_VAL_800X450_PT_BR NULL
+#define OPTION_VAL_960X540_PT_BR NULL
 #define OPTION_VAL_1280X720_PT_BR NULL
 #define OPTION_VAL_1920X1080_PT_BR NULL
 #define OPTION_VAL_2560X1440_PT_BR NULL
@@ -16213,12 +22077,12 @@ struct retro_core_options_v2 options_pl = {
 #define SHADPS4_RCAS_ATTENUATION_LABEL_PT_BR NULL
 #define SHADPS4_RCAS_ATTENUATION_INFO_0_PT_BR NULL
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_PT_BR NULL
-#define OPTION_VAL_125_PT_BR NULL
-#define OPTION_VAL_250_PT_BR NULL
-#define OPTION_VAL_375_PT_BR NULL
-#define OPTION_VAL_500_PT_BR NULL
-#define OPTION_VAL_750_PT_BR NULL
-#define OPTION_VAL_1000_PT_BR NULL
+#define OPTION_VAL_125_PT_BR "0,125"
+#define OPTION_VAL_250_PT_BR "0,250"
+#define OPTION_VAL_375_PT_BR "0,375"
+#define OPTION_VAL_500_PT_BR "0,500"
+#define OPTION_VAL_750_PT_BR "0,750"
+#define OPTION_VAL_1000_PT_BR "1,000"
 #define OPTION_VAL_1500_PT_BR NULL
 #define OPTION_VAL_2000_PT_BR NULL
 #define OPTION_VAL_3000_PT_BR NULL
@@ -16238,6 +22102,12 @@ struct retro_core_options_v2 options_pl = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_PT_BR NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_PT_BR NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_PT_BR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_PT_BR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_PT_BR NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_PT_BR NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_PT_BR NULL
+#define SHADPS4_GPU_FRAMES_LABEL_PT_BR NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_PT_BR NULL
 #define SHADPS4_SHADER_CACHE_LABEL_PT_BR NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_PT_BR NULL
 #define SHADPS4_SHOW_FPS_LABEL_PT_BR NULL
@@ -16267,8 +22137,8 @@ struct retro_core_options_v2 options_pl = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_PT_BR NULL
 #define OPTION_VAL_LEFT_PT_BR NULL
 #define OPTION_VAL_RIGHT_PT_BR NULL
-#define OPTION_VAL_TOP_PT_BR NULL
-#define OPTION_VAL_BOTTOM_PT_BR NULL
+#define OPTION_VAL_TOP_PT_BR "Topo"
+#define OPTION_VAL_BOTTOM_PT_BR "Ponta-cabeça"
 #define SHADPS4_TROPHY_DURATION_LABEL_PT_BR NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_PT_BR NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_PT_BR NULL
@@ -16436,6 +22306,20 @@ struct retro_core_option_v2_definition option_defs_pt_br[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_PT_BR,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_PT_BR,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_PT_BR },
+            { "install", OPTION_VAL_INSTALL_PT_BR },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_PT_BR,
         NULL,
@@ -16466,20 +22350,26 @@ struct retro_core_option_v2_definition option_defs_pt_br[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_PT_BR,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_PT_BR,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_PT_BR,
+        SHADPS4_GAME_RESOLUTION_INFO_0_PT_BR,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_PT_BR },
+            { "320x180",   OPTION_VAL_320X180_PT_BR },
+            { "480x270",   OPTION_VAL_480X270_PT_BR },
+            { "640x360",   OPTION_VAL_640X360_PT_BR },
+            { "800x450",   OPTION_VAL_800X450_PT_BR },
+            { "960x540",   OPTION_VAL_960X540_PT_BR },
             { "1280x720",  OPTION_VAL_1280X720_PT_BR },
             { "1920x1080", OPTION_VAL_1920X1080_PT_BR },
             { "2560x1440", OPTION_VAL_2560X1440_PT_BR },
             { "3840x2160", OPTION_VAL_3840X2160_PT_BR },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -16583,6 +22473,59 @@ struct retro_core_option_v2_definition option_defs_pt_br[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_PT_BR,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_PT_BR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_PT_BR,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_PT_BR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_PT_BR,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_PT_BR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_PT_BR,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_PT_BR,
         NULL,
         "video",
         {
@@ -16754,13 +22697,13 @@ struct retro_core_options_v2 options_pt_br = {
 
 #define CATEGORY_SYSTEM_LABEL_PT_PT NULL
 #define CATEGORY_SYSTEM_INFO_0_PT_PT NULL
-#define CATEGORY_VIDEO_LABEL_PT_PT NULL
+#define CATEGORY_VIDEO_LABEL_PT_PT "Vídeo"
 #define CATEGORY_VIDEO_INFO_0_PT_PT NULL
-#define CATEGORY_AUDIO_LABEL_PT_PT NULL
+#define CATEGORY_AUDIO_LABEL_PT_PT "Áudio"
 #define CATEGORY_AUDIO_INFO_0_PT_PT NULL
 #define CATEGORY_TROPHIES_LABEL_PT_PT NULL
 #define CATEGORY_TROPHIES_INFO_0_PT_PT NULL
-#define CATEGORY_LOGGING_LABEL_PT_PT NULL
+#define CATEGORY_LOGGING_LABEL_PT_PT "Registo"
 #define CATEGORY_LOGGING_INFO_0_PT_PT NULL
 #define SHADPS4_NEO_MODE_LABEL_PT_PT NULL
 #define SHADPS4_NEO_MODE_INFO_0_PT_PT NULL
@@ -16775,12 +22718,12 @@ struct retro_core_options_v2 options_pt_br = {
 #define OPTION_VAL_12_PT_PT NULL
 #define OPTION_VAL_22_PT_PT NULL
 #define OPTION_VAL_2_PT_PT NULL
-#define OPTION_VAL_4_PT_PT NULL
+#define OPTION_VAL_4_PT_PT "Alemão"
 #define OPTION_VAL_25_PT_PT NULL
 #define OPTION_VAL_24_PT_PT NULL
 #define OPTION_VAL_29_PT_PT NULL
-#define OPTION_VAL_5_PT_PT NULL
-#define OPTION_VAL_0_PT_PT NULL
+#define OPTION_VAL_5_PT_PT "Italiano"
+#define OPTION_VAL_0_PT_PT "Japonês"
 #define OPTION_VAL_9_PT_PT NULL
 #define OPTION_VAL_15_PT_PT NULL
 #define OPTION_VAL_16_PT_PT NULL
@@ -16801,7 +22744,7 @@ struct retro_core_options_v2 options_pt_br = {
 #define SHADPS4_DEV_KIT_INFO_0_PT_PT NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_PT_PT NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_PT_PT NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_PT_PT NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_PT_PT "Não partilhar"
 #define OPTION_VAL_512_PT_PT NULL
 #define OPTION_VAL_1024_PT_PT NULL
 #define OPTION_VAL_2048_PT_PT NULL
@@ -16815,12 +22758,22 @@ struct retro_core_options_v2 options_pt_br = {
 #define OPTION_VAL_CIRCLE_PT_PT NULL
 #define SHADPS4_NETWORK_LABEL_PT_PT NULL
 #define SHADPS4_NETWORK_INFO_0_PT_PT NULL
+#define SHADPS4_PKG_CONTENT_LABEL_PT_PT NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_PT_PT NULL
+#define OPTION_VAL_RUN_PT_PT NULL
+#define OPTION_VAL_INSTALL_PT_PT NULL
 #define SHADPS4_CONTROLLERS_LABEL_PT_PT NULL
 #define SHADPS4_CONTROLLERS_INFO_0_PT_PT NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_PT_PT NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_PT_PT NULL
-#define SHADPS4_RESOLUTION_LABEL_PT_PT NULL
-#define SHADPS4_RESOLUTION_INFO_0_PT_PT NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_PT_PT NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_PT_PT NULL
+#define OPTION_VAL_DEFAULT_PT_PT NULL
+#define OPTION_VAL_320X180_PT_PT NULL
+#define OPTION_VAL_480X270_PT_PT NULL
+#define OPTION_VAL_640X360_PT_PT NULL
+#define OPTION_VAL_800X450_PT_PT NULL
+#define OPTION_VAL_960X540_PT_PT NULL
 #define OPTION_VAL_1280X720_PT_PT NULL
 #define OPTION_VAL_1920X1080_PT_PT NULL
 #define OPTION_VAL_2560X1440_PT_PT NULL
@@ -16857,6 +22810,12 @@ struct retro_core_options_v2 options_pt_br = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_PT_PT NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_PT_PT NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_PT_PT NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_PT_PT NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_PT_PT NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_PT_PT NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_PT_PT NULL
+#define SHADPS4_GPU_FRAMES_LABEL_PT_PT NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_PT_PT NULL
 #define SHADPS4_SHADER_CACHE_LABEL_PT_PT NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_PT_PT NULL
 #define SHADPS4_SHOW_FPS_LABEL_PT_PT NULL
@@ -17055,6 +23014,20 @@ struct retro_core_option_v2_definition option_defs_pt_pt[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_PT_PT,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_PT_PT,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_PT_PT },
+            { "install", OPTION_VAL_INSTALL_PT_PT },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_PT_PT,
         NULL,
@@ -17085,20 +23058,26 @@ struct retro_core_option_v2_definition option_defs_pt_pt[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_PT_PT,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_PT_PT,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_PT_PT,
+        SHADPS4_GAME_RESOLUTION_INFO_0_PT_PT,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_PT_PT },
+            { "320x180",   OPTION_VAL_320X180_PT_PT },
+            { "480x270",   OPTION_VAL_480X270_PT_PT },
+            { "640x360",   OPTION_VAL_640X360_PT_PT },
+            { "800x450",   OPTION_VAL_800X450_PT_PT },
+            { "960x540",   OPTION_VAL_960X540_PT_PT },
             { "1280x720",  OPTION_VAL_1280X720_PT_PT },
             { "1920x1080", OPTION_VAL_1920X1080_PT_PT },
             { "2560x1440", OPTION_VAL_2560X1440_PT_PT },
             { "3840x2160", OPTION_VAL_3840X2160_PT_PT },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -17202,6 +23181,59 @@ struct retro_core_option_v2_definition option_defs_pt_pt[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_PT_PT,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_PT_PT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_PT_PT,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_PT_PT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_PT_PT,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_PT_PT,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_PT_PT,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_PT_PT,
         NULL,
         "video",
         {
@@ -17371,15 +23403,15 @@ struct retro_core_options_v2 options_pt_pt = {
 
 /* RETRO_LANGUAGE_RU */
 
-#define CATEGORY_SYSTEM_LABEL_RU NULL
+#define CATEGORY_SYSTEM_LABEL_RU "Система"
 #define CATEGORY_SYSTEM_INFO_0_RU NULL
-#define CATEGORY_VIDEO_LABEL_RU NULL
+#define CATEGORY_VIDEO_LABEL_RU "Видео"
 #define CATEGORY_VIDEO_INFO_0_RU NULL
-#define CATEGORY_AUDIO_LABEL_RU NULL
+#define CATEGORY_AUDIO_LABEL_RU "Аудио"
 #define CATEGORY_AUDIO_INFO_0_RU NULL
 #define CATEGORY_TROPHIES_LABEL_RU NULL
 #define CATEGORY_TROPHIES_INFO_0_RU NULL
-#define CATEGORY_LOGGING_LABEL_RU NULL
+#define CATEGORY_LOGGING_LABEL_RU "Логирование"
 #define CATEGORY_LOGGING_INFO_0_RU NULL
 #define SHADPS4_NEO_MODE_LABEL_RU NULL
 #define SHADPS4_NEO_MODE_INFO_0_RU NULL
@@ -17394,12 +23426,12 @@ struct retro_core_options_v2 options_pt_pt = {
 #define OPTION_VAL_12_RU NULL
 #define OPTION_VAL_22_RU NULL
 #define OPTION_VAL_2_RU NULL
-#define OPTION_VAL_4_RU NULL
+#define OPTION_VAL_4_RU "Немецкий"
 #define OPTION_VAL_25_RU NULL
 #define OPTION_VAL_24_RU NULL
 #define OPTION_VAL_29_RU NULL
-#define OPTION_VAL_5_RU NULL
-#define OPTION_VAL_0_RU NULL
+#define OPTION_VAL_5_RU "Итальянский"
+#define OPTION_VAL_0_RU "Японский"
 #define OPTION_VAL_9_RU NULL
 #define OPTION_VAL_15_RU NULL
 #define OPTION_VAL_16_RU NULL
@@ -17420,26 +23452,36 @@ struct retro_core_options_v2 options_pt_pt = {
 #define SHADPS4_DEV_KIT_INFO_0_RU NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_RU NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_RU NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_RU NULL
-#define OPTION_VAL_512_RU NULL
-#define OPTION_VAL_1024_RU NULL
-#define OPTION_VAL_2048_RU NULL
-#define OPTION_VAL_3072_RU NULL
-#define OPTION_VAL_4096_RU NULL
-#define OPTION_VAL_6144_RU NULL
-#define OPTION_VAL_8192_RU NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_RU "Нет"
+#define OPTION_VAL_512_RU "512 МБ"
+#define OPTION_VAL_1024_RU "1 ГБ"
+#define OPTION_VAL_2048_RU "2 ГБ"
+#define OPTION_VAL_3072_RU "3 ГБ"
+#define OPTION_VAL_4096_RU "4 ГБ"
+#define OPTION_VAL_6144_RU "6 ГБ"
+#define OPTION_VAL_8192_RU "8 ГБ"
 #define SHADPS4_CONFIRM_BUTTON_LABEL_RU NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_RU NULL
-#define OPTION_VAL_CROSS_RU NULL
+#define OPTION_VAL_CROSS_RU "Перекрестье"
 #define OPTION_VAL_CIRCLE_RU NULL
 #define SHADPS4_NETWORK_LABEL_RU NULL
 #define SHADPS4_NETWORK_INFO_0_RU NULL
+#define SHADPS4_PKG_CONTENT_LABEL_RU NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_RU NULL
+#define OPTION_VAL_RUN_RU NULL
+#define OPTION_VAL_INSTALL_RU NULL
 #define SHADPS4_CONTROLLERS_LABEL_RU NULL
 #define SHADPS4_CONTROLLERS_INFO_0_RU NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_RU NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_RU NULL
-#define SHADPS4_RESOLUTION_LABEL_RU NULL
-#define SHADPS4_RESOLUTION_INFO_0_RU NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_RU "Разрешение"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_RU NULL
+#define OPTION_VAL_DEFAULT_RU NULL
+#define OPTION_VAL_320X180_RU NULL
+#define OPTION_VAL_480X270_RU NULL
+#define OPTION_VAL_640X360_RU NULL
+#define OPTION_VAL_800X450_RU NULL
+#define OPTION_VAL_960X540_RU NULL
 #define OPTION_VAL_1280X720_RU NULL
 #define OPTION_VAL_1920X1080_RU NULL
 #define OPTION_VAL_2560X1440_RU NULL
@@ -17463,7 +23505,7 @@ struct retro_core_options_v2 options_pt_pt = {
 #define SHADPS4_VBLANK_FREQUENCY_LABEL_RU NULL
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_RU NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_RU NULL
-#define OPTION_VAL_60_RU NULL
+#define OPTION_VAL_60_RU "60 Гц"
 #define OPTION_VAL_90_RU NULL
 #define OPTION_VAL_120_RU NULL
 #define OPTION_VAL_144_RU NULL
@@ -17476,11 +23518,17 @@ struct retro_core_options_v2 options_pt_pt = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_RU NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_RU NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_RU NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_RU NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_RU NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_RU NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_RU NULL
+#define SHADPS4_GPU_FRAMES_LABEL_RU NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_RU NULL
 #define SHADPS4_SHADER_CACHE_LABEL_RU NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_RU NULL
 #define SHADPS4_SHOW_FPS_LABEL_RU NULL
 #define SHADPS4_SHOW_FPS_INFO_0_RU NULL
-#define SHADPS4_VOLUME_LABEL_RU NULL
+#define SHADPS4_VOLUME_LABEL_RU "Громкость"
 #define SHADPS4_VOLUME_INFO_0_RU NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_RU NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_RU NULL
@@ -17505,8 +23553,8 @@ struct retro_core_options_v2 options_pt_pt = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_RU NULL
 #define OPTION_VAL_LEFT_RU NULL
 #define OPTION_VAL_RIGHT_RU NULL
-#define OPTION_VAL_TOP_RU NULL
-#define OPTION_VAL_BOTTOM_RU NULL
+#define OPTION_VAL_TOP_RU "Верх"
+#define OPTION_VAL_BOTTOM_RU "Перевернуть"
 #define SHADPS4_TROPHY_DURATION_LABEL_RU NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_RU NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_RU NULL
@@ -17674,6 +23722,20 @@ struct retro_core_option_v2_definition option_defs_ru[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_RU,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_RU,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_RU },
+            { "install", OPTION_VAL_INSTALL_RU },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_RU,
         NULL,
@@ -17704,20 +23766,26 @@ struct retro_core_option_v2_definition option_defs_ru[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_RU,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_RU,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_RU,
+        SHADPS4_GAME_RESOLUTION_INFO_0_RU,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_RU },
+            { "320x180",   OPTION_VAL_320X180_RU },
+            { "480x270",   OPTION_VAL_480X270_RU },
+            { "640x360",   OPTION_VAL_640X360_RU },
+            { "800x450",   OPTION_VAL_800X450_RU },
+            { "960x540",   OPTION_VAL_960X540_RU },
             { "1280x720",  OPTION_VAL_1280X720_RU },
             { "1920x1080", OPTION_VAL_1920X1080_RU },
             { "2560x1440", OPTION_VAL_2560X1440_RU },
             { "3840x2160", OPTION_VAL_3840X2160_RU },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -17821,6 +23889,59 @@ struct retro_core_option_v2_definition option_defs_ru[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_RU,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_RU,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_RU,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_RU,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_RU,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_RU,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_RU,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_RU,
         NULL,
         "video",
         {
@@ -17990,56 +24111,56 @@ struct retro_core_options_v2 options_ru = {
 
 /* RETRO_LANGUAGE_SK */
 
-#define CATEGORY_SYSTEM_LABEL_SK NULL
-#define CATEGORY_SYSTEM_INFO_0_SK NULL
+#define CATEGORY_SYSTEM_LABEL_SK "Systém"
+#define CATEGORY_SYSTEM_INFO_0_SK "Nastavenia emulovanej konzoly."
 #define CATEGORY_VIDEO_LABEL_SK NULL
-#define CATEGORY_VIDEO_INFO_0_SK NULL
-#define CATEGORY_AUDIO_LABEL_SK NULL
-#define CATEGORY_AUDIO_INFO_0_SK NULL
-#define CATEGORY_TROPHIES_LABEL_SK NULL
-#define CATEGORY_TROPHIES_INFO_0_SK NULL
-#define CATEGORY_LOGGING_LABEL_SK NULL
-#define CATEGORY_LOGGING_INFO_0_SK NULL
-#define SHADPS4_NEO_MODE_LABEL_SK NULL
-#define SHADPS4_NEO_MODE_INFO_0_SK NULL
-#define SHADPS4_CONSOLE_LANGUAGE_LABEL_SK NULL
-#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_SK NULL
-#define OPTION_VAL_1_SK NULL
-#define OPTION_VAL_18_SK NULL
-#define OPTION_VAL_21_SK NULL
-#define OPTION_VAL_23_SK NULL
-#define OPTION_VAL_14_SK NULL
-#define OPTION_VAL_6_SK NULL
-#define OPTION_VAL_12_SK NULL
-#define OPTION_VAL_22_SK NULL
-#define OPTION_VAL_2_SK NULL
-#define OPTION_VAL_4_SK NULL
-#define OPTION_VAL_25_SK NULL
-#define OPTION_VAL_24_SK NULL
-#define OPTION_VAL_29_SK NULL
-#define OPTION_VAL_5_SK NULL
-#define OPTION_VAL_0_SK NULL
-#define OPTION_VAL_9_SK NULL
-#define OPTION_VAL_15_SK NULL
-#define OPTION_VAL_16_SK NULL
-#define OPTION_VAL_17_SK NULL
-#define OPTION_VAL_7_SK NULL
-#define OPTION_VAL_26_SK NULL
-#define OPTION_VAL_8_SK NULL
-#define OPTION_VAL_11_SK NULL
-#define OPTION_VAL_20_SK NULL
-#define OPTION_VAL_3_SK NULL
-#define OPTION_VAL_13_SK NULL
-#define OPTION_VAL_27_SK NULL
-#define OPTION_VAL_10_SK NULL
-#define OPTION_VAL_19_SK NULL
-#define OPTION_VAL_30_SK NULL
-#define OPTION_VAL_28_SK NULL
-#define SHADPS4_DEV_KIT_LABEL_SK NULL
-#define SHADPS4_DEV_KIT_INFO_0_SK NULL
-#define SHADPS4_EXTRA_MEMORY_LABEL_SK NULL
-#define SHADPS4_EXTRA_MEMORY_INFO_0_SK NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_SK NULL
+#define CATEGORY_VIDEO_INFO_0_SK "Nastavenia obrazu: jeho veľkosť, upscaling a časovanie snímok."
+#define CATEGORY_AUDIO_LABEL_SK "Zvuk"
+#define CATEGORY_AUDIO_INFO_0_SK "Nastavenia zvuku."
+#define CATEGORY_TROPHIES_LABEL_SK "Trofeje"
+#define CATEGORY_TROPHIES_INFO_0_SK "Nastavenia oznámení o trofejach."
+#define CATEGORY_LOGGING_LABEL_SK "Záznam"
+#define CATEGORY_LOGGING_INFO_0_SK "Nastavenia záznamu emulátora."
+#define SHADPS4_NEO_MODE_LABEL_SK "Režim PS4 Pro"
+#define SHADPS4_NEO_MODE_INFO_0_SK "Spustí hru ako na PS4 Pro. Hry s podporou Pro môžu vykresľovať vo vyššom rozlíšení alebo snímkovej frekvencii; niektoré hry sú s ním menej stabilné."
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_SK "Jazyk konzoly"
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_SK "Systémový jazyk, ktorý konzola hlási hre. Hry, ktoré daný jazyk majú, ho použijú pre texty a hlasy."
+#define OPTION_VAL_1_SK "Angličtina (Spojené štáty)"
+#define OPTION_VAL_18_SK "Angličtina (Spojené kráľovstvo)"
+#define OPTION_VAL_21_SK "Arabčina"
+#define OPTION_VAL_23_SK "Čeština"
+#define OPTION_VAL_14_SK "Dánčina"
+#define OPTION_VAL_6_SK "Holandčina"
+#define OPTION_VAL_12_SK "Fínčina"
+#define OPTION_VAL_22_SK "Francúzština (Kanada)"
+#define OPTION_VAL_2_SK "Francúzština (Francúzsko)"
+#define OPTION_VAL_4_SK "Nemčina"
+#define OPTION_VAL_25_SK "Gréčtina"
+#define OPTION_VAL_24_SK "Maďarčina"
+#define OPTION_VAL_29_SK "Indonézština"
+#define OPTION_VAL_5_SK "Taliančina"
+#define OPTION_VAL_0_SK "Japončina"
+#define OPTION_VAL_9_SK "Kórejčina"
+#define OPTION_VAL_15_SK "Nórčina (bokmål)"
+#define OPTION_VAL_16_SK "Poľština"
+#define OPTION_VAL_17_SK "Portugalčina (Brazília)"
+#define OPTION_VAL_7_SK "Portugalčina (Portugalsko)"
+#define OPTION_VAL_26_SK "Rumunčina"
+#define OPTION_VAL_8_SK "Ruština"
+#define OPTION_VAL_11_SK "Zjednodušená čínština"
+#define OPTION_VAL_20_SK "Španielčina (Latinská Amerika)"
+#define OPTION_VAL_3_SK "Španielčina (Španielsko)"
+#define OPTION_VAL_13_SK "Švédčina"
+#define OPTION_VAL_27_SK "Thajčina"
+#define OPTION_VAL_10_SK "Tradičná čínština"
+#define OPTION_VAL_19_SK "Turečtina"
+#define OPTION_VAL_30_SK "Ukrajinčina"
+#define OPTION_VAL_28_SK "Vietnamčina"
+#define SHADPS4_DEV_KIT_LABEL_SK "Režim vývojárskej konzoly"
+#define SHADPS4_DEV_KIT_INFO_0_SK "Spustí hru ako na vývojárskej súprave, ktorá má viac pamäte ako bežná konzola. Niekoľko hier a väčšina ladiacich nástrojov homebrew ho potrebuje."
+#define SHADPS4_EXTRA_MEMORY_LABEL_SK "Dodatočná pamäť"
+#define SHADPS4_EXTRA_MEMORY_INFO_0_SK "Dá hre viac pamäte, než má konzola. Pomáha hrám, ktorým pri emulácii dochádza pamäť; inak ponechajte Žiadne."
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_SK "Žiadne"
 #define OPTION_VAL_512_SK NULL
 #define OPTION_VAL_1024_SK NULL
 #define OPTION_VAL_2048_SK NULL
@@ -18047,28 +24168,38 @@ struct retro_core_options_v2 options_ru = {
 #define OPTION_VAL_4096_SK NULL
 #define OPTION_VAL_6144_SK NULL
 #define OPTION_VAL_8192_SK NULL
-#define SHADPS4_CONFIRM_BUTTON_LABEL_SK NULL
-#define SHADPS4_CONFIRM_BUTTON_INFO_0_SK NULL
-#define OPTION_VAL_CROSS_SK NULL
-#define OPTION_VAL_CIRCLE_SK NULL
-#define SHADPS4_NETWORK_LABEL_SK NULL
-#define SHADPS4_NETWORK_INFO_0_SK NULL
-#define SHADPS4_CONTROLLERS_LABEL_SK NULL
-#define SHADPS4_CONTROLLERS_INFO_0_SK NULL
-#define SHADPS4_SHOW_SPLASH_LABEL_SK NULL
-#define SHADPS4_SHOW_SPLASH_INFO_0_SK NULL
-#define SHADPS4_RESOLUTION_LABEL_SK NULL
-#define SHADPS4_RESOLUTION_INFO_0_SK NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_SK "Potvrdzovacie tlačidlo"
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_SK "Tlačidlo, ktoré systémové dialógy berú ako potvrdenie. Kríž je západné rozloženie, Kruh japonské."
+#define OPTION_VAL_CROSS_SK "Kríž"
+#define OPTION_VAL_CIRCLE_SK "Kruh"
+#define SHADPS4_NETWORK_LABEL_SK "Pripojené k sieti"
+#define SHADPS4_NETWORK_INFO_0_SK "Oznámi hre, že konzola je pripojená k sieti. Niektoré hry to potrebujú na spustenie, iné čakajú na online služby, ktoré tu nie sú."
+#define SHADPS4_PKG_CONTENT_LABEL_SK "Obsah PKG"
+#define SHADPS4_PKG_CONTENT_INFO_0_SK "Ako sa spúšťa hra načítaná ako PKG. Spustiť z PKG číta jej súbory priamo z PKG a nepotrebuje miesto na disku. Inštalovať pri prvom spustení rozbalí hru, jej aktualizáciu a doplnkový obsah do systémového priečinka a spúšťa ju odtiaľ, čo sa na pomalom disku či počítači číta rýchlejšie, no zaberie to miesto celej hry."
+#define OPTION_VAL_RUN_SK "Spustiť z PKG"
+#define OPTION_VAL_INSTALL_SK "Inštalovať"
+#define SHADPS4_CONTROLLERS_LABEL_SK "Kontrolery"
+#define SHADPS4_CONTROLLERS_INFO_0_SK "Koľko ovládačov je pripojených ku konzole, z portov frontendu 1 až 4. Každý prihlási užívateľa s číslom daného hráča, ako pri zapojení ovládača; niektoré hry menia spôsob spustenia, keď je pripojených viac ovládačov."
+#define SHADPS4_SHOW_SPLASH_LABEL_SK "Zobraziť úvodnú obrazovku"
+#define SHADPS4_SHOW_SPLASH_INFO_0_SK "Zobrazí úvodný obrázok hry počas jej spúšťania."
+#define SHADPS4_GAME_RESOLUTION_LABEL_SK "Rozlíšenie"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_SK "Veľkosť obrazu a vykresľovania hry. Predvolené: hra vykresľuje vo vlastnom rozlíšení a obraz má túto veľkosť. Pod vlastným rozlíšením hry hra vykresľuje vo zvolenej veľkosti, čo pomalé GPU oveľa menej zaťaží; efekty, ktoré očakávajú plnú veľkosť, môžu vyjsť nesprávne. Nad ním hra vykresľuje vo vlastnom rozlíšení a obraz sa zväčší. Vyžaduje reštart."
+#define OPTION_VAL_DEFAULT_SK "Predvolené (rozlíšenie hry)"
+#define OPTION_VAL_320X180_SK NULL
+#define OPTION_VAL_480X270_SK NULL
+#define OPTION_VAL_640X360_SK NULL
+#define OPTION_VAL_800X450_SK NULL
+#define OPTION_VAL_960X540_SK NULL
 #define OPTION_VAL_1280X720_SK NULL
 #define OPTION_VAL_1920X1080_SK NULL
 #define OPTION_VAL_2560X1440_SK NULL
 #define OPTION_VAL_3840X2160_SK NULL
-#define SHADPS4_FSR_LABEL_SK NULL
-#define SHADPS4_FSR_INFO_0_SK NULL
-#define SHADPS4_RCAS_LABEL_SK NULL
-#define SHADPS4_RCAS_INFO_0_SK NULL
-#define SHADPS4_RCAS_ATTENUATION_LABEL_SK NULL
-#define SHADPS4_RCAS_ATTENUATION_INFO_0_SK NULL
+#define SHADPS4_FSR_LABEL_SK "Upscaling FSR"
+#define SHADPS4_FSR_INFO_0_SK "Zväčší obraz hry na výstupné rozlíšenie pomocou AMD FidelityFX Super Resolution namiesto bežného filtrovania."
+#define SHADPS4_RCAS_LABEL_SK "Zostrenie FSR"
+#define SHADPS4_RCAS_INFO_0_SK "Zostrí obraz po upscalingu FSR. Nemá účinok, keď je upscaling FSR vypnutý."
+#define SHADPS4_RCAS_ATTENUATION_LABEL_SK "Sila zostrenia FSR"
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_SK "Ako veľmi sa zostrenie FSR tlmí: nižšie hodnoty zostrujú viac. Nemá účinok, keď je zostrenie FSR vypnuté."
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_SK NULL
 #define OPTION_VAL_125_SK NULL
 #define OPTION_VAL_250_SK NULL
@@ -18079,28 +24210,34 @@ struct retro_core_options_v2 options_ru = {
 #define OPTION_VAL_1500_SK NULL
 #define OPTION_VAL_2000_SK NULL
 #define OPTION_VAL_3000_SK NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_SK NULL
-#define SHADPS4_VBLANK_FREQUENCY_INFO_0_SK NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_SK "Frekvencia VBlank"
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_SK "Obnovovacia frekvencia emulovanej konzoly. 60 Hz je skutočná. Vyššie hodnoty niektoré hry zrýchlia alebo zvýšia ich snímkovú frekvenciu a iné rozbijú."
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_SK NULL
 #define OPTION_VAL_60_SK NULL
 #define OPTION_VAL_90_SK NULL
 #define OPTION_VAL_120_SK NULL
 #define OPTION_VAL_144_SK NULL
 #define OPTION_VAL_240_SK NULL
-#define SHADPS4_READBACKS_LABEL_SK NULL
-#define SHADPS4_READBACKS_INFO_0_SK NULL
-#define OPTION_VAL_RELAXED_SK NULL
-#define OPTION_VAL_PRECISE_SK NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_SK NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_SK NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_SK NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_SK NULL
-#define SHADPS4_SHADER_CACHE_LABEL_SK NULL
-#define SHADPS4_SHADER_CACHE_INFO_0_SK NULL
-#define SHADPS4_SHOW_FPS_LABEL_SK NULL
-#define SHADPS4_SHOW_FPS_INFO_0_SK NULL
-#define SHADPS4_VOLUME_LABEL_SK NULL
-#define SHADPS4_VOLUME_INFO_0_SK NULL
+#define SHADPS4_READBACKS_LABEL_SK "Spätné čítanie z GPU"
+#define SHADPS4_READBACKS_INFO_0_SK "Kopíruje to, čo GPU vykreslilo, späť do pamäte hry. Niektoré hry to potrebujú na správnu grafiku; stojí to rýchlosť. Presné je pomalšie a presnejšie než Uvoľnené."
+#define OPTION_VAL_RELAXED_SK "Uvoľnené"
+#define OPTION_VAL_PRECISE_SK "Presné"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_SK "Priamy prístup do pamäte"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_SK "Umožní shaderom čítať pamäť hry priamo. V niektorých hrách opraví grafiku, iné môže zhodiť."
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_SK "Spätné čítanie lineárnych obrázkov"
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_SK "Kopíruje obrázky, ktoré GPU vykreslilo, späť do pamäte hry, keď ich hra číta. V niektorých hrách opraví grafiku; stojí to rýchlosť."
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_SK "Kopírovať buffery GPU"
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_SK "Skopíruje príkazové buffery hry pri ich odoslaní, aby hra nemohla prepísať svoju ďalšiu snímku cez tú, ktorú emulátor ešte nevykreslil. Bez toho sa niektoré hry zastavia s prepnutím mimo poradia. Stojí to trochu rýchlosti."
+#define SHADPS4_EXACT_FLAGS_LABEL_SK "Presné príznaky CPU"
+#define SHADPS4_EXACT_FLAGS_INFO_0_SK "Na ARM sa x86-64 kód emulátora prekladá počas behu. Keď je toto zapnuté, preklad vypočíta príznaky CPU presne, čo niektoré hry potrebujú: bez toho je hudba v Sonic Mania tichá. Vypnuté je rýchlejšie. Prejaví sa pri spustení hry."
+#define SHADPS4_GPU_FRAMES_LABEL_SK "Odovzdávanie snímok z GPU"
+#define SHADPS4_GPU_FRAMES_INFO_0_SK "Zobrazuje hotové snímky priamo z GPU namiesto kopírovania každej cez systémovú pamäť, čo pri vysokých výstupných rozlíšeniach stojí menej. Vyžaduje video ovládač Vulkan frontendu. Kde sa to nedá, obraz ostane čierny a zobrazí sa o tom správa."
+#define SHADPS4_SHADER_CACHE_LABEL_SK "Vyrovnávacia pamäť shaderov"
+#define SHADPS4_SHADER_CACHE_INFO_0_SK "Uchováva skompilované pipeline shaderov na disku, takže hra pri ďalšom spustení menej seká."
+#define SHADPS4_SHOW_FPS_LABEL_SK "Zobraziť počítadlo FPS"
+#define SHADPS4_SHOW_FPS_INFO_0_SK "Vykreslí do obrazu vlastné počítadlo snímkovej frekvencie emulátora."
+#define SHADPS4_VOLUME_LABEL_SK "Hlasitosť"
+#define SHADPS4_VOLUME_INFO_0_SK "Hlasitosť zvuku hry, pred vlastnou hlasitosťou frontendu. Nad 100 % sa zvuk zosilní a môže skresľovať."
 #define OPTION_VAL_0_SHADPS4_VOLUME_SK NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_SK NULL
 #define OPTION_VAL_20_SHADPS4_VOLUME_SK NULL
@@ -18118,16 +24255,16 @@ struct retro_core_options_v2 options_ru = {
 #define OPTION_VAL_300_SK NULL
 #define OPTION_VAL_400_SK NULL
 #define OPTION_VAL_500_SHADPS4_VOLUME_SK NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_SK NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_SK NULL
-#define SHADPS4_TROPHY_POSITION_LABEL_SK NULL
-#define SHADPS4_TROPHY_POSITION_INFO_0_SK NULL
-#define OPTION_VAL_LEFT_SK NULL
-#define OPTION_VAL_RIGHT_SK NULL
-#define OPTION_VAL_TOP_SK NULL
-#define OPTION_VAL_BOTTOM_SK NULL
-#define SHADPS4_TROPHY_DURATION_LABEL_SK NULL
-#define SHADPS4_TROPHY_DURATION_INFO_0_SK NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_SK "Oznámenia o trofejach"
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_SK "Zobrazí v obraze oznámenie, keď získate trofej."
+#define SHADPS4_TROPHY_POSITION_LABEL_SK "Poloha oznámení o trofejach"
+#define SHADPS4_TROPHY_POSITION_INFO_0_SK "Strana obrazu, na ktorej sa zobrazujú oznámenia o trofejach."
+#define OPTION_VAL_LEFT_SK "Ľavá"
+#define OPTION_VAL_RIGHT_SK "Pravá"
+#define OPTION_VAL_TOP_SK "Hore"
+#define OPTION_VAL_BOTTOM_SK "Dole"
+#define SHADPS4_TROPHY_DURATION_LABEL_SK "Trvanie oznámení o trofejach"
+#define SHADPS4_TROPHY_DURATION_INFO_0_SK "Ako dlho ostane oznámenie o trofeji v obraze."
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_SK NULL
 #define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_SK NULL
 #define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_SK NULL
@@ -18138,11 +24275,11 @@ struct retro_core_options_v2 options_ru = {
 #define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_SK NULL
 #define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_SK NULL
 #define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_SK NULL
-#define SHADPS4_LOG_INFO_0_SK NULL
-#define SHADPS4_LOG_SEPARATE_LABEL_SK NULL
-#define SHADPS4_LOG_SEPARATE_INFO_0_SK NULL
-#define SHADPS4_LOG_SYNC_LABEL_SK NULL
-#define SHADPS4_LOG_SYNC_INFO_0_SK NULL
+#define SHADPS4_LOG_INFO_0_SK "Zapisuje záznam emulátora do system/shadPS4/log/. Vypnutím sa dá získať trochu rýchlosti; na nahlásenie problému je záznam potrebný."
+#define SHADPS4_LOG_SEPARATE_LABEL_SK "Samostatné súbory záznamu"
+#define SHADPS4_LOG_SEPARATE_INFO_0_SK "Zapisuje záznam každej hry do vlastného súboru pomenovaného podľa ID hry namiesto jedného shadps4.log."
+#define SHADPS4_LOG_SYNC_LABEL_SK "Synchrónny záznam"
+#define SHADPS4_LOG_SYNC_INFO_0_SK "Zapisuje každý riadok záznamu okamžite, takže po páde nič nechýba. Keď je vypnuté, záznam sa zapisuje na pozadí, čo je rýchlejšie."
 
 struct retro_core_option_v2_category option_cats_sk[] = {
     {
@@ -18293,6 +24430,20 @@ struct retro_core_option_v2_definition option_defs_sk[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_SK,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_SK,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_SK },
+            { "install", OPTION_VAL_INSTALL_SK },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_SK,
         NULL,
@@ -18323,20 +24474,26 @@ struct retro_core_option_v2_definition option_defs_sk[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_SK,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_SK,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_SK,
+        SHADPS4_GAME_RESOLUTION_INFO_0_SK,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_SK },
+            { "320x180",   OPTION_VAL_320X180_SK },
+            { "480x270",   OPTION_VAL_480X270_SK },
+            { "640x360",   OPTION_VAL_640X360_SK },
+            { "800x450",   OPTION_VAL_800X450_SK },
+            { "960x540",   OPTION_VAL_960X540_SK },
             { "1280x720",  OPTION_VAL_1280X720_SK },
             { "1920x1080", OPTION_VAL_1920X1080_SK },
             { "2560x1440", OPTION_VAL_2560X1440_SK },
             { "3840x2160", OPTION_VAL_3840X2160_SK },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -18440,6 +24597,59 @@ struct retro_core_option_v2_definition option_defs_sk[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_SK,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_SK,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_SK,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_SK,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_SK,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_SK,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_SK,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_SK,
         NULL,
         "video",
         {
@@ -18607,58 +24817,766 @@ struct retro_core_options_v2 options_sk = {
    option_defs_sk
 };
 
+/* RETRO_LANGUAGE_SR */
+
+#define CATEGORY_SYSTEM_LABEL_SR NULL
+#define CATEGORY_SYSTEM_INFO_0_SR NULL
+#define CATEGORY_VIDEO_LABEL_SR NULL
+#define CATEGORY_VIDEO_INFO_0_SR NULL
+#define CATEGORY_AUDIO_LABEL_SR "Zvuk"
+#define CATEGORY_AUDIO_INFO_0_SR NULL
+#define CATEGORY_TROPHIES_LABEL_SR NULL
+#define CATEGORY_TROPHIES_INFO_0_SR NULL
+#define CATEGORY_LOGGING_LABEL_SR "Beleženje"
+#define CATEGORY_LOGGING_INFO_0_SR NULL
+#define SHADPS4_NEO_MODE_LABEL_SR NULL
+#define SHADPS4_NEO_MODE_INFO_0_SR NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_SR NULL
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_SR NULL
+#define OPTION_VAL_1_SR NULL
+#define OPTION_VAL_18_SR NULL
+#define OPTION_VAL_21_SR NULL
+#define OPTION_VAL_23_SR NULL
+#define OPTION_VAL_14_SR NULL
+#define OPTION_VAL_6_SR NULL
+#define OPTION_VAL_12_SR NULL
+#define OPTION_VAL_22_SR NULL
+#define OPTION_VAL_2_SR NULL
+#define OPTION_VAL_4_SR NULL
+#define OPTION_VAL_25_SR NULL
+#define OPTION_VAL_24_SR NULL
+#define OPTION_VAL_29_SR NULL
+#define OPTION_VAL_5_SR NULL
+#define OPTION_VAL_0_SR NULL
+#define OPTION_VAL_9_SR NULL
+#define OPTION_VAL_15_SR NULL
+#define OPTION_VAL_16_SR NULL
+#define OPTION_VAL_17_SR NULL
+#define OPTION_VAL_7_SR NULL
+#define OPTION_VAL_26_SR NULL
+#define OPTION_VAL_8_SR NULL
+#define OPTION_VAL_11_SR NULL
+#define OPTION_VAL_20_SR NULL
+#define OPTION_VAL_3_SR NULL
+#define OPTION_VAL_13_SR NULL
+#define OPTION_VAL_27_SR NULL
+#define OPTION_VAL_10_SR NULL
+#define OPTION_VAL_19_SR NULL
+#define OPTION_VAL_30_SR NULL
+#define OPTION_VAL_28_SR NULL
+#define SHADPS4_DEV_KIT_LABEL_SR NULL
+#define SHADPS4_DEV_KIT_INFO_0_SR NULL
+#define SHADPS4_EXTRA_MEMORY_LABEL_SR NULL
+#define SHADPS4_EXTRA_MEMORY_INFO_0_SR NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_SR NULL
+#define OPTION_VAL_512_SR NULL
+#define OPTION_VAL_1024_SR NULL
+#define OPTION_VAL_2048_SR NULL
+#define OPTION_VAL_3072_SR NULL
+#define OPTION_VAL_4096_SR NULL
+#define OPTION_VAL_6144_SR NULL
+#define OPTION_VAL_8192_SR NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_SR NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_SR NULL
+#define OPTION_VAL_CROSS_SR NULL
+#define OPTION_VAL_CIRCLE_SR NULL
+#define SHADPS4_NETWORK_LABEL_SR NULL
+#define SHADPS4_NETWORK_INFO_0_SR NULL
+#define SHADPS4_PKG_CONTENT_LABEL_SR NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_SR NULL
+#define OPTION_VAL_RUN_SR NULL
+#define OPTION_VAL_INSTALL_SR NULL
+#define SHADPS4_CONTROLLERS_LABEL_SR NULL
+#define SHADPS4_CONTROLLERS_INFO_0_SR NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_SR NULL
+#define SHADPS4_SHOW_SPLASH_INFO_0_SR NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_SR NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_SR NULL
+#define OPTION_VAL_DEFAULT_SR NULL
+#define OPTION_VAL_320X180_SR NULL
+#define OPTION_VAL_480X270_SR NULL
+#define OPTION_VAL_640X360_SR NULL
+#define OPTION_VAL_800X450_SR NULL
+#define OPTION_VAL_960X540_SR NULL
+#define OPTION_VAL_1280X720_SR NULL
+#define OPTION_VAL_1920X1080_SR NULL
+#define OPTION_VAL_2560X1440_SR NULL
+#define OPTION_VAL_3840X2160_SR NULL
+#define SHADPS4_FSR_LABEL_SR NULL
+#define SHADPS4_FSR_INFO_0_SR NULL
+#define SHADPS4_RCAS_LABEL_SR NULL
+#define SHADPS4_RCAS_INFO_0_SR NULL
+#define SHADPS4_RCAS_ATTENUATION_LABEL_SR NULL
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_SR NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_SR NULL
+#define OPTION_VAL_125_SR NULL
+#define OPTION_VAL_250_SR NULL
+#define OPTION_VAL_375_SR NULL
+#define OPTION_VAL_500_SR NULL
+#define OPTION_VAL_750_SR NULL
+#define OPTION_VAL_1000_SR NULL
+#define OPTION_VAL_1500_SR NULL
+#define OPTION_VAL_2000_SR NULL
+#define OPTION_VAL_3000_SR NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_SR NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_SR NULL
+#define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_SR NULL
+#define OPTION_VAL_60_SR NULL
+#define OPTION_VAL_90_SR NULL
+#define OPTION_VAL_120_SR NULL
+#define OPTION_VAL_144_SR NULL
+#define OPTION_VAL_240_SR NULL
+#define SHADPS4_READBACKS_LABEL_SR NULL
+#define SHADPS4_READBACKS_INFO_0_SR NULL
+#define OPTION_VAL_RELAXED_SR NULL
+#define OPTION_VAL_PRECISE_SR NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_SR NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_SR NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_SR NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_SR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_SR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_SR NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_SR NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_SR NULL
+#define SHADPS4_GPU_FRAMES_LABEL_SR NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_SR NULL
+#define SHADPS4_SHADER_CACHE_LABEL_SR NULL
+#define SHADPS4_SHADER_CACHE_INFO_0_SR NULL
+#define SHADPS4_SHOW_FPS_LABEL_SR NULL
+#define SHADPS4_SHOW_FPS_INFO_0_SR NULL
+#define SHADPS4_VOLUME_LABEL_SR NULL
+#define SHADPS4_VOLUME_INFO_0_SR NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_SR NULL
+#define OPTION_VAL_10_SHADPS4_VOLUME_SR NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_SR NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_SR NULL
+#define OPTION_VAL_40_SR NULL
+#define OPTION_VAL_50_SR NULL
+#define OPTION_VAL_60_SHADPS4_VOLUME_SR NULL
+#define OPTION_VAL_70_SR NULL
+#define OPTION_VAL_80_SR NULL
+#define OPTION_VAL_90_SHADPS4_VOLUME_SR NULL
+#define OPTION_VAL_100_SR NULL
+#define OPTION_VAL_125_SHADPS4_VOLUME_SR NULL
+#define OPTION_VAL_150_SR NULL
+#define OPTION_VAL_200_SR NULL
+#define OPTION_VAL_300_SR NULL
+#define OPTION_VAL_400_SR NULL
+#define OPTION_VAL_500_SHADPS4_VOLUME_SR NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_SR NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_SR NULL
+#define SHADPS4_TROPHY_POSITION_LABEL_SR NULL
+#define SHADPS4_TROPHY_POSITION_INFO_0_SR NULL
+#define OPTION_VAL_LEFT_SR NULL
+#define OPTION_VAL_RIGHT_SR NULL
+#define OPTION_VAL_TOP_SR NULL
+#define OPTION_VAL_BOTTOM_SR NULL
+#define SHADPS4_TROPHY_DURATION_LABEL_SR NULL
+#define SHADPS4_TROPHY_DURATION_INFO_0_SR NULL
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_SR NULL
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_SR NULL
+#define SHADPS4_LOG_INFO_0_SR NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_SR NULL
+#define SHADPS4_LOG_SEPARATE_INFO_0_SR NULL
+#define SHADPS4_LOG_SYNC_LABEL_SR NULL
+#define SHADPS4_LOG_SYNC_INFO_0_SR NULL
+
+struct retro_core_option_v2_category option_cats_sr[] = {
+    {
+        "system",
+        CATEGORY_SYSTEM_LABEL_SR,
+        CATEGORY_SYSTEM_INFO_0_SR
+    },
+    {
+        "video",
+        CATEGORY_VIDEO_LABEL_SR,
+        CATEGORY_VIDEO_INFO_0_SR
+    },
+    {
+        "audio",
+        CATEGORY_AUDIO_LABEL_SR,
+        CATEGORY_AUDIO_INFO_0_SR
+    },
+    {
+        "trophies",
+        CATEGORY_TROPHIES_LABEL_SR,
+        CATEGORY_TROPHIES_INFO_0_SR
+    },
+    {
+        "logging",
+        CATEGORY_LOGGING_LABEL_SR,
+        CATEGORY_LOGGING_INFO_0_SR
+    },
+    { NULL, NULL, NULL },
+};
+struct retro_core_option_v2_definition option_defs_sr[] = {
+    {
+        "shadps4_neo_mode",
+        SHADPS4_NEO_MODE_LABEL_SR,
+        NULL,
+        SHADPS4_NEO_MODE_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_console_language",
+        SHADPS4_CONSOLE_LANGUAGE_LABEL_SR,
+        NULL,
+        SHADPS4_CONSOLE_LANGUAGE_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "1", OPTION_VAL_1_SR },
+            { "18", OPTION_VAL_18_SR },
+            { "21", OPTION_VAL_21_SR },
+            { "23", OPTION_VAL_23_SR },
+            { "14", OPTION_VAL_14_SR },
+            { "6", OPTION_VAL_6_SR },
+            { "12", OPTION_VAL_12_SR },
+            { "22", OPTION_VAL_22_SR },
+            { "2", OPTION_VAL_2_SR },
+            { "4", OPTION_VAL_4_SR },
+            { "25", OPTION_VAL_25_SR },
+            { "24", OPTION_VAL_24_SR },
+            { "29", OPTION_VAL_29_SR },
+            { "5", OPTION_VAL_5_SR },
+            { "0", OPTION_VAL_0_SR },
+            { "9", OPTION_VAL_9_SR },
+            { "15", OPTION_VAL_15_SR },
+            { "16", OPTION_VAL_16_SR },
+            { "17", OPTION_VAL_17_SR },
+            { "7", OPTION_VAL_7_SR },
+            { "26", OPTION_VAL_26_SR },
+            { "8", OPTION_VAL_8_SR },
+            { "11", OPTION_VAL_11_SR },
+            { "20", OPTION_VAL_20_SR },
+            { "3", OPTION_VAL_3_SR },
+            { "13", OPTION_VAL_13_SR },
+            { "27", OPTION_VAL_27_SR },
+            { "10", OPTION_VAL_10_SR },
+            { "19", OPTION_VAL_19_SR },
+            { "30", OPTION_VAL_30_SR },
+            { "28", OPTION_VAL_28_SR },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_dev_kit",
+        SHADPS4_DEV_KIT_LABEL_SR,
+        NULL,
+        SHADPS4_DEV_KIT_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_extra_memory",
+        SHADPS4_EXTRA_MEMORY_LABEL_SR,
+        NULL,
+        SHADPS4_EXTRA_MEMORY_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_SR },
+            { "512", OPTION_VAL_512_SR },
+            { "1024", OPTION_VAL_1024_SR },
+            { "2048", OPTION_VAL_2048_SR },
+            { "3072", OPTION_VAL_3072_SR },
+            { "4096", OPTION_VAL_4096_SR },
+            { "6144", OPTION_VAL_6144_SR },
+            { "8192", OPTION_VAL_8192_SR },
+            { NULL, NULL },
+        },
+        "0"
+    },
+    {
+        "shadps4_confirm_button",
+        SHADPS4_CONFIRM_BUTTON_LABEL_SR,
+        NULL,
+        SHADPS4_CONFIRM_BUTTON_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "cross",  OPTION_VAL_CROSS_SR },
+            { "circle", OPTION_VAL_CIRCLE_SR },
+            { NULL, NULL },
+        },
+        "cross"
+    },
+    {
+        "shadps4_network",
+        SHADPS4_NETWORK_LABEL_SR,
+        NULL,
+        SHADPS4_NETWORK_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_SR,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_SR },
+            { "install", OPTION_VAL_INSTALL_SR },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
+        "shadps4_controllers",
+        SHADPS4_CONTROLLERS_LABEL_SR,
+        NULL,
+        SHADPS4_CONTROLLERS_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "1", NULL },
+            { "2", NULL },
+            { "3", NULL },
+            { "4", NULL },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_show_splash",
+        SHADPS4_SHOW_SPLASH_LABEL_SR,
+        NULL,
+        SHADPS4_SHOW_SPLASH_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_SR,
+        NULL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "default",   OPTION_VAL_DEFAULT_SR },
+            { "320x180",   OPTION_VAL_320X180_SR },
+            { "480x270",   OPTION_VAL_480X270_SR },
+            { "640x360",   OPTION_VAL_640X360_SR },
+            { "800x450",   OPTION_VAL_800X450_SR },
+            { "960x540",   OPTION_VAL_960X540_SR },
+            { "1280x720",  OPTION_VAL_1280X720_SR },
+            { "1920x1080", OPTION_VAL_1920X1080_SR },
+            { "2560x1440", OPTION_VAL_2560X1440_SR },
+            { "3840x2160", OPTION_VAL_3840X2160_SR },
+            { NULL, NULL },
+        },
+        "default"
+    },
+    {
+        "shadps4_fsr",
+        SHADPS4_FSR_LABEL_SR,
+        NULL,
+        SHADPS4_FSR_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_rcas",
+        SHADPS4_RCAS_LABEL_SR,
+        NULL,
+        SHADPS4_RCAS_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "enabled",  NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_rcas_attenuation",
+        SHADPS4_RCAS_ATTENUATION_LABEL_SR,
+        NULL,
+        SHADPS4_RCAS_ATTENUATION_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_SR },
+            { "125", OPTION_VAL_125_SR },
+            { "250", OPTION_VAL_250_SR },
+            { "375", OPTION_VAL_375_SR },
+            { "500", OPTION_VAL_500_SR },
+            { "750", OPTION_VAL_750_SR },
+            { "1000", OPTION_VAL_1000_SR },
+            { "1500", OPTION_VAL_1500_SR },
+            { "2000", OPTION_VAL_2000_SR },
+            { "3000", OPTION_VAL_3000_SR },
+            { NULL, NULL },
+        },
+        "250"
+    },
+    {
+        "shadps4_vblank_frequency",
+        SHADPS4_VBLANK_FREQUENCY_LABEL_SR,
+        NULL,
+        SHADPS4_VBLANK_FREQUENCY_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "30",  OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_SR },
+            { "60",  OPTION_VAL_60_SR },
+            { "90",  OPTION_VAL_90_SR },
+            { "120", OPTION_VAL_120_SR },
+            { "144", OPTION_VAL_144_SR },
+            { "240", OPTION_VAL_240_SR },
+            { NULL, NULL },
+        },
+        "60"
+    },
+    {
+        "shadps4_readbacks",
+        SHADPS4_READBACKS_LABEL_SR,
+        NULL,
+        SHADPS4_READBACKS_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "relaxed",  OPTION_VAL_RELAXED_SR },
+            { "precise",  OPTION_VAL_PRECISE_SR },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_direct_memory_access",
+        SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_SR,
+        NULL,
+        SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_readback_linear_images",
+        SHADPS4_READBACK_LINEAR_IMAGES_LABEL_SR,
+        NULL,
+        SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_SR,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_SR,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_SR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_SR,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_shader_cache",
+        SHADPS4_SHADER_CACHE_LABEL_SR,
+        NULL,
+        SHADPS4_SHADER_CACHE_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_show_fps",
+        SHADPS4_SHOW_FPS_LABEL_SR,
+        NULL,
+        SHADPS4_SHOW_FPS_INFO_0_SR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_volume",
+        SHADPS4_VOLUME_LABEL_SR,
+        NULL,
+        SHADPS4_VOLUME_INFO_0_SR,
+        NULL,
+        "audio",
+        {
+            { "0",   OPTION_VAL_0_SHADPS4_VOLUME_SR },
+            { "10",  OPTION_VAL_10_SHADPS4_VOLUME_SR },
+            { "20",  OPTION_VAL_20_SHADPS4_VOLUME_SR },
+            { "30",  OPTION_VAL_30_SHADPS4_VOLUME_SR },
+            { "40",  OPTION_VAL_40_SR },
+            { "50",  OPTION_VAL_50_SR },
+            { "60",  OPTION_VAL_60_SHADPS4_VOLUME_SR },
+            { "70",  OPTION_VAL_70_SR },
+            { "80",  OPTION_VAL_80_SR },
+            { "90",  OPTION_VAL_90_SHADPS4_VOLUME_SR },
+            { "100", OPTION_VAL_100_SR },
+            { "125", OPTION_VAL_125_SHADPS4_VOLUME_SR },
+            { "150", OPTION_VAL_150_SR },
+            { "200", OPTION_VAL_200_SR },
+            { "300", OPTION_VAL_300_SR },
+            { "400", OPTION_VAL_400_SR },
+            { "500", OPTION_VAL_500_SHADPS4_VOLUME_SR },
+            { NULL, NULL },
+        },
+        "100"
+    },
+    {
+        "shadps4_trophy_notifications",
+        SHADPS4_TROPHY_NOTIFICATIONS_LABEL_SR,
+        NULL,
+        SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_SR,
+        NULL,
+        "trophies",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_trophy_position",
+        SHADPS4_TROPHY_POSITION_LABEL_SR,
+        NULL,
+        SHADPS4_TROPHY_POSITION_INFO_0_SR,
+        NULL,
+        "trophies",
+        {
+            { "left", OPTION_VAL_LEFT_SR },
+            { "right", OPTION_VAL_RIGHT_SR },
+            { "top", OPTION_VAL_TOP_SR },
+            { "bottom", OPTION_VAL_BOTTOM_SR },
+            { NULL, NULL },
+        },
+        "right"
+    },
+    {
+        "shadps4_trophy_duration",
+        SHADPS4_TROPHY_DURATION_LABEL_SR,
+        NULL,
+        SHADPS4_TROPHY_DURATION_INFO_0_SR,
+        NULL,
+        "trophies",
+        {
+            { "1", OPTION_VAL_1_SHADPS4_TROPHY_DURATION_SR },
+            { "2", OPTION_VAL_2_SHADPS4_TROPHY_DURATION_SR },
+            { "3", OPTION_VAL_3_SHADPS4_TROPHY_DURATION_SR },
+            { "4", OPTION_VAL_4_SHADPS4_TROPHY_DURATION_SR },
+            { "5", OPTION_VAL_5_SHADPS4_TROPHY_DURATION_SR },
+            { "6", OPTION_VAL_6_SHADPS4_TROPHY_DURATION_SR },
+            { "7", OPTION_VAL_7_SHADPS4_TROPHY_DURATION_SR },
+            { "8", OPTION_VAL_8_SHADPS4_TROPHY_DURATION_SR },
+            { "9", OPTION_VAL_9_SHADPS4_TROPHY_DURATION_SR },
+            { "10", OPTION_VAL_10_SHADPS4_TROPHY_DURATION_SR },
+            { NULL, NULL },
+        },
+        "6"
+    },
+    {
+        "shadps4_log",
+        CATEGORY_LOGGING_LABEL_SR,
+        NULL,
+        SHADPS4_LOG_INFO_0_SR,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_log_separate",
+        SHADPS4_LOG_SEPARATE_LABEL_SR,
+        NULL,
+        SHADPS4_LOG_SEPARATE_INFO_0_SR,
+        NULL,
+        "logging",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_log_sync",
+        SHADPS4_LOG_SYNC_LABEL_SR,
+        NULL,
+        SHADPS4_LOG_SYNC_INFO_0_SR,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    { NULL, NULL, NULL, NULL, NULL, NULL, { { NULL, NULL } }, NULL },
+};
+struct retro_core_options_v2 options_sr = {
+   option_cats_sr,
+   option_defs_sr
+};
+
 /* RETRO_LANGUAGE_SV */
 
 #define CATEGORY_SYSTEM_LABEL_SV NULL
-#define CATEGORY_SYSTEM_INFO_0_SV NULL
+#define CATEGORY_SYSTEM_INFO_0_SV "Inställningar för den emulerade konsolen."
 #define CATEGORY_VIDEO_LABEL_SV NULL
-#define CATEGORY_VIDEO_INFO_0_SV NULL
-#define CATEGORY_AUDIO_LABEL_SV NULL
-#define CATEGORY_AUDIO_INFO_0_SV NULL
-#define CATEGORY_TROPHIES_LABEL_SV NULL
-#define CATEGORY_TROPHIES_INFO_0_SV NULL
-#define CATEGORY_LOGGING_LABEL_SV NULL
-#define CATEGORY_LOGGING_INFO_0_SV NULL
-#define SHADPS4_NEO_MODE_LABEL_SV NULL
-#define SHADPS4_NEO_MODE_INFO_0_SV NULL
-#define SHADPS4_CONSOLE_LANGUAGE_LABEL_SV NULL
-#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_SV NULL
-#define OPTION_VAL_1_SV NULL
-#define OPTION_VAL_18_SV NULL
-#define OPTION_VAL_21_SV NULL
-#define OPTION_VAL_23_SV NULL
-#define OPTION_VAL_14_SV NULL
-#define OPTION_VAL_6_SV NULL
-#define OPTION_VAL_12_SV NULL
-#define OPTION_VAL_22_SV NULL
-#define OPTION_VAL_2_SV NULL
-#define OPTION_VAL_4_SV NULL
-#define OPTION_VAL_25_SV NULL
-#define OPTION_VAL_24_SV NULL
-#define OPTION_VAL_29_SV NULL
-#define OPTION_VAL_5_SV NULL
-#define OPTION_VAL_0_SV NULL
-#define OPTION_VAL_9_SV NULL
-#define OPTION_VAL_15_SV NULL
-#define OPTION_VAL_16_SV NULL
-#define OPTION_VAL_17_SV NULL
-#define OPTION_VAL_7_SV NULL
-#define OPTION_VAL_26_SV NULL
-#define OPTION_VAL_8_SV NULL
-#define OPTION_VAL_11_SV NULL
-#define OPTION_VAL_20_SV NULL
-#define OPTION_VAL_3_SV NULL
-#define OPTION_VAL_13_SV NULL
-#define OPTION_VAL_27_SV NULL
-#define OPTION_VAL_10_SV NULL
-#define OPTION_VAL_19_SV NULL
-#define OPTION_VAL_30_SV NULL
-#define OPTION_VAL_28_SV NULL
-#define SHADPS4_DEV_KIT_LABEL_SV NULL
-#define SHADPS4_DEV_KIT_INFO_0_SV NULL
-#define SHADPS4_EXTRA_MEMORY_LABEL_SV NULL
-#define SHADPS4_EXTRA_MEMORY_INFO_0_SV NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_SV NULL
+#define CATEGORY_VIDEO_INFO_0_SV "Bildinställningar: storlek, uppskalning och bildrutetiming."
+#define CATEGORY_AUDIO_LABEL_SV "Ljud"
+#define CATEGORY_AUDIO_INFO_0_SV "Ljudinställningar."
+#define CATEGORY_TROPHIES_LABEL_SV "Troféer"
+#define CATEGORY_TROPHIES_INFO_0_SV "Inställningar för troféaviseringar."
+#define CATEGORY_LOGGING_LABEL_SV "Loggning"
+#define CATEGORY_LOGGING_INFO_0_SV "Inställningar för emulatorns logg."
+#define SHADPS4_NEO_MODE_LABEL_SV "PS4 Pro-läge"
+#define SHADPS4_NEO_MODE_INFO_0_SV "Kör spelet som på en PS4 Pro. Spel med Pro-stöd kan renderas med högre upplösning eller bildfrekvens; vissa spel blir mindre stabila."
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_SV "Konsolspråk"
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_SV "Systemspråket som konsolen rapporterar till spelet. Spel med stöd för språket använder det i texter och röster."
+#define OPTION_VAL_1_SV "Engelska (USA)"
+#define OPTION_VAL_18_SV "Engelska (Storbritannien)"
+#define OPTION_VAL_21_SV "Arabiska"
+#define OPTION_VAL_23_SV "Tjeckiska"
+#define OPTION_VAL_14_SV "Danska"
+#define OPTION_VAL_6_SV "Nederländska"
+#define OPTION_VAL_12_SV "Finska"
+#define OPTION_VAL_22_SV "Franska (Kanada)"
+#define OPTION_VAL_2_SV "Franska (Frankrike)"
+#define OPTION_VAL_4_SV "Tyska"
+#define OPTION_VAL_25_SV "Grekiska"
+#define OPTION_VAL_24_SV "Ungerska"
+#define OPTION_VAL_29_SV "Indonesiska"
+#define OPTION_VAL_5_SV "Italienska"
+#define OPTION_VAL_0_SV "Japanska"
+#define OPTION_VAL_9_SV "Koreanska"
+#define OPTION_VAL_15_SV "Norska (bokmål)"
+#define OPTION_VAL_16_SV "Polska"
+#define OPTION_VAL_17_SV "Portugisiska (Brasilien)"
+#define OPTION_VAL_7_SV "Portugisiska (Portugal)"
+#define OPTION_VAL_26_SV "Rumänska"
+#define OPTION_VAL_8_SV "Ryska"
+#define OPTION_VAL_11_SV "Förenklad kinesiska"
+#define OPTION_VAL_20_SV "Spanska (Latinamerika)"
+#define OPTION_VAL_3_SV "Spanska (Spanien)"
+#define OPTION_VAL_13_SV "Svenska"
+#define OPTION_VAL_27_SV "Thailändska"
+#define OPTION_VAL_10_SV "Traditionell kinesiska"
+#define OPTION_VAL_19_SV "Turkiska"
+#define OPTION_VAL_30_SV "Ukrainska"
+#define OPTION_VAL_28_SV "Vietnamesiska"
+#define SHADPS4_DEV_KIT_LABEL_SV "Utvecklingskonsolläge"
+#define SHADPS4_DEV_KIT_INFO_0_SV "Kör spelet som på en utvecklingskonsol, som har mer minne än en butiksversion. Några spel och de flesta felsökningsverktyg för homebrew-program behöver det här läget."
+#define SHADPS4_EXTRA_MEMORY_LABEL_SV "Extra minne"
+#define SHADPS4_EXTRA_MEMORY_INFO_0_SV "Ger spelet mer minne än konsolen har. Hjälper spel som får slut på minne under emulering. Låt det vara inställt på Inget annars."
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_SV "Ingen"
 #define OPTION_VAL_512_SV NULL
 #define OPTION_VAL_1024_SV NULL
 #define OPTION_VAL_2048_SV NULL
@@ -18666,28 +25584,38 @@ struct retro_core_options_v2 options_sk = {
 #define OPTION_VAL_4096_SV NULL
 #define OPTION_VAL_6144_SV NULL
 #define OPTION_VAL_8192_SV NULL
-#define SHADPS4_CONFIRM_BUTTON_LABEL_SV NULL
-#define SHADPS4_CONFIRM_BUTTON_INFO_0_SV NULL
-#define OPTION_VAL_CROSS_SV NULL
-#define OPTION_VAL_CIRCLE_SV NULL
-#define SHADPS4_NETWORK_LABEL_SV NULL
-#define SHADPS4_NETWORK_INFO_0_SV NULL
-#define SHADPS4_CONTROLLERS_LABEL_SV NULL
-#define SHADPS4_CONTROLLERS_INFO_0_SV NULL
-#define SHADPS4_SHOW_SPLASH_LABEL_SV NULL
-#define SHADPS4_SHOW_SPLASH_INFO_0_SV NULL
-#define SHADPS4_RESOLUTION_LABEL_SV NULL
-#define SHADPS4_RESOLUTION_INFO_0_SV NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_SV "Bekräftelseknapp"
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_SV "Knapplayouten som systemdialogerna använder för att bekräfta. Kryss är den västerländska layouten, cirkel den japanska."
+#define OPTION_VAL_CROSS_SV "Kors"
+#define OPTION_VAL_CIRCLE_SV "Cirkel"
+#define SHADPS4_NETWORK_LABEL_SV "Ansluten till nätverket"
+#define SHADPS4_NETWORK_INFO_0_SV "Meddelar spelet att konsolen är ansluten till ett nätverk. Vissa spel behöver det för att starta, andra väntar på nättjänster som inte finns."
+#define SHADPS4_PKG_CONTENT_LABEL_SV "PKG-innehåll"
+#define SHADPS4_PKG_CONTENT_INFO_0_SV "Så här körs ett spel som lästs in som PKG. Kör från PKG läser filerna direkt från PKG-filen och behöver inget diskutrymme. Installera packar upp spelet, dess uppdatering och extrainnehåll till systemmappen första gången och kör sedan spelet därifrån. Det går snabbare på en långsam disk eller dator, men kräver utrymme för hela spelet."
+#define OPTION_VAL_RUN_SV "Kör från PKG"
+#define OPTION_VAL_INSTALL_SV "Installera"
+#define SHADPS4_CONTROLLERS_LABEL_SV "Handkontroller"
+#define SHADPS4_CONTROLLERS_INFO_0_SV "Antalet handkontroller som är anslutna till konsolen via gränssnittets portar 1 till 4. Varje kontroll loggar in användaren med motsvarande spelarnummer, precis som när en handkontroll ansluts. Vissa spel ändrar startförloppet när fler än en handkontroll är ansluten."
+#define SHADPS4_SHOW_SPLASH_LABEL_SV "Visa startbild"
+#define SHADPS4_SHOW_SPLASH_INFO_0_SV "Visar spelets startbild medan det startar."
+#define SHADPS4_GAME_RESOLUTION_LABEL_SV "Upplösning"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_SV "Bildens storlek och spelets renderingsupplösning. Standard: spelet renderas i sin egen upplösning och bilden visas i den storleken. Vid en lägre upplösning renderas spelet i den valda storleken, vilket belastar en långsam GPU mindre; effekter som kräver full storlek kan då se fel ut. Vid en högre upplösning renderas spelet i sin egen storlek och bilden skalas upp. Kräver omstart."
+#define OPTION_VAL_DEFAULT_SV "Standard (spelets upplösning)"
+#define OPTION_VAL_320X180_SV NULL
+#define OPTION_VAL_480X270_SV NULL
+#define OPTION_VAL_640X360_SV NULL
+#define OPTION_VAL_800X450_SV NULL
+#define OPTION_VAL_960X540_SV NULL
 #define OPTION_VAL_1280X720_SV NULL
 #define OPTION_VAL_1920X1080_SV NULL
 #define OPTION_VAL_2560X1440_SV NULL
 #define OPTION_VAL_3840X2160_SV NULL
-#define SHADPS4_FSR_LABEL_SV NULL
-#define SHADPS4_FSR_INFO_0_SV NULL
-#define SHADPS4_RCAS_LABEL_SV NULL
-#define SHADPS4_RCAS_INFO_0_SV NULL
-#define SHADPS4_RCAS_ATTENUATION_LABEL_SV NULL
-#define SHADPS4_RCAS_ATTENUATION_INFO_0_SV NULL
+#define SHADPS4_FSR_LABEL_SV "FSR-uppskalning"
+#define SHADPS4_FSR_INFO_0_SV "Skalar upp spelets bild till utdataupplösningen med AMD FidelityFX Super Resolution i stället för vanlig filtrering."
+#define SHADPS4_RCAS_LABEL_SV "FSR-skärpa"
+#define SHADPS4_RCAS_INFO_0_SV "Gör bilden skarpare efter FSR-uppskalning. Har ingen effekt när FSR-uppskalning är inaktiverad."
+#define SHADPS4_RCAS_ATTENUATION_LABEL_SV "FSR-skärpa: styrka"
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_SV "Hur mycket FSR-skärpan begränsas: lägre värden ger en skarpare bild. Har ingen effekt när FSR-uppskalning är inaktiverad."
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_SV NULL
 #define OPTION_VAL_125_SV NULL
 #define OPTION_VAL_250_SV NULL
@@ -18698,30 +25626,36 @@ struct retro_core_options_v2 options_sk = {
 #define OPTION_VAL_1500_SV NULL
 #define OPTION_VAL_2000_SV NULL
 #define OPTION_VAL_3000_SV NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_SV NULL
-#define SHADPS4_VBLANK_FREQUENCY_INFO_0_SV NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_SV "VBlank-frekvens"
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_SV "Den emulerade konsolens uppdateringsfrekvens. 60 Hz är den verkliga frekvensen. Högre värden gör att vissa spel körs snabbare eller med högre bildfrekvens, men andra slutar fungera."
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_SV NULL
 #define OPTION_VAL_60_SV NULL
 #define OPTION_VAL_90_SV NULL
 #define OPTION_VAL_120_SV NULL
 #define OPTION_VAL_144_SV NULL
 #define OPTION_VAL_240_SV NULL
-#define SHADPS4_READBACKS_LABEL_SV NULL
-#define SHADPS4_READBACKS_INFO_0_SV NULL
-#define OPTION_VAL_RELAXED_SV NULL
-#define OPTION_VAL_PRECISE_SV NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_SV NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_SV NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_SV NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_SV NULL
-#define SHADPS4_SHADER_CACHE_LABEL_SV NULL
-#define SHADPS4_SHADER_CACHE_INFO_0_SV NULL
-#define SHADPS4_SHOW_FPS_LABEL_SV NULL
-#define SHADPS4_SHOW_FPS_INFO_0_SV NULL
-#define SHADPS4_VOLUME_LABEL_SV NULL
-#define SHADPS4_VOLUME_INFO_0_SV NULL
-#define OPTION_VAL_0_SHADPS4_VOLUME_SV NULL
-#define OPTION_VAL_10_SHADPS4_VOLUME_SV NULL
+#define SHADPS4_READBACKS_LABEL_SV "Återläsning från GPU"
+#define SHADPS4_READBACKS_INFO_0_SV "Kopierar det som GPU:n har ritat tillbaka till spelets minne. Vissa spel behöver det för att grafiken ska bli rätt, men det sänker hastigheten. Exakt är långsammare och mer noggrant än Avslappnat."
+#define OPTION_VAL_RELAXED_SV "Avslappnad"
+#define OPTION_VAL_PRECISE_SV "Exakt"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_SV "Direkt minnesåtkomst"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_SV "Låter shaders läsa spelets minne direkt. Rättar grafiken i vissa spel, men kan få andra att krascha."
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_SV "Återläsning av linjära bilder"
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_SV "Kopierar bilder som GPU:n har ritat tillbaka till spelets minne när spelet läser dem. Rättar grafiken i vissa spel, men sänker hastigheten."
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_SV "Kopiera GPU-buffertar"
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_SV "Kopierar spelets kommandobuffertar när de skickas, så att spelet inte kan skriva över en bildruta som emulatorn ännu inte har ritat. Utan detta kan vissa spel stanna vid en bildväxling i fel ordning. Sänker hastigheten något."
+#define SHADPS4_EXACT_FLAGS_LABEL_SV "Exakta CPU-flaggor"
+#define SHADPS4_EXACT_FLAGS_INFO_0_SV "På ARM översätts emulatorns x86-64-kod medan spelet körs. När detta är aktiverat beräknas processorns flaggor exakt, vilket vissa spel behöver: utan dem förblir musiken i Sonic Mania tyst. Av är snabbare. Börjar gälla när spelet startas."
+#define SHADPS4_GPU_FRAMES_LABEL_SV "Överlämning av GPU-bildruta"
+#define SHADPS4_GPU_FRAMES_INFO_0_SV "Visar färdiga bildrutor direkt från GPU:n i stället för att kopiera varje bildruta via systemminnet. Det minskar belastningen vid höga utdataupplösningar. Kräver gränssnittets Vulkan-videodrivrutin. Om det inte fungerar förblir bilden svart och ett meddelande visas."
+#define SHADPS4_SHADER_CACHE_LABEL_SV "Shadercache"
+#define SHADPS4_SHADER_CACHE_INFO_0_SV "Sparar kompilerade shaderpipelines på disken, så att spelet hackar mindre nästa gång det startas."
+#define SHADPS4_SHOW_FPS_LABEL_SV "Visa FPS-räknare"
+#define SHADPS4_SHOW_FPS_INFO_0_SV "Visar emulatorns egen bildfrekvensräknare i bilden."
+#define SHADPS4_VOLUME_LABEL_SV "Volym"
+#define SHADPS4_VOLUME_INFO_0_SV "Spelets ljudvolym före gränssnittets egen volym. Över 100 % förstärks ljudet och kan förvrängas."
+#define OPTION_VAL_0_SHADPS4_VOLUME_SV "0 %"
+#define OPTION_VAL_10_SHADPS4_VOLUME_SV "10 %"
 #define OPTION_VAL_20_SHADPS4_VOLUME_SV NULL
 #define OPTION_VAL_30_SHADPS4_VOLUME_SV NULL
 #define OPTION_VAL_40_SV NULL
@@ -18737,16 +25671,16 @@ struct retro_core_options_v2 options_sk = {
 #define OPTION_VAL_300_SV NULL
 #define OPTION_VAL_400_SV NULL
 #define OPTION_VAL_500_SHADPS4_VOLUME_SV NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_SV NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_SV NULL
-#define SHADPS4_TROPHY_POSITION_LABEL_SV NULL
-#define SHADPS4_TROPHY_POSITION_INFO_0_SV NULL
-#define OPTION_VAL_LEFT_SV NULL
-#define OPTION_VAL_RIGHT_SV NULL
-#define OPTION_VAL_TOP_SV NULL
-#define OPTION_VAL_BOTTOM_SV NULL
-#define SHADPS4_TROPHY_DURATION_LABEL_SV NULL
-#define SHADPS4_TROPHY_DURATION_INFO_0_SV NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_SV "Troféaviseringar"
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_SV "Visar en avisering i bilden när en trofé låses upp."
+#define SHADPS4_TROPHY_POSITION_LABEL_SV "Troféaviseringarnas position"
+#define SHADPS4_TROPHY_POSITION_INFO_0_SV "På vilken sida av bilden troféaviseringarna visas."
+#define OPTION_VAL_LEFT_SV "Vänster"
+#define OPTION_VAL_RIGHT_SV "Höger"
+#define OPTION_VAL_TOP_SV "Toppen"
+#define OPTION_VAL_BOTTOM_SV "Underkant"
+#define SHADPS4_TROPHY_DURATION_LABEL_SV "Troféaviseringarnas varaktighet"
+#define SHADPS4_TROPHY_DURATION_INFO_0_SV "Hur länge en troféavisering visas i bilden."
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_SV NULL
 #define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_SV NULL
 #define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_SV NULL
@@ -18757,11 +25691,11 @@ struct retro_core_options_v2 options_sk = {
 #define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_SV NULL
 #define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_SV NULL
 #define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_SV NULL
-#define SHADPS4_LOG_INFO_0_SV NULL
-#define SHADPS4_LOG_SEPARATE_LABEL_SV NULL
-#define SHADPS4_LOG_SEPARATE_INFO_0_SV NULL
-#define SHADPS4_LOG_SYNC_LABEL_SV NULL
-#define SHADPS4_LOG_SYNC_INFO_0_SV NULL
+#define SHADPS4_LOG_INFO_0_SV "Skriver emulatorns logg till system/shadPS4/log/. Om loggningen stängs av kan hastigheten öka något. En logg behövs för att rapportera problem."
+#define SHADPS4_LOG_SEPARATE_LABEL_SV "Separata loggfiler"
+#define SHADPS4_LOG_SEPARATE_INFO_0_SV "Skriver varje spels logg till en egen fil med spelets ID som namn i stället för till en enda shadps4.log."
+#define SHADPS4_LOG_SYNC_LABEL_SV "Loggsynkronisering"
+#define SHADPS4_LOG_SYNC_INFO_0_SV "Skriver varje loggrad direkt så att inga rader går förlorade vid en krasch. När synkroniseringen är avstängd skrivs loggen i bakgrunden, vilket går snabbare."
 
 struct retro_core_option_v2_category option_cats_sv[] = {
     {
@@ -18912,6 +25846,20 @@ struct retro_core_option_v2_definition option_defs_sv[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_SV,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_SV,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_SV },
+            { "install", OPTION_VAL_INSTALL_SV },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_SV,
         NULL,
@@ -18942,20 +25890,26 @@ struct retro_core_option_v2_definition option_defs_sv[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_SV,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_SV,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_SV,
+        SHADPS4_GAME_RESOLUTION_INFO_0_SV,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_SV },
+            { "320x180",   OPTION_VAL_320X180_SV },
+            { "480x270",   OPTION_VAL_480X270_SV },
+            { "640x360",   OPTION_VAL_640X360_SV },
+            { "800x450",   OPTION_VAL_800X450_SV },
+            { "960x540",   OPTION_VAL_960X540_SV },
             { "1280x720",  OPTION_VAL_1280X720_SV },
             { "1920x1080", OPTION_VAL_1920X1080_SV },
             { "2560x1440", OPTION_VAL_2560X1440_SV },
             { "3840x2160", OPTION_VAL_3840X2160_SV },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -19059,6 +26013,59 @@ struct retro_core_option_v2_definition option_defs_sv[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_SV,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_SV,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_SV,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_SV,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_SV,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_SV,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_SV,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_SV,
         NULL,
         "video",
         {
@@ -19226,17 +26233,725 @@ struct retro_core_options_v2 options_sv = {
    option_defs_sv
 };
 
+/* RETRO_LANGUAGE_TH */
+
+#define CATEGORY_SYSTEM_LABEL_TH "ระบบ"
+#define CATEGORY_SYSTEM_INFO_0_TH NULL
+#define CATEGORY_VIDEO_LABEL_TH "วิดีโอ"
+#define CATEGORY_VIDEO_INFO_0_TH NULL
+#define CATEGORY_AUDIO_LABEL_TH "เสียง"
+#define CATEGORY_AUDIO_INFO_0_TH NULL
+#define CATEGORY_TROPHIES_LABEL_TH NULL
+#define CATEGORY_TROPHIES_INFO_0_TH NULL
+#define CATEGORY_LOGGING_LABEL_TH "การบันทึกข้อมูล"
+#define CATEGORY_LOGGING_INFO_0_TH NULL
+#define SHADPS4_NEO_MODE_LABEL_TH NULL
+#define SHADPS4_NEO_MODE_INFO_0_TH NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_TH NULL
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_TH NULL
+#define OPTION_VAL_1_TH NULL
+#define OPTION_VAL_18_TH NULL
+#define OPTION_VAL_21_TH NULL
+#define OPTION_VAL_23_TH NULL
+#define OPTION_VAL_14_TH NULL
+#define OPTION_VAL_6_TH NULL
+#define OPTION_VAL_12_TH NULL
+#define OPTION_VAL_22_TH NULL
+#define OPTION_VAL_2_TH NULL
+#define OPTION_VAL_4_TH "เยอรมัน"
+#define OPTION_VAL_25_TH NULL
+#define OPTION_VAL_24_TH NULL
+#define OPTION_VAL_29_TH NULL
+#define OPTION_VAL_5_TH "อิตาลี"
+#define OPTION_VAL_0_TH "ญี่ปุ่น"
+#define OPTION_VAL_9_TH NULL
+#define OPTION_VAL_15_TH NULL
+#define OPTION_VAL_16_TH NULL
+#define OPTION_VAL_17_TH NULL
+#define OPTION_VAL_7_TH NULL
+#define OPTION_VAL_26_TH NULL
+#define OPTION_VAL_8_TH NULL
+#define OPTION_VAL_11_TH NULL
+#define OPTION_VAL_20_TH NULL
+#define OPTION_VAL_3_TH NULL
+#define OPTION_VAL_13_TH NULL
+#define OPTION_VAL_27_TH NULL
+#define OPTION_VAL_10_TH NULL
+#define OPTION_VAL_19_TH NULL
+#define OPTION_VAL_30_TH NULL
+#define OPTION_VAL_28_TH NULL
+#define SHADPS4_DEV_KIT_LABEL_TH NULL
+#define SHADPS4_DEV_KIT_INFO_0_TH NULL
+#define SHADPS4_EXTRA_MEMORY_LABEL_TH NULL
+#define SHADPS4_EXTRA_MEMORY_INFO_0_TH NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_TH "ไม่แชร์อินพุต"
+#define OPTION_VAL_512_TH NULL
+#define OPTION_VAL_1024_TH NULL
+#define OPTION_VAL_2048_TH NULL
+#define OPTION_VAL_3072_TH NULL
+#define OPTION_VAL_4096_TH NULL
+#define OPTION_VAL_6144_TH NULL
+#define OPTION_VAL_8192_TH NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_TH NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_TH NULL
+#define OPTION_VAL_CROSS_TH "กากบาท"
+#define OPTION_VAL_CIRCLE_TH NULL
+#define SHADPS4_NETWORK_LABEL_TH NULL
+#define SHADPS4_NETWORK_INFO_0_TH NULL
+#define SHADPS4_PKG_CONTENT_LABEL_TH NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_TH NULL
+#define OPTION_VAL_RUN_TH NULL
+#define OPTION_VAL_INSTALL_TH NULL
+#define SHADPS4_CONTROLLERS_LABEL_TH NULL
+#define SHADPS4_CONTROLLERS_INFO_0_TH NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_TH NULL
+#define SHADPS4_SHOW_SPLASH_INFO_0_TH NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_TH "ความละเอียด"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_TH NULL
+#define OPTION_VAL_DEFAULT_TH NULL
+#define OPTION_VAL_320X180_TH NULL
+#define OPTION_VAL_480X270_TH NULL
+#define OPTION_VAL_640X360_TH NULL
+#define OPTION_VAL_800X450_TH NULL
+#define OPTION_VAL_960X540_TH NULL
+#define OPTION_VAL_1280X720_TH NULL
+#define OPTION_VAL_1920X1080_TH NULL
+#define OPTION_VAL_2560X1440_TH NULL
+#define OPTION_VAL_3840X2160_TH NULL
+#define SHADPS4_FSR_LABEL_TH NULL
+#define SHADPS4_FSR_INFO_0_TH NULL
+#define SHADPS4_RCAS_LABEL_TH NULL
+#define SHADPS4_RCAS_INFO_0_TH NULL
+#define SHADPS4_RCAS_ATTENUATION_LABEL_TH NULL
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_TH NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_TH NULL
+#define OPTION_VAL_125_TH NULL
+#define OPTION_VAL_250_TH NULL
+#define OPTION_VAL_375_TH NULL
+#define OPTION_VAL_500_TH NULL
+#define OPTION_VAL_750_TH NULL
+#define OPTION_VAL_1000_TH NULL
+#define OPTION_VAL_1500_TH NULL
+#define OPTION_VAL_2000_TH NULL
+#define OPTION_VAL_3000_TH NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_TH NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_TH NULL
+#define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_TH NULL
+#define OPTION_VAL_60_TH NULL
+#define OPTION_VAL_90_TH NULL
+#define OPTION_VAL_120_TH NULL
+#define OPTION_VAL_144_TH NULL
+#define OPTION_VAL_240_TH NULL
+#define SHADPS4_READBACKS_LABEL_TH NULL
+#define SHADPS4_READBACKS_INFO_0_TH NULL
+#define OPTION_VAL_RELAXED_TH "ผ่อนคลาย"
+#define OPTION_VAL_PRECISE_TH NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_TH NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_TH NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_TH NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_TH NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_TH NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_TH NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_TH NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_TH NULL
+#define SHADPS4_GPU_FRAMES_LABEL_TH NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_TH NULL
+#define SHADPS4_SHADER_CACHE_LABEL_TH NULL
+#define SHADPS4_SHADER_CACHE_INFO_0_TH NULL
+#define SHADPS4_SHOW_FPS_LABEL_TH NULL
+#define SHADPS4_SHOW_FPS_INFO_0_TH NULL
+#define SHADPS4_VOLUME_LABEL_TH "ระดับเสียง"
+#define SHADPS4_VOLUME_INFO_0_TH NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_TH NULL
+#define OPTION_VAL_10_SHADPS4_VOLUME_TH NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_TH NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_TH NULL
+#define OPTION_VAL_40_TH NULL
+#define OPTION_VAL_50_TH NULL
+#define OPTION_VAL_60_SHADPS4_VOLUME_TH NULL
+#define OPTION_VAL_70_TH NULL
+#define OPTION_VAL_80_TH NULL
+#define OPTION_VAL_90_SHADPS4_VOLUME_TH NULL
+#define OPTION_VAL_100_TH NULL
+#define OPTION_VAL_125_SHADPS4_VOLUME_TH NULL
+#define OPTION_VAL_150_TH NULL
+#define OPTION_VAL_200_TH NULL
+#define OPTION_VAL_300_TH NULL
+#define OPTION_VAL_400_TH NULL
+#define OPTION_VAL_500_SHADPS4_VOLUME_TH NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_TH NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_TH NULL
+#define SHADPS4_TROPHY_POSITION_LABEL_TH NULL
+#define SHADPS4_TROPHY_POSITION_INFO_0_TH NULL
+#define OPTION_VAL_LEFT_TH NULL
+#define OPTION_VAL_RIGHT_TH NULL
+#define OPTION_VAL_TOP_TH "บน"
+#define OPTION_VAL_BOTTOM_TH "ด้านล่าง"
+#define SHADPS4_TROPHY_DURATION_LABEL_TH NULL
+#define SHADPS4_TROPHY_DURATION_INFO_0_TH NULL
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_TH NULL
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_TH NULL
+#define SHADPS4_LOG_INFO_0_TH NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_TH NULL
+#define SHADPS4_LOG_SEPARATE_INFO_0_TH NULL
+#define SHADPS4_LOG_SYNC_LABEL_TH NULL
+#define SHADPS4_LOG_SYNC_INFO_0_TH NULL
+
+struct retro_core_option_v2_category option_cats_th[] = {
+    {
+        "system",
+        CATEGORY_SYSTEM_LABEL_TH,
+        CATEGORY_SYSTEM_INFO_0_TH
+    },
+    {
+        "video",
+        CATEGORY_VIDEO_LABEL_TH,
+        CATEGORY_VIDEO_INFO_0_TH
+    },
+    {
+        "audio",
+        CATEGORY_AUDIO_LABEL_TH,
+        CATEGORY_AUDIO_INFO_0_TH
+    },
+    {
+        "trophies",
+        CATEGORY_TROPHIES_LABEL_TH,
+        CATEGORY_TROPHIES_INFO_0_TH
+    },
+    {
+        "logging",
+        CATEGORY_LOGGING_LABEL_TH,
+        CATEGORY_LOGGING_INFO_0_TH
+    },
+    { NULL, NULL, NULL },
+};
+struct retro_core_option_v2_definition option_defs_th[] = {
+    {
+        "shadps4_neo_mode",
+        SHADPS4_NEO_MODE_LABEL_TH,
+        NULL,
+        SHADPS4_NEO_MODE_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_console_language",
+        SHADPS4_CONSOLE_LANGUAGE_LABEL_TH,
+        NULL,
+        SHADPS4_CONSOLE_LANGUAGE_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "1", OPTION_VAL_1_TH },
+            { "18", OPTION_VAL_18_TH },
+            { "21", OPTION_VAL_21_TH },
+            { "23", OPTION_VAL_23_TH },
+            { "14", OPTION_VAL_14_TH },
+            { "6", OPTION_VAL_6_TH },
+            { "12", OPTION_VAL_12_TH },
+            { "22", OPTION_VAL_22_TH },
+            { "2", OPTION_VAL_2_TH },
+            { "4", OPTION_VAL_4_TH },
+            { "25", OPTION_VAL_25_TH },
+            { "24", OPTION_VAL_24_TH },
+            { "29", OPTION_VAL_29_TH },
+            { "5", OPTION_VAL_5_TH },
+            { "0", OPTION_VAL_0_TH },
+            { "9", OPTION_VAL_9_TH },
+            { "15", OPTION_VAL_15_TH },
+            { "16", OPTION_VAL_16_TH },
+            { "17", OPTION_VAL_17_TH },
+            { "7", OPTION_VAL_7_TH },
+            { "26", OPTION_VAL_26_TH },
+            { "8", OPTION_VAL_8_TH },
+            { "11", OPTION_VAL_11_TH },
+            { "20", OPTION_VAL_20_TH },
+            { "3", OPTION_VAL_3_TH },
+            { "13", OPTION_VAL_13_TH },
+            { "27", OPTION_VAL_27_TH },
+            { "10", OPTION_VAL_10_TH },
+            { "19", OPTION_VAL_19_TH },
+            { "30", OPTION_VAL_30_TH },
+            { "28", OPTION_VAL_28_TH },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_dev_kit",
+        SHADPS4_DEV_KIT_LABEL_TH,
+        NULL,
+        SHADPS4_DEV_KIT_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_extra_memory",
+        SHADPS4_EXTRA_MEMORY_LABEL_TH,
+        NULL,
+        SHADPS4_EXTRA_MEMORY_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_TH },
+            { "512", OPTION_VAL_512_TH },
+            { "1024", OPTION_VAL_1024_TH },
+            { "2048", OPTION_VAL_2048_TH },
+            { "3072", OPTION_VAL_3072_TH },
+            { "4096", OPTION_VAL_4096_TH },
+            { "6144", OPTION_VAL_6144_TH },
+            { "8192", OPTION_VAL_8192_TH },
+            { NULL, NULL },
+        },
+        "0"
+    },
+    {
+        "shadps4_confirm_button",
+        SHADPS4_CONFIRM_BUTTON_LABEL_TH,
+        NULL,
+        SHADPS4_CONFIRM_BUTTON_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "cross",  OPTION_VAL_CROSS_TH },
+            { "circle", OPTION_VAL_CIRCLE_TH },
+            { NULL, NULL },
+        },
+        "cross"
+    },
+    {
+        "shadps4_network",
+        SHADPS4_NETWORK_LABEL_TH,
+        NULL,
+        SHADPS4_NETWORK_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_TH,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_TH },
+            { "install", OPTION_VAL_INSTALL_TH },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
+        "shadps4_controllers",
+        SHADPS4_CONTROLLERS_LABEL_TH,
+        NULL,
+        SHADPS4_CONTROLLERS_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "1", NULL },
+            { "2", NULL },
+            { "3", NULL },
+            { "4", NULL },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_show_splash",
+        SHADPS4_SHOW_SPLASH_LABEL_TH,
+        NULL,
+        SHADPS4_SHOW_SPLASH_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_TH,
+        NULL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "default",   OPTION_VAL_DEFAULT_TH },
+            { "320x180",   OPTION_VAL_320X180_TH },
+            { "480x270",   OPTION_VAL_480X270_TH },
+            { "640x360",   OPTION_VAL_640X360_TH },
+            { "800x450",   OPTION_VAL_800X450_TH },
+            { "960x540",   OPTION_VAL_960X540_TH },
+            { "1280x720",  OPTION_VAL_1280X720_TH },
+            { "1920x1080", OPTION_VAL_1920X1080_TH },
+            { "2560x1440", OPTION_VAL_2560X1440_TH },
+            { "3840x2160", OPTION_VAL_3840X2160_TH },
+            { NULL, NULL },
+        },
+        "default"
+    },
+    {
+        "shadps4_fsr",
+        SHADPS4_FSR_LABEL_TH,
+        NULL,
+        SHADPS4_FSR_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_rcas",
+        SHADPS4_RCAS_LABEL_TH,
+        NULL,
+        SHADPS4_RCAS_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "enabled",  NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_rcas_attenuation",
+        SHADPS4_RCAS_ATTENUATION_LABEL_TH,
+        NULL,
+        SHADPS4_RCAS_ATTENUATION_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_TH },
+            { "125", OPTION_VAL_125_TH },
+            { "250", OPTION_VAL_250_TH },
+            { "375", OPTION_VAL_375_TH },
+            { "500", OPTION_VAL_500_TH },
+            { "750", OPTION_VAL_750_TH },
+            { "1000", OPTION_VAL_1000_TH },
+            { "1500", OPTION_VAL_1500_TH },
+            { "2000", OPTION_VAL_2000_TH },
+            { "3000", OPTION_VAL_3000_TH },
+            { NULL, NULL },
+        },
+        "250"
+    },
+    {
+        "shadps4_vblank_frequency",
+        SHADPS4_VBLANK_FREQUENCY_LABEL_TH,
+        NULL,
+        SHADPS4_VBLANK_FREQUENCY_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "30",  OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_TH },
+            { "60",  OPTION_VAL_60_TH },
+            { "90",  OPTION_VAL_90_TH },
+            { "120", OPTION_VAL_120_TH },
+            { "144", OPTION_VAL_144_TH },
+            { "240", OPTION_VAL_240_TH },
+            { NULL, NULL },
+        },
+        "60"
+    },
+    {
+        "shadps4_readbacks",
+        SHADPS4_READBACKS_LABEL_TH,
+        NULL,
+        SHADPS4_READBACKS_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "relaxed",  OPTION_VAL_RELAXED_TH },
+            { "precise",  OPTION_VAL_PRECISE_TH },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_direct_memory_access",
+        SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_TH,
+        NULL,
+        SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_readback_linear_images",
+        SHADPS4_READBACK_LINEAR_IMAGES_LABEL_TH,
+        NULL,
+        SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_TH,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_TH,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_TH,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_TH,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_shader_cache",
+        SHADPS4_SHADER_CACHE_LABEL_TH,
+        NULL,
+        SHADPS4_SHADER_CACHE_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_show_fps",
+        SHADPS4_SHOW_FPS_LABEL_TH,
+        NULL,
+        SHADPS4_SHOW_FPS_INFO_0_TH,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_volume",
+        SHADPS4_VOLUME_LABEL_TH,
+        NULL,
+        SHADPS4_VOLUME_INFO_0_TH,
+        NULL,
+        "audio",
+        {
+            { "0",   OPTION_VAL_0_SHADPS4_VOLUME_TH },
+            { "10",  OPTION_VAL_10_SHADPS4_VOLUME_TH },
+            { "20",  OPTION_VAL_20_SHADPS4_VOLUME_TH },
+            { "30",  OPTION_VAL_30_SHADPS4_VOLUME_TH },
+            { "40",  OPTION_VAL_40_TH },
+            { "50",  OPTION_VAL_50_TH },
+            { "60",  OPTION_VAL_60_SHADPS4_VOLUME_TH },
+            { "70",  OPTION_VAL_70_TH },
+            { "80",  OPTION_VAL_80_TH },
+            { "90",  OPTION_VAL_90_SHADPS4_VOLUME_TH },
+            { "100", OPTION_VAL_100_TH },
+            { "125", OPTION_VAL_125_SHADPS4_VOLUME_TH },
+            { "150", OPTION_VAL_150_TH },
+            { "200", OPTION_VAL_200_TH },
+            { "300", OPTION_VAL_300_TH },
+            { "400", OPTION_VAL_400_TH },
+            { "500", OPTION_VAL_500_SHADPS4_VOLUME_TH },
+            { NULL, NULL },
+        },
+        "100"
+    },
+    {
+        "shadps4_trophy_notifications",
+        SHADPS4_TROPHY_NOTIFICATIONS_LABEL_TH,
+        NULL,
+        SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_TH,
+        NULL,
+        "trophies",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_trophy_position",
+        SHADPS4_TROPHY_POSITION_LABEL_TH,
+        NULL,
+        SHADPS4_TROPHY_POSITION_INFO_0_TH,
+        NULL,
+        "trophies",
+        {
+            { "left", OPTION_VAL_LEFT_TH },
+            { "right", OPTION_VAL_RIGHT_TH },
+            { "top", OPTION_VAL_TOP_TH },
+            { "bottom", OPTION_VAL_BOTTOM_TH },
+            { NULL, NULL },
+        },
+        "right"
+    },
+    {
+        "shadps4_trophy_duration",
+        SHADPS4_TROPHY_DURATION_LABEL_TH,
+        NULL,
+        SHADPS4_TROPHY_DURATION_INFO_0_TH,
+        NULL,
+        "trophies",
+        {
+            { "1", OPTION_VAL_1_SHADPS4_TROPHY_DURATION_TH },
+            { "2", OPTION_VAL_2_SHADPS4_TROPHY_DURATION_TH },
+            { "3", OPTION_VAL_3_SHADPS4_TROPHY_DURATION_TH },
+            { "4", OPTION_VAL_4_SHADPS4_TROPHY_DURATION_TH },
+            { "5", OPTION_VAL_5_SHADPS4_TROPHY_DURATION_TH },
+            { "6", OPTION_VAL_6_SHADPS4_TROPHY_DURATION_TH },
+            { "7", OPTION_VAL_7_SHADPS4_TROPHY_DURATION_TH },
+            { "8", OPTION_VAL_8_SHADPS4_TROPHY_DURATION_TH },
+            { "9", OPTION_VAL_9_SHADPS4_TROPHY_DURATION_TH },
+            { "10", OPTION_VAL_10_SHADPS4_TROPHY_DURATION_TH },
+            { NULL, NULL },
+        },
+        "6"
+    },
+    {
+        "shadps4_log",
+        CATEGORY_LOGGING_LABEL_TH,
+        NULL,
+        SHADPS4_LOG_INFO_0_TH,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_log_separate",
+        SHADPS4_LOG_SEPARATE_LABEL_TH,
+        NULL,
+        SHADPS4_LOG_SEPARATE_INFO_0_TH,
+        NULL,
+        "logging",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_log_sync",
+        SHADPS4_LOG_SYNC_LABEL_TH,
+        NULL,
+        SHADPS4_LOG_SYNC_INFO_0_TH,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    { NULL, NULL, NULL, NULL, NULL, NULL, { { NULL, NULL } }, NULL },
+};
+struct retro_core_options_v2 options_th = {
+   option_cats_th,
+   option_defs_th
+};
+
 /* RETRO_LANGUAGE_TR */
 
-#define CATEGORY_SYSTEM_LABEL_TR NULL
+#define CATEGORY_SYSTEM_LABEL_TR "Sistem"
 #define CATEGORY_SYSTEM_INFO_0_TR NULL
 #define CATEGORY_VIDEO_LABEL_TR NULL
 #define CATEGORY_VIDEO_INFO_0_TR NULL
-#define CATEGORY_AUDIO_LABEL_TR NULL
+#define CATEGORY_AUDIO_LABEL_TR "Ses"
 #define CATEGORY_AUDIO_INFO_0_TR NULL
 #define CATEGORY_TROPHIES_LABEL_TR NULL
 #define CATEGORY_TROPHIES_INFO_0_TR NULL
-#define CATEGORY_LOGGING_LABEL_TR NULL
+#define CATEGORY_LOGGING_LABEL_TR "Günlükler"
 #define CATEGORY_LOGGING_INFO_0_TR NULL
 #define SHADPS4_NEO_MODE_LABEL_TR NULL
 #define SHADPS4_NEO_MODE_INFO_0_TR NULL
@@ -19251,12 +26966,12 @@ struct retro_core_options_v2 options_sv = {
 #define OPTION_VAL_12_TR NULL
 #define OPTION_VAL_22_TR NULL
 #define OPTION_VAL_2_TR NULL
-#define OPTION_VAL_4_TR NULL
+#define OPTION_VAL_4_TR "Almanca"
 #define OPTION_VAL_25_TR NULL
 #define OPTION_VAL_24_TR NULL
 #define OPTION_VAL_29_TR NULL
-#define OPTION_VAL_5_TR NULL
-#define OPTION_VAL_0_TR NULL
+#define OPTION_VAL_5_TR "İtalyanca"
+#define OPTION_VAL_0_TR "Japonca"
 #define OPTION_VAL_9_TR NULL
 #define OPTION_VAL_15_TR NULL
 #define OPTION_VAL_16_TR NULL
@@ -19277,7 +26992,7 @@ struct retro_core_options_v2 options_sv = {
 #define SHADPS4_DEV_KIT_INFO_0_TR NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_TR NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_TR NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_TR NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_TR "Yok"
 #define OPTION_VAL_512_TR NULL
 #define OPTION_VAL_1024_TR NULL
 #define OPTION_VAL_2048_TR NULL
@@ -19287,16 +27002,26 @@ struct retro_core_options_v2 options_sv = {
 #define OPTION_VAL_8192_TR NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_TR NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_TR NULL
-#define OPTION_VAL_CROSS_TR NULL
+#define OPTION_VAL_CROSS_TR "Çarpı"
 #define OPTION_VAL_CIRCLE_TR NULL
 #define SHADPS4_NETWORK_LABEL_TR NULL
 #define SHADPS4_NETWORK_INFO_0_TR NULL
+#define SHADPS4_PKG_CONTENT_LABEL_TR NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_TR NULL
+#define OPTION_VAL_RUN_TR NULL
+#define OPTION_VAL_INSTALL_TR NULL
 #define SHADPS4_CONTROLLERS_LABEL_TR NULL
 #define SHADPS4_CONTROLLERS_INFO_0_TR NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_TR NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_TR NULL
-#define SHADPS4_RESOLUTION_LABEL_TR NULL
-#define SHADPS4_RESOLUTION_INFO_0_TR NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_TR NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_TR NULL
+#define OPTION_VAL_DEFAULT_TR NULL
+#define OPTION_VAL_320X180_TR NULL
+#define OPTION_VAL_480X270_TR NULL
+#define OPTION_VAL_640X360_TR NULL
+#define OPTION_VAL_800X450_TR NULL
+#define OPTION_VAL_960X540_TR NULL
 #define OPTION_VAL_1280X720_TR NULL
 #define OPTION_VAL_1920X1080_TR NULL
 #define OPTION_VAL_2560X1440_TR NULL
@@ -19333,37 +27058,43 @@ struct retro_core_options_v2 options_sv = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_TR NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_TR NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_TR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_TR NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_TR NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_TR NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_TR NULL
+#define SHADPS4_GPU_FRAMES_LABEL_TR NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_TR NULL
 #define SHADPS4_SHADER_CACHE_LABEL_TR NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_TR NULL
 #define SHADPS4_SHOW_FPS_LABEL_TR NULL
 #define SHADPS4_SHOW_FPS_INFO_0_TR NULL
-#define SHADPS4_VOLUME_LABEL_TR NULL
+#define SHADPS4_VOLUME_LABEL_TR "Ses"
 #define SHADPS4_VOLUME_INFO_0_TR NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_TR NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_TR NULL
-#define OPTION_VAL_20_SHADPS4_VOLUME_TR NULL
-#define OPTION_VAL_30_SHADPS4_VOLUME_TR NULL
-#define OPTION_VAL_40_TR NULL
-#define OPTION_VAL_50_TR NULL
-#define OPTION_VAL_60_SHADPS4_VOLUME_TR NULL
-#define OPTION_VAL_70_TR NULL
-#define OPTION_VAL_80_TR NULL
-#define OPTION_VAL_90_SHADPS4_VOLUME_TR NULL
-#define OPTION_VAL_100_TR NULL
-#define OPTION_VAL_125_SHADPS4_VOLUME_TR NULL
-#define OPTION_VAL_150_TR NULL
-#define OPTION_VAL_200_TR NULL
-#define OPTION_VAL_300_TR NULL
-#define OPTION_VAL_400_TR NULL
-#define OPTION_VAL_500_SHADPS4_VOLUME_TR NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_TR "%20"
+#define OPTION_VAL_30_SHADPS4_VOLUME_TR "%30"
+#define OPTION_VAL_40_TR "%40"
+#define OPTION_VAL_50_TR "%50"
+#define OPTION_VAL_60_SHADPS4_VOLUME_TR "%60"
+#define OPTION_VAL_70_TR "%70"
+#define OPTION_VAL_80_TR "%80"
+#define OPTION_VAL_90_SHADPS4_VOLUME_TR "%90"
+#define OPTION_VAL_100_TR "%100"
+#define OPTION_VAL_125_SHADPS4_VOLUME_TR "%125"
+#define OPTION_VAL_150_TR "%150"
+#define OPTION_VAL_200_TR "%200"
+#define OPTION_VAL_300_TR "%300"
+#define OPTION_VAL_400_TR "%400"
+#define OPTION_VAL_500_SHADPS4_VOLUME_TR "%500"
 #define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_TR NULL
 #define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_TR NULL
 #define SHADPS4_TROPHY_POSITION_LABEL_TR NULL
 #define SHADPS4_TROPHY_POSITION_INFO_0_TR NULL
 #define OPTION_VAL_LEFT_TR NULL
 #define OPTION_VAL_RIGHT_TR NULL
-#define OPTION_VAL_TOP_TR NULL
-#define OPTION_VAL_BOTTOM_TR NULL
+#define OPTION_VAL_TOP_TR "Üst"
+#define OPTION_VAL_BOTTOM_TR "Alt"
 #define SHADPS4_TROPHY_DURATION_LABEL_TR NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_TR NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_TR NULL
@@ -19531,6 +27262,20 @@ struct retro_core_option_v2_definition option_defs_tr[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_TR,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_TR,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_TR },
+            { "install", OPTION_VAL_INSTALL_TR },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_TR,
         NULL,
@@ -19561,20 +27306,26 @@ struct retro_core_option_v2_definition option_defs_tr[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_TR,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_TR,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_TR,
+        SHADPS4_GAME_RESOLUTION_INFO_0_TR,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_TR },
+            { "320x180",   OPTION_VAL_320X180_TR },
+            { "480x270",   OPTION_VAL_480X270_TR },
+            { "640x360",   OPTION_VAL_640X360_TR },
+            { "800x450",   OPTION_VAL_800X450_TR },
+            { "960x540",   OPTION_VAL_960X540_TR },
             { "1280x720",  OPTION_VAL_1280X720_TR },
             { "1920x1080", OPTION_VAL_1920X1080_TR },
             { "2560x1440", OPTION_VAL_2560X1440_TR },
             { "3840x2160", OPTION_VAL_3840X2160_TR },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -19678,6 +27429,59 @@ struct retro_core_option_v2_definition option_defs_tr[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_TR,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_TR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_TR,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_TR,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_TR,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_TR,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_TR,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_TR,
         NULL,
         "video",
         {
@@ -19845,17 +27649,725 @@ struct retro_core_options_v2 options_tr = {
    option_defs_tr
 };
 
+/* RETRO_LANGUAGE_TT */
+
+#define CATEGORY_SYSTEM_LABEL_TT NULL
+#define CATEGORY_SYSTEM_INFO_0_TT NULL
+#define CATEGORY_VIDEO_LABEL_TT "Видео"
+#define CATEGORY_VIDEO_INFO_0_TT NULL
+#define CATEGORY_AUDIO_LABEL_TT "Аудио"
+#define CATEGORY_AUDIO_INFO_0_TT NULL
+#define CATEGORY_TROPHIES_LABEL_TT NULL
+#define CATEGORY_TROPHIES_INFO_0_TT NULL
+#define CATEGORY_LOGGING_LABEL_TT NULL
+#define CATEGORY_LOGGING_INFO_0_TT NULL
+#define SHADPS4_NEO_MODE_LABEL_TT NULL
+#define SHADPS4_NEO_MODE_INFO_0_TT NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_TT NULL
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_TT NULL
+#define OPTION_VAL_1_TT NULL
+#define OPTION_VAL_18_TT NULL
+#define OPTION_VAL_21_TT NULL
+#define OPTION_VAL_23_TT NULL
+#define OPTION_VAL_14_TT NULL
+#define OPTION_VAL_6_TT NULL
+#define OPTION_VAL_12_TT NULL
+#define OPTION_VAL_22_TT NULL
+#define OPTION_VAL_2_TT NULL
+#define OPTION_VAL_4_TT "Алманча"
+#define OPTION_VAL_25_TT NULL
+#define OPTION_VAL_24_TT NULL
+#define OPTION_VAL_29_TT NULL
+#define OPTION_VAL_5_TT "Итальянча"
+#define OPTION_VAL_0_TT "Япоча"
+#define OPTION_VAL_9_TT NULL
+#define OPTION_VAL_15_TT NULL
+#define OPTION_VAL_16_TT NULL
+#define OPTION_VAL_17_TT NULL
+#define OPTION_VAL_7_TT NULL
+#define OPTION_VAL_26_TT NULL
+#define OPTION_VAL_8_TT NULL
+#define OPTION_VAL_11_TT NULL
+#define OPTION_VAL_20_TT NULL
+#define OPTION_VAL_3_TT NULL
+#define OPTION_VAL_13_TT NULL
+#define OPTION_VAL_27_TT NULL
+#define OPTION_VAL_10_TT NULL
+#define OPTION_VAL_19_TT NULL
+#define OPTION_VAL_30_TT NULL
+#define OPTION_VAL_28_TT NULL
+#define SHADPS4_DEV_KIT_LABEL_TT NULL
+#define SHADPS4_DEV_KIT_INFO_0_TT NULL
+#define SHADPS4_EXTRA_MEMORY_LABEL_TT NULL
+#define SHADPS4_EXTRA_MEMORY_INFO_0_TT NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_TT NULL
+#define OPTION_VAL_512_TT NULL
+#define OPTION_VAL_1024_TT NULL
+#define OPTION_VAL_2048_TT NULL
+#define OPTION_VAL_3072_TT NULL
+#define OPTION_VAL_4096_TT NULL
+#define OPTION_VAL_6144_TT NULL
+#define OPTION_VAL_8192_TT NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_TT NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_TT NULL
+#define OPTION_VAL_CROSS_TT NULL
+#define OPTION_VAL_CIRCLE_TT NULL
+#define SHADPS4_NETWORK_LABEL_TT NULL
+#define SHADPS4_NETWORK_INFO_0_TT NULL
+#define SHADPS4_PKG_CONTENT_LABEL_TT NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_TT NULL
+#define OPTION_VAL_RUN_TT NULL
+#define OPTION_VAL_INSTALL_TT NULL
+#define SHADPS4_CONTROLLERS_LABEL_TT NULL
+#define SHADPS4_CONTROLLERS_INFO_0_TT NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_TT NULL
+#define SHADPS4_SHOW_SPLASH_INFO_0_TT NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_TT NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_TT NULL
+#define OPTION_VAL_DEFAULT_TT NULL
+#define OPTION_VAL_320X180_TT NULL
+#define OPTION_VAL_480X270_TT NULL
+#define OPTION_VAL_640X360_TT NULL
+#define OPTION_VAL_800X450_TT NULL
+#define OPTION_VAL_960X540_TT NULL
+#define OPTION_VAL_1280X720_TT NULL
+#define OPTION_VAL_1920X1080_TT NULL
+#define OPTION_VAL_2560X1440_TT NULL
+#define OPTION_VAL_3840X2160_TT NULL
+#define SHADPS4_FSR_LABEL_TT NULL
+#define SHADPS4_FSR_INFO_0_TT NULL
+#define SHADPS4_RCAS_LABEL_TT NULL
+#define SHADPS4_RCAS_INFO_0_TT NULL
+#define SHADPS4_RCAS_ATTENUATION_LABEL_TT NULL
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_TT NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_TT NULL
+#define OPTION_VAL_125_TT NULL
+#define OPTION_VAL_250_TT NULL
+#define OPTION_VAL_375_TT NULL
+#define OPTION_VAL_500_TT NULL
+#define OPTION_VAL_750_TT NULL
+#define OPTION_VAL_1000_TT NULL
+#define OPTION_VAL_1500_TT NULL
+#define OPTION_VAL_2000_TT NULL
+#define OPTION_VAL_3000_TT NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_TT NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_TT NULL
+#define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_TT NULL
+#define OPTION_VAL_60_TT "60 Гц"
+#define OPTION_VAL_90_TT NULL
+#define OPTION_VAL_120_TT NULL
+#define OPTION_VAL_144_TT NULL
+#define OPTION_VAL_240_TT NULL
+#define SHADPS4_READBACKS_LABEL_TT NULL
+#define SHADPS4_READBACKS_INFO_0_TT NULL
+#define OPTION_VAL_RELAXED_TT NULL
+#define OPTION_VAL_PRECISE_TT NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_TT NULL
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_TT NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_TT NULL
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_TT NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_TT NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_TT NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_TT NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_TT NULL
+#define SHADPS4_GPU_FRAMES_LABEL_TT NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_TT NULL
+#define SHADPS4_SHADER_CACHE_LABEL_TT NULL
+#define SHADPS4_SHADER_CACHE_INFO_0_TT NULL
+#define SHADPS4_SHOW_FPS_LABEL_TT NULL
+#define SHADPS4_SHOW_FPS_INFO_0_TT NULL
+#define SHADPS4_VOLUME_LABEL_TT "Тавыш көче"
+#define SHADPS4_VOLUME_INFO_0_TT NULL
+#define OPTION_VAL_0_SHADPS4_VOLUME_TT NULL
+#define OPTION_VAL_10_SHADPS4_VOLUME_TT NULL
+#define OPTION_VAL_20_SHADPS4_VOLUME_TT NULL
+#define OPTION_VAL_30_SHADPS4_VOLUME_TT NULL
+#define OPTION_VAL_40_TT NULL
+#define OPTION_VAL_50_TT NULL
+#define OPTION_VAL_60_SHADPS4_VOLUME_TT NULL
+#define OPTION_VAL_70_TT NULL
+#define OPTION_VAL_80_TT NULL
+#define OPTION_VAL_90_SHADPS4_VOLUME_TT NULL
+#define OPTION_VAL_100_TT NULL
+#define OPTION_VAL_125_SHADPS4_VOLUME_TT NULL
+#define OPTION_VAL_150_TT NULL
+#define OPTION_VAL_200_TT NULL
+#define OPTION_VAL_300_TT NULL
+#define OPTION_VAL_400_TT NULL
+#define OPTION_VAL_500_SHADPS4_VOLUME_TT NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_TT NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_TT NULL
+#define SHADPS4_TROPHY_POSITION_LABEL_TT NULL
+#define SHADPS4_TROPHY_POSITION_INFO_0_TT NULL
+#define OPTION_VAL_LEFT_TT NULL
+#define OPTION_VAL_RIGHT_TT NULL
+#define OPTION_VAL_TOP_TT NULL
+#define OPTION_VAL_BOTTOM_TT NULL
+#define SHADPS4_TROPHY_DURATION_LABEL_TT NULL
+#define SHADPS4_TROPHY_DURATION_INFO_0_TT NULL
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_TT NULL
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_TT NULL
+#define SHADPS4_LOG_INFO_0_TT NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_TT NULL
+#define SHADPS4_LOG_SEPARATE_INFO_0_TT NULL
+#define SHADPS4_LOG_SYNC_LABEL_TT NULL
+#define SHADPS4_LOG_SYNC_INFO_0_TT NULL
+
+struct retro_core_option_v2_category option_cats_tt[] = {
+    {
+        "system",
+        CATEGORY_SYSTEM_LABEL_TT,
+        CATEGORY_SYSTEM_INFO_0_TT
+    },
+    {
+        "video",
+        CATEGORY_VIDEO_LABEL_TT,
+        CATEGORY_VIDEO_INFO_0_TT
+    },
+    {
+        "audio",
+        CATEGORY_AUDIO_LABEL_TT,
+        CATEGORY_AUDIO_INFO_0_TT
+    },
+    {
+        "trophies",
+        CATEGORY_TROPHIES_LABEL_TT,
+        CATEGORY_TROPHIES_INFO_0_TT
+    },
+    {
+        "logging",
+        CATEGORY_LOGGING_LABEL_TT,
+        CATEGORY_LOGGING_INFO_0_TT
+    },
+    { NULL, NULL, NULL },
+};
+struct retro_core_option_v2_definition option_defs_tt[] = {
+    {
+        "shadps4_neo_mode",
+        SHADPS4_NEO_MODE_LABEL_TT,
+        NULL,
+        SHADPS4_NEO_MODE_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_console_language",
+        SHADPS4_CONSOLE_LANGUAGE_LABEL_TT,
+        NULL,
+        SHADPS4_CONSOLE_LANGUAGE_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "1", OPTION_VAL_1_TT },
+            { "18", OPTION_VAL_18_TT },
+            { "21", OPTION_VAL_21_TT },
+            { "23", OPTION_VAL_23_TT },
+            { "14", OPTION_VAL_14_TT },
+            { "6", OPTION_VAL_6_TT },
+            { "12", OPTION_VAL_12_TT },
+            { "22", OPTION_VAL_22_TT },
+            { "2", OPTION_VAL_2_TT },
+            { "4", OPTION_VAL_4_TT },
+            { "25", OPTION_VAL_25_TT },
+            { "24", OPTION_VAL_24_TT },
+            { "29", OPTION_VAL_29_TT },
+            { "5", OPTION_VAL_5_TT },
+            { "0", OPTION_VAL_0_TT },
+            { "9", OPTION_VAL_9_TT },
+            { "15", OPTION_VAL_15_TT },
+            { "16", OPTION_VAL_16_TT },
+            { "17", OPTION_VAL_17_TT },
+            { "7", OPTION_VAL_7_TT },
+            { "26", OPTION_VAL_26_TT },
+            { "8", OPTION_VAL_8_TT },
+            { "11", OPTION_VAL_11_TT },
+            { "20", OPTION_VAL_20_TT },
+            { "3", OPTION_VAL_3_TT },
+            { "13", OPTION_VAL_13_TT },
+            { "27", OPTION_VAL_27_TT },
+            { "10", OPTION_VAL_10_TT },
+            { "19", OPTION_VAL_19_TT },
+            { "30", OPTION_VAL_30_TT },
+            { "28", OPTION_VAL_28_TT },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_dev_kit",
+        SHADPS4_DEV_KIT_LABEL_TT,
+        NULL,
+        SHADPS4_DEV_KIT_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_extra_memory",
+        SHADPS4_EXTRA_MEMORY_LABEL_TT,
+        NULL,
+        SHADPS4_EXTRA_MEMORY_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_TT },
+            { "512", OPTION_VAL_512_TT },
+            { "1024", OPTION_VAL_1024_TT },
+            { "2048", OPTION_VAL_2048_TT },
+            { "3072", OPTION_VAL_3072_TT },
+            { "4096", OPTION_VAL_4096_TT },
+            { "6144", OPTION_VAL_6144_TT },
+            { "8192", OPTION_VAL_8192_TT },
+            { NULL, NULL },
+        },
+        "0"
+    },
+    {
+        "shadps4_confirm_button",
+        SHADPS4_CONFIRM_BUTTON_LABEL_TT,
+        NULL,
+        SHADPS4_CONFIRM_BUTTON_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "cross",  OPTION_VAL_CROSS_TT },
+            { "circle", OPTION_VAL_CIRCLE_TT },
+            { NULL, NULL },
+        },
+        "cross"
+    },
+    {
+        "shadps4_network",
+        SHADPS4_NETWORK_LABEL_TT,
+        NULL,
+        SHADPS4_NETWORK_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_TT,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_TT },
+            { "install", OPTION_VAL_INSTALL_TT },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
+        "shadps4_controllers",
+        SHADPS4_CONTROLLERS_LABEL_TT,
+        NULL,
+        SHADPS4_CONTROLLERS_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "1", NULL },
+            { "2", NULL },
+            { "3", NULL },
+            { "4", NULL },
+            { NULL, NULL },
+        },
+        "1"
+    },
+    {
+        "shadps4_show_splash",
+        SHADPS4_SHOW_SPLASH_LABEL_TT,
+        NULL,
+        SHADPS4_SHOW_SPLASH_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_TT,
+        NULL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "default",   OPTION_VAL_DEFAULT_TT },
+            { "320x180",   OPTION_VAL_320X180_TT },
+            { "480x270",   OPTION_VAL_480X270_TT },
+            { "640x360",   OPTION_VAL_640X360_TT },
+            { "800x450",   OPTION_VAL_800X450_TT },
+            { "960x540",   OPTION_VAL_960X540_TT },
+            { "1280x720",  OPTION_VAL_1280X720_TT },
+            { "1920x1080", OPTION_VAL_1920X1080_TT },
+            { "2560x1440", OPTION_VAL_2560X1440_TT },
+            { "3840x2160", OPTION_VAL_3840X2160_TT },
+            { NULL, NULL },
+        },
+        "default"
+    },
+    {
+        "shadps4_fsr",
+        SHADPS4_FSR_LABEL_TT,
+        NULL,
+        SHADPS4_FSR_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_rcas",
+        SHADPS4_RCAS_LABEL_TT,
+        NULL,
+        SHADPS4_RCAS_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "enabled",  NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_rcas_attenuation",
+        SHADPS4_RCAS_ATTENUATION_LABEL_TT,
+        NULL,
+        SHADPS4_RCAS_ATTENUATION_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "0", OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_TT },
+            { "125", OPTION_VAL_125_TT },
+            { "250", OPTION_VAL_250_TT },
+            { "375", OPTION_VAL_375_TT },
+            { "500", OPTION_VAL_500_TT },
+            { "750", OPTION_VAL_750_TT },
+            { "1000", OPTION_VAL_1000_TT },
+            { "1500", OPTION_VAL_1500_TT },
+            { "2000", OPTION_VAL_2000_TT },
+            { "3000", OPTION_VAL_3000_TT },
+            { NULL, NULL },
+        },
+        "250"
+    },
+    {
+        "shadps4_vblank_frequency",
+        SHADPS4_VBLANK_FREQUENCY_LABEL_TT,
+        NULL,
+        SHADPS4_VBLANK_FREQUENCY_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "30",  OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_TT },
+            { "60",  OPTION_VAL_60_TT },
+            { "90",  OPTION_VAL_90_TT },
+            { "120", OPTION_VAL_120_TT },
+            { "144", OPTION_VAL_144_TT },
+            { "240", OPTION_VAL_240_TT },
+            { NULL, NULL },
+        },
+        "60"
+    },
+    {
+        "shadps4_readbacks",
+        SHADPS4_READBACKS_LABEL_TT,
+        NULL,
+        SHADPS4_READBACKS_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "relaxed",  OPTION_VAL_RELAXED_TT },
+            { "precise",  OPTION_VAL_PRECISE_TT },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_direct_memory_access",
+        SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_TT,
+        NULL,
+        SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_readback_linear_images",
+        SHADPS4_READBACK_LINEAR_IMAGES_LABEL_TT,
+        NULL,
+        SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_TT,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_TT,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_TT,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_TT,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_shader_cache",
+        SHADPS4_SHADER_CACHE_LABEL_TT,
+        NULL,
+        SHADPS4_SHADER_CACHE_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_show_fps",
+        SHADPS4_SHOW_FPS_LABEL_TT,
+        NULL,
+        SHADPS4_SHOW_FPS_INFO_0_TT,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled",  NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_volume",
+        SHADPS4_VOLUME_LABEL_TT,
+        NULL,
+        SHADPS4_VOLUME_INFO_0_TT,
+        NULL,
+        "audio",
+        {
+            { "0",   OPTION_VAL_0_SHADPS4_VOLUME_TT },
+            { "10",  OPTION_VAL_10_SHADPS4_VOLUME_TT },
+            { "20",  OPTION_VAL_20_SHADPS4_VOLUME_TT },
+            { "30",  OPTION_VAL_30_SHADPS4_VOLUME_TT },
+            { "40",  OPTION_VAL_40_TT },
+            { "50",  OPTION_VAL_50_TT },
+            { "60",  OPTION_VAL_60_SHADPS4_VOLUME_TT },
+            { "70",  OPTION_VAL_70_TT },
+            { "80",  OPTION_VAL_80_TT },
+            { "90",  OPTION_VAL_90_SHADPS4_VOLUME_TT },
+            { "100", OPTION_VAL_100_TT },
+            { "125", OPTION_VAL_125_SHADPS4_VOLUME_TT },
+            { "150", OPTION_VAL_150_TT },
+            { "200", OPTION_VAL_200_TT },
+            { "300", OPTION_VAL_300_TT },
+            { "400", OPTION_VAL_400_TT },
+            { "500", OPTION_VAL_500_SHADPS4_VOLUME_TT },
+            { NULL, NULL },
+        },
+        "100"
+    },
+    {
+        "shadps4_trophy_notifications",
+        SHADPS4_TROPHY_NOTIFICATIONS_LABEL_TT,
+        NULL,
+        SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_TT,
+        NULL,
+        "trophies",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_trophy_position",
+        SHADPS4_TROPHY_POSITION_LABEL_TT,
+        NULL,
+        SHADPS4_TROPHY_POSITION_INFO_0_TT,
+        NULL,
+        "trophies",
+        {
+            { "left", OPTION_VAL_LEFT_TT },
+            { "right", OPTION_VAL_RIGHT_TT },
+            { "top", OPTION_VAL_TOP_TT },
+            { "bottom", OPTION_VAL_BOTTOM_TT },
+            { NULL, NULL },
+        },
+        "right"
+    },
+    {
+        "shadps4_trophy_duration",
+        SHADPS4_TROPHY_DURATION_LABEL_TT,
+        NULL,
+        SHADPS4_TROPHY_DURATION_INFO_0_TT,
+        NULL,
+        "trophies",
+        {
+            { "1", OPTION_VAL_1_SHADPS4_TROPHY_DURATION_TT },
+            { "2", OPTION_VAL_2_SHADPS4_TROPHY_DURATION_TT },
+            { "3", OPTION_VAL_3_SHADPS4_TROPHY_DURATION_TT },
+            { "4", OPTION_VAL_4_SHADPS4_TROPHY_DURATION_TT },
+            { "5", OPTION_VAL_5_SHADPS4_TROPHY_DURATION_TT },
+            { "6", OPTION_VAL_6_SHADPS4_TROPHY_DURATION_TT },
+            { "7", OPTION_VAL_7_SHADPS4_TROPHY_DURATION_TT },
+            { "8", OPTION_VAL_8_SHADPS4_TROPHY_DURATION_TT },
+            { "9", OPTION_VAL_9_SHADPS4_TROPHY_DURATION_TT },
+            { "10", OPTION_VAL_10_SHADPS4_TROPHY_DURATION_TT },
+            { NULL, NULL },
+        },
+        "6"
+    },
+    {
+        "shadps4_log",
+        CATEGORY_LOGGING_LABEL_TT,
+        NULL,
+        SHADPS4_LOG_INFO_0_TT,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    {
+        "shadps4_log_separate",
+        SHADPS4_LOG_SEPARATE_LABEL_TT,
+        NULL,
+        SHADPS4_LOG_SEPARATE_INFO_0_TT,
+        NULL,
+        "logging",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        "shadps4_log_sync",
+        SHADPS4_LOG_SYNC_LABEL_TT,
+        NULL,
+        SHADPS4_LOG_SYNC_INFO_0_TT,
+        NULL,
+        "logging",
+        {
+            { "enabled", NULL },
+            { "disabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+    { NULL, NULL, NULL, NULL, NULL, NULL, { { NULL, NULL } }, NULL },
+};
+struct retro_core_options_v2 options_tt = {
+   option_cats_tt,
+   option_defs_tt
+};
+
 /* RETRO_LANGUAGE_UK */
 
-#define CATEGORY_SYSTEM_LABEL_UK NULL
+#define CATEGORY_SYSTEM_LABEL_UK "Система"
 #define CATEGORY_SYSTEM_INFO_0_UK NULL
-#define CATEGORY_VIDEO_LABEL_UK NULL
+#define CATEGORY_VIDEO_LABEL_UK "Відео"
 #define CATEGORY_VIDEO_INFO_0_UK NULL
-#define CATEGORY_AUDIO_LABEL_UK NULL
+#define CATEGORY_AUDIO_LABEL_UK "Звук"
 #define CATEGORY_AUDIO_INFO_0_UK NULL
 #define CATEGORY_TROPHIES_LABEL_UK NULL
 #define CATEGORY_TROPHIES_INFO_0_UK NULL
-#define CATEGORY_LOGGING_LABEL_UK NULL
+#define CATEGORY_LOGGING_LABEL_UK "Журналювання"
 #define CATEGORY_LOGGING_INFO_0_UK NULL
 #define SHADPS4_NEO_MODE_LABEL_UK NULL
 #define SHADPS4_NEO_MODE_INFO_0_UK NULL
@@ -19870,12 +28382,12 @@ struct retro_core_options_v2 options_tr = {
 #define OPTION_VAL_12_UK NULL
 #define OPTION_VAL_22_UK NULL
 #define OPTION_VAL_2_UK NULL
-#define OPTION_VAL_4_UK NULL
+#define OPTION_VAL_4_UK "Німецька"
 #define OPTION_VAL_25_UK NULL
 #define OPTION_VAL_24_UK NULL
 #define OPTION_VAL_29_UK NULL
-#define OPTION_VAL_5_UK NULL
-#define OPTION_VAL_0_UK NULL
+#define OPTION_VAL_5_UK "Італійська"
+#define OPTION_VAL_0_UK "Японська"
 #define OPTION_VAL_9_UK NULL
 #define OPTION_VAL_15_UK NULL
 #define OPTION_VAL_16_UK NULL
@@ -19896,26 +28408,36 @@ struct retro_core_options_v2 options_tr = {
 #define SHADPS4_DEV_KIT_INFO_0_UK NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_UK NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_UK NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_UK NULL
-#define OPTION_VAL_512_UK NULL
-#define OPTION_VAL_1024_UK NULL
-#define OPTION_VAL_2048_UK NULL
-#define OPTION_VAL_3072_UK NULL
-#define OPTION_VAL_4096_UK NULL
-#define OPTION_VAL_6144_UK NULL
-#define OPTION_VAL_8192_UK NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_UK "Немає"
+#define OPTION_VAL_512_UK "512 МБ"
+#define OPTION_VAL_1024_UK "1 ГБ"
+#define OPTION_VAL_2048_UK "2 ГБ"
+#define OPTION_VAL_3072_UK "3 ГБ"
+#define OPTION_VAL_4096_UK "4 ГБ"
+#define OPTION_VAL_6144_UK "6 ГБ"
+#define OPTION_VAL_8192_UK "8 ГБ"
 #define SHADPS4_CONFIRM_BUTTON_LABEL_UK NULL
 #define SHADPS4_CONFIRM_BUTTON_INFO_0_UK NULL
-#define OPTION_VAL_CROSS_UK NULL
+#define OPTION_VAL_CROSS_UK "Кросс"
 #define OPTION_VAL_CIRCLE_UK NULL
 #define SHADPS4_NETWORK_LABEL_UK NULL
 #define SHADPS4_NETWORK_INFO_0_UK NULL
+#define SHADPS4_PKG_CONTENT_LABEL_UK NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_UK NULL
+#define OPTION_VAL_RUN_UK NULL
+#define OPTION_VAL_INSTALL_UK NULL
 #define SHADPS4_CONTROLLERS_LABEL_UK NULL
 #define SHADPS4_CONTROLLERS_INFO_0_UK NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_UK NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_UK NULL
-#define SHADPS4_RESOLUTION_LABEL_UK NULL
-#define SHADPS4_RESOLUTION_INFO_0_UK NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_UK "Роздільна здатність"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_UK NULL
+#define OPTION_VAL_DEFAULT_UK NULL
+#define OPTION_VAL_320X180_UK NULL
+#define OPTION_VAL_480X270_UK NULL
+#define OPTION_VAL_640X360_UK NULL
+#define OPTION_VAL_800X450_UK NULL
+#define OPTION_VAL_960X540_UK NULL
 #define OPTION_VAL_1280X720_UK NULL
 #define OPTION_VAL_1920X1080_UK NULL
 #define OPTION_VAL_2560X1440_UK NULL
@@ -19939,24 +28461,30 @@ struct retro_core_options_v2 options_tr = {
 #define SHADPS4_VBLANK_FREQUENCY_LABEL_UK NULL
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_UK NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_UK NULL
-#define OPTION_VAL_60_UK NULL
+#define OPTION_VAL_60_UK "60 Гц"
 #define OPTION_VAL_90_UK NULL
 #define OPTION_VAL_120_UK NULL
 #define OPTION_VAL_144_UK NULL
 #define OPTION_VAL_240_UK NULL
 #define SHADPS4_READBACKS_LABEL_UK NULL
 #define SHADPS4_READBACKS_INFO_0_UK NULL
-#define OPTION_VAL_RELAXED_UK NULL
+#define OPTION_VAL_RELAXED_UK "У спокої"
 #define OPTION_VAL_PRECISE_UK NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_UK NULL
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_UK NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_UK NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_UK NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_UK NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_UK NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_UK NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_UK NULL
+#define SHADPS4_GPU_FRAMES_LABEL_UK NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_UK NULL
 #define SHADPS4_SHADER_CACHE_LABEL_UK NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_UK NULL
 #define SHADPS4_SHOW_FPS_LABEL_UK NULL
 #define SHADPS4_SHOW_FPS_INFO_0_UK NULL
-#define SHADPS4_VOLUME_LABEL_UK NULL
+#define SHADPS4_VOLUME_LABEL_UK "Гучність"
 #define SHADPS4_VOLUME_INFO_0_UK NULL
 #define OPTION_VAL_0_SHADPS4_VOLUME_UK NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_UK NULL
@@ -19981,8 +28509,8 @@ struct retro_core_options_v2 options_tr = {
 #define SHADPS4_TROPHY_POSITION_INFO_0_UK NULL
 #define OPTION_VAL_LEFT_UK NULL
 #define OPTION_VAL_RIGHT_UK NULL
-#define OPTION_VAL_TOP_UK NULL
-#define OPTION_VAL_BOTTOM_UK NULL
+#define OPTION_VAL_TOP_UK "Верх"
+#define OPTION_VAL_BOTTOM_UK "Униз"
 #define SHADPS4_TROPHY_DURATION_LABEL_UK NULL
 #define SHADPS4_TROPHY_DURATION_INFO_0_UK NULL
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_UK NULL
@@ -20150,6 +28678,20 @@ struct retro_core_option_v2_definition option_defs_uk[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_UK,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_UK,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_UK },
+            { "install", OPTION_VAL_INSTALL_UK },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_UK,
         NULL,
@@ -20180,20 +28722,26 @@ struct retro_core_option_v2_definition option_defs_uk[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_UK,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_UK,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_UK,
+        SHADPS4_GAME_RESOLUTION_INFO_0_UK,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_UK },
+            { "320x180",   OPTION_VAL_320X180_UK },
+            { "480x270",   OPTION_VAL_480X270_UK },
+            { "640x360",   OPTION_VAL_640X360_UK },
+            { "800x450",   OPTION_VAL_800X450_UK },
+            { "960x540",   OPTION_VAL_960X540_UK },
             { "1280x720",  OPTION_VAL_1280X720_UK },
             { "1920x1080", OPTION_VAL_1920X1080_UK },
             { "2560x1440", OPTION_VAL_2560X1440_UK },
             { "3840x2160", OPTION_VAL_3840X2160_UK },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -20297,6 +28845,59 @@ struct retro_core_option_v2_definition option_defs_uk[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_UK,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_UK,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_UK,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_UK,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_UK,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_UK,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_UK,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_UK,
         NULL,
         "video",
         {
@@ -20466,15 +29067,15 @@ struct retro_core_options_v2 options_uk = {
 
 /* RETRO_LANGUAGE_VAL */
 
-#define CATEGORY_SYSTEM_LABEL_VAL NULL
+#define CATEGORY_SYSTEM_LABEL_VAL "Sistema"
 #define CATEGORY_SYSTEM_INFO_0_VAL NULL
-#define CATEGORY_VIDEO_LABEL_VAL NULL
+#define CATEGORY_VIDEO_LABEL_VAL "Vídeo"
 #define CATEGORY_VIDEO_INFO_0_VAL NULL
-#define CATEGORY_AUDIO_LABEL_VAL NULL
+#define CATEGORY_AUDIO_LABEL_VAL "Àudio"
 #define CATEGORY_AUDIO_INFO_0_VAL NULL
 #define CATEGORY_TROPHIES_LABEL_VAL NULL
 #define CATEGORY_TROPHIES_INFO_0_VAL NULL
-#define CATEGORY_LOGGING_LABEL_VAL NULL
+#define CATEGORY_LOGGING_LABEL_VAL "Registres"
 #define CATEGORY_LOGGING_INFO_0_VAL NULL
 #define SHADPS4_NEO_MODE_LABEL_VAL NULL
 #define SHADPS4_NEO_MODE_INFO_0_VAL NULL
@@ -20515,7 +29116,7 @@ struct retro_core_options_v2 options_uk = {
 #define SHADPS4_DEV_KIT_INFO_0_VAL NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_VAL NULL
 #define SHADPS4_EXTRA_MEMORY_INFO_0_VAL NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_VAL NULL
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_VAL "Cap"
 #define OPTION_VAL_512_VAL NULL
 #define OPTION_VAL_1024_VAL NULL
 #define OPTION_VAL_2048_VAL NULL
@@ -20529,12 +29130,22 @@ struct retro_core_options_v2 options_uk = {
 #define OPTION_VAL_CIRCLE_VAL NULL
 #define SHADPS4_NETWORK_LABEL_VAL NULL
 #define SHADPS4_NETWORK_INFO_0_VAL NULL
+#define SHADPS4_PKG_CONTENT_LABEL_VAL NULL
+#define SHADPS4_PKG_CONTENT_INFO_0_VAL NULL
+#define OPTION_VAL_RUN_VAL NULL
+#define OPTION_VAL_INSTALL_VAL NULL
 #define SHADPS4_CONTROLLERS_LABEL_VAL NULL
 #define SHADPS4_CONTROLLERS_INFO_0_VAL NULL
 #define SHADPS4_SHOW_SPLASH_LABEL_VAL NULL
 #define SHADPS4_SHOW_SPLASH_INFO_0_VAL NULL
-#define SHADPS4_RESOLUTION_LABEL_VAL NULL
-#define SHADPS4_RESOLUTION_INFO_0_VAL NULL
+#define SHADPS4_GAME_RESOLUTION_LABEL_VAL NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_VAL NULL
+#define OPTION_VAL_DEFAULT_VAL NULL
+#define OPTION_VAL_320X180_VAL NULL
+#define OPTION_VAL_480X270_VAL NULL
+#define OPTION_VAL_640X360_VAL NULL
+#define OPTION_VAL_800X450_VAL NULL
+#define OPTION_VAL_960X540_VAL NULL
 #define OPTION_VAL_1280X720_VAL NULL
 #define OPTION_VAL_1920X1080_VAL NULL
 #define OPTION_VAL_2560X1440_VAL NULL
@@ -20546,12 +29157,12 @@ struct retro_core_options_v2 options_uk = {
 #define SHADPS4_RCAS_ATTENUATION_LABEL_VAL NULL
 #define SHADPS4_RCAS_ATTENUATION_INFO_0_VAL NULL
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_VAL NULL
-#define OPTION_VAL_125_VAL NULL
-#define OPTION_VAL_250_VAL NULL
-#define OPTION_VAL_375_VAL NULL
-#define OPTION_VAL_500_VAL NULL
-#define OPTION_VAL_750_VAL NULL
-#define OPTION_VAL_1000_VAL NULL
+#define OPTION_VAL_125_VAL "0,125"
+#define OPTION_VAL_250_VAL "0,250"
+#define OPTION_VAL_375_VAL "0,375"
+#define OPTION_VAL_500_VAL "0,500"
+#define OPTION_VAL_750_VAL "0,750"
+#define OPTION_VAL_1000_VAL "1,000"
 #define OPTION_VAL_1500_VAL NULL
 #define OPTION_VAL_2000_VAL NULL
 #define OPTION_VAL_3000_VAL NULL
@@ -20571,6 +29182,12 @@ struct retro_core_options_v2 options_uk = {
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_VAL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_VAL NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_VAL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_VAL NULL
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_VAL NULL
+#define SHADPS4_EXACT_FLAGS_LABEL_VAL NULL
+#define SHADPS4_EXACT_FLAGS_INFO_0_VAL NULL
+#define SHADPS4_GPU_FRAMES_LABEL_VAL NULL
+#define SHADPS4_GPU_FRAMES_INFO_0_VAL NULL
 #define SHADPS4_SHADER_CACHE_LABEL_VAL NULL
 #define SHADPS4_SHADER_CACHE_INFO_0_VAL NULL
 #define SHADPS4_SHOW_FPS_LABEL_VAL NULL
@@ -20769,6 +29386,20 @@ struct retro_core_option_v2_definition option_defs_val[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_VAL,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_VAL,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_VAL },
+            { "install", OPTION_VAL_INSTALL_VAL },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_VAL,
         NULL,
@@ -20799,20 +29430,26 @@ struct retro_core_option_v2_definition option_defs_val[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_VAL,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_VAL,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_VAL,
+        SHADPS4_GAME_RESOLUTION_INFO_0_VAL,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_VAL },
+            { "320x180",   OPTION_VAL_320X180_VAL },
+            { "480x270",   OPTION_VAL_480X270_VAL },
+            { "640x360",   OPTION_VAL_640X360_VAL },
+            { "800x450",   OPTION_VAL_800X450_VAL },
+            { "960x540",   OPTION_VAL_960X540_VAL },
             { "1280x720",  OPTION_VAL_1280X720_VAL },
             { "1920x1080", OPTION_VAL_1920X1080_VAL },
             { "2560x1440", OPTION_VAL_2560X1440_VAL },
             { "3840x2160", OPTION_VAL_3840X2160_VAL },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -20916,6 +29553,59 @@ struct retro_core_option_v2_definition option_defs_val[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_VAL,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_VAL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_VAL,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_VAL,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_VAL,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_VAL,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_VAL,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_VAL,
         NULL,
         "video",
         {
@@ -21085,85 +29775,95 @@ struct retro_core_options_v2 options_val = {
 
 /* RETRO_LANGUAGE_VN */
 
-#define CATEGORY_SYSTEM_LABEL_VN NULL
-#define CATEGORY_SYSTEM_INFO_0_VN NULL
+#define CATEGORY_SYSTEM_LABEL_VN "Hệ thống"
+#define CATEGORY_SYSTEM_INFO_0_VN "Thiết lập của máy chơi game được mô phỏng."
 #define CATEGORY_VIDEO_LABEL_VN NULL
-#define CATEGORY_VIDEO_INFO_0_VN NULL
-#define CATEGORY_AUDIO_LABEL_VN NULL
-#define CATEGORY_AUDIO_INFO_0_VN NULL
-#define CATEGORY_TROPHIES_LABEL_VN NULL
-#define CATEGORY_TROPHIES_INFO_0_VN NULL
-#define CATEGORY_LOGGING_LABEL_VN NULL
-#define CATEGORY_LOGGING_INFO_0_VN NULL
-#define SHADPS4_NEO_MODE_LABEL_VN NULL
-#define SHADPS4_NEO_MODE_INFO_0_VN NULL
-#define SHADPS4_CONSOLE_LANGUAGE_LABEL_VN NULL
-#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_VN NULL
-#define OPTION_VAL_1_VN NULL
-#define OPTION_VAL_18_VN NULL
-#define OPTION_VAL_21_VN NULL
-#define OPTION_VAL_23_VN NULL
-#define OPTION_VAL_14_VN NULL
-#define OPTION_VAL_6_VN NULL
-#define OPTION_VAL_12_VN NULL
-#define OPTION_VAL_22_VN NULL
-#define OPTION_VAL_2_VN NULL
-#define OPTION_VAL_4_VN NULL
-#define OPTION_VAL_25_VN NULL
-#define OPTION_VAL_24_VN NULL
-#define OPTION_VAL_29_VN NULL
-#define OPTION_VAL_5_VN NULL
-#define OPTION_VAL_0_VN NULL
-#define OPTION_VAL_9_VN NULL
-#define OPTION_VAL_15_VN NULL
-#define OPTION_VAL_16_VN NULL
-#define OPTION_VAL_17_VN NULL
-#define OPTION_VAL_7_VN NULL
-#define OPTION_VAL_26_VN NULL
-#define OPTION_VAL_8_VN NULL
-#define OPTION_VAL_11_VN NULL
-#define OPTION_VAL_20_VN NULL
-#define OPTION_VAL_3_VN NULL
-#define OPTION_VAL_13_VN NULL
-#define OPTION_VAL_27_VN NULL
-#define OPTION_VAL_10_VN NULL
-#define OPTION_VAL_19_VN NULL
-#define OPTION_VAL_30_VN NULL
-#define OPTION_VAL_28_VN NULL
-#define SHADPS4_DEV_KIT_LABEL_VN NULL
-#define SHADPS4_DEV_KIT_INFO_0_VN NULL
-#define SHADPS4_EXTRA_MEMORY_LABEL_VN NULL
-#define SHADPS4_EXTRA_MEMORY_INFO_0_VN NULL
-#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_VN NULL
-#define OPTION_VAL_512_VN NULL
+#define CATEGORY_VIDEO_INFO_0_VN "Thiết lập hình ảnh: kích thước, nâng cấp độ phân giải và thời gian khung hình."
+#define CATEGORY_AUDIO_LABEL_VN "Âm thanh"
+#define CATEGORY_AUDIO_INFO_0_VN "Thiết lập âm thanh."
+#define CATEGORY_TROPHIES_LABEL_VN "Danh hiệu"
+#define CATEGORY_TROPHIES_INFO_0_VN "Thiết lập thông báo danh hiệu."
+#define CATEGORY_LOGGING_LABEL_VN "Ghi nhật ký"
+#define CATEGORY_LOGGING_INFO_0_VN "Thiết lập nhật ký của trình giả lập."
+#define SHADPS4_NEO_MODE_LABEL_VN "Chế độ PS4 Pro"
+#define SHADPS4_NEO_MODE_INFO_0_VN "Chạy trò chơi như trên máy PS4 Pro. Những trò chơi hỗ trợ chế độ Pro có thể hiển thị ở độ phân giải hoặc tốc độ khung hình cao hơn; một số trò chơi có thể hoạt động kém ổn định hơn khi bật chế độ này."
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_VN "Ngôn ngữ máy chơi game"
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_VN "Ngôn ngữ hệ thống mà máy chơi game cung cấp cho trò chơi. Những trò chơi hỗ trợ ngôn ngữ này sẽ sử dụng nó cho văn bản và giọng nói."
+#define OPTION_VAL_1_VN "Tiếng Anh (Hoa Kỳ)"
+#define OPTION_VAL_18_VN "Tiếng Anh (Vương quốc Anh)"
+#define OPTION_VAL_21_VN "Tiếng Ả Rập"
+#define OPTION_VAL_23_VN "Tiếng Séc"
+#define OPTION_VAL_14_VN "Tiếng Đan Mạch"
+#define OPTION_VAL_6_VN "Tiếng Hà Lan"
+#define OPTION_VAL_12_VN "Tiếng Phần Lan"
+#define OPTION_VAL_22_VN "Tiếng Pháp (Canada)"
+#define OPTION_VAL_2_VN "Tiếng Pháp (Pháp)"
+#define OPTION_VAL_4_VN "Tiếng Đức"
+#define OPTION_VAL_25_VN "Tiếng Hy Lạp"
+#define OPTION_VAL_24_VN "Tiếng Hungary"
+#define OPTION_VAL_29_VN "Tiếng Indonesia"
+#define OPTION_VAL_5_VN "Tiếng Ý"
+#define OPTION_VAL_0_VN "Tiếng Nhật"
+#define OPTION_VAL_9_VN "Tiếng Hàn"
+#define OPTION_VAL_15_VN "Tiếng Na Uy (Bokmål)"
+#define OPTION_VAL_16_VN "Tiếng Ba Lan"
+#define OPTION_VAL_17_VN "Tiếng Bồ Đào Nha (Brasil)"
+#define OPTION_VAL_7_VN "Tiếng Bồ Đào Nha (Bồ Đào Nha)"
+#define OPTION_VAL_26_VN "Tiếng Romania"
+#define OPTION_VAL_8_VN "Tiếng Nga"
+#define OPTION_VAL_11_VN "Tiếng Trung giản thể"
+#define OPTION_VAL_20_VN "Tiếng Tây Ban Nha (Mỹ Latinh)"
+#define OPTION_VAL_3_VN "Tiếng Tây Ban Nha (Tây Ban Nha)"
+#define OPTION_VAL_13_VN "Tiếng Thụy Điển"
+#define OPTION_VAL_27_VN "Tiếng Thái"
+#define OPTION_VAL_10_VN "Tiếng Trung phồn thể"
+#define OPTION_VAL_19_VN "Tiếng Thổ Nhĩ Kỳ"
+#define OPTION_VAL_30_VN "Tiếng Ukraina"
+#define OPTION_VAL_28_VN "Tiếng Việt"
+#define SHADPS4_DEV_KIT_LABEL_VN "Chế độ máy chơi game dành cho nhà phát triển"
+#define SHADPS4_DEV_KIT_INFO_0_VN "Chạy trò chơi như trên bộ thiết bị phát triển, vốn có nhiều bộ nhớ hơn máy chơi game bán ra thị trường. Một số trò chơi và hầu hết công cụ gỡ lỗi dành cho phần mềm tự phát triển đều cần chế độ này."
+#define SHADPS4_EXTRA_MEMORY_LABEL_VN "Bộ nhớ bổ sung"
+#define SHADPS4_EXTRA_MEMORY_INFO_0_VN "Cung cấp cho trò chơi nhiều bộ nhớ hơn dung lượng mà máy chơi game thực tế có. Giúp các trò chơi bị thiếu bộ nhớ khi chạy giả lập hoạt động tốt hơn; nếu không gặp vấn đề này, hãy để ở mức không bổ sung."
+#define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_VN "Không"
+#define OPTION_VAL_512_VN "512MB"
 #define OPTION_VAL_1024_VN NULL
 #define OPTION_VAL_2048_VN NULL
 #define OPTION_VAL_3072_VN NULL
 #define OPTION_VAL_4096_VN NULL
 #define OPTION_VAL_6144_VN NULL
 #define OPTION_VAL_8192_VN NULL
-#define SHADPS4_CONFIRM_BUTTON_LABEL_VN NULL
-#define SHADPS4_CONFIRM_BUTTON_INFO_0_VN NULL
-#define OPTION_VAL_CROSS_VN NULL
-#define OPTION_VAL_CIRCLE_VN NULL
-#define SHADPS4_NETWORK_LABEL_VN NULL
-#define SHADPS4_NETWORK_INFO_0_VN NULL
-#define SHADPS4_CONTROLLERS_LABEL_VN NULL
-#define SHADPS4_CONTROLLERS_INFO_0_VN NULL
-#define SHADPS4_SHOW_SPLASH_LABEL_VN NULL
-#define SHADPS4_SHOW_SPLASH_INFO_0_VN NULL
-#define SHADPS4_RESOLUTION_LABEL_VN NULL
-#define SHADPS4_RESOLUTION_INFO_0_VN NULL
+#define SHADPS4_CONFIRM_BUTTON_LABEL_VN "Nút xác nhận"
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_VN "Các hộp thoại hệ thống của trò chơi sử dụng nút nào để xác nhận. Nút X là cách bố trí của phương Tây, nút O là cách bố trí của Nhật Bản."
+#define OPTION_VAL_CROSS_VN "Dấu cộng"
+#define OPTION_VAL_CIRCLE_VN "Tròn"
+#define SHADPS4_NETWORK_LABEL_VN "Đã kết nối mạng"
+#define SHADPS4_NETWORK_INFO_0_VN "Thông báo cho trò chơi biết rằng máy chơi game đã kết nối mạng. Một số trò chơi cần kết nối mạng để khởi chạy, trong khi những trò chơi khác sẽ chờ các dịch vụ trực tuyến vốn không tồn tại."
+#define SHADPS4_PKG_CONTENT_LABEL_VN "Nội dung gói cài đặt"
+#define SHADPS4_PKG_CONTENT_INFO_0_VN "Cách chạy trò chơi được tải dưới dạng gói cài đặt. Chạy trực tiếp từ gói cài đặt sẽ đọc các tập tin ngay trong gói, không cần dung lượng ổ đĩa. Cài đặt sẽ giải nén trò chơi, bản cập nhật và nội dung bổ sung vào thư mục hệ thống trong lần đầu tiên, sau đó chạy trò chơi từ thư mục này. Cách này giúp đọc dữ liệu nhanh hơn trên ổ đĩa hoặc máy tính có tốc độ chậm, nhưng cần dung lượng bằng toàn bộ trò chơi."
+#define OPTION_VAL_RUN_VN "Chạy trực tiếp từ gói cài đặt"
+#define OPTION_VAL_INSTALL_VN "Cài đặt"
+#define SHADPS4_CONTROLLERS_LABEL_VN "Tay cầm"
+#define SHADPS4_CONTROLLERS_INFO_0_VN "Số lượng tay cầm được kết nối với máy chơi game, tương ứng với các cổng từ 1 đến 4 của giao diện chính. Mỗi tay cầm sẽ đăng nhập người dùng tương ứng với số thứ tự người chơi, giống như khi cắm tay cầm vào máy chơi game thực tế; một số trò chơi sẽ thay đổi cách khởi chạy khi có nhiều hơn một tay cầm được kết nối."
+#define SHADPS4_SHOW_SPLASH_LABEL_VN "Hiển thị màn hình khởi động"
+#define SHADPS4_SHOW_SPLASH_INFO_0_VN "Hiển thị hình ảnh khởi động của trò chơi trong khi trò chơi bắt đầu chạy."
+#define SHADPS4_GAME_RESOLUTION_LABEL_VN "Độ phân giải"
+#define SHADPS4_GAME_RESOLUTION_INFO_0_VN "Kích thước hình ảnh và độ phân giải kết xuất của trò chơi. Mặc định: trò chơi kết xuất ở độ phân giải gốc và hình ảnh có cùng kích thước đó. Nếu chọn độ phân giải thấp hơn độ phân giải gốc của trò chơi, trò chơi sẽ kết xuất ở kích thước đã chọn, giúp giảm đáng kể tải xử lý trên bộ xử lý đồ họa chậm; tuy nhiên, các hiệu ứng yêu cầu kích thước đầy đủ có thể hiển thị không chính xác. Nếu chọn độ phân giải cao hơn, trò chơi vẫn kết xuất ở độ phân giải gốc rồi phóng to hình ảnh. Cần khởi động lại để áp dụng."
+#define OPTION_VAL_DEFAULT_VN "Mặc định (độ phân giải của trò chơi)"
+#define OPTION_VAL_320X180_VN NULL
+#define OPTION_VAL_480X270_VN NULL
+#define OPTION_VAL_640X360_VN NULL
+#define OPTION_VAL_800X450_VN NULL
+#define OPTION_VAL_960X540_VN NULL
 #define OPTION_VAL_1280X720_VN NULL
 #define OPTION_VAL_1920X1080_VN NULL
 #define OPTION_VAL_2560X1440_VN NULL
 #define OPTION_VAL_3840X2160_VN NULL
-#define SHADPS4_FSR_LABEL_VN NULL
-#define SHADPS4_FSR_INFO_0_VN NULL
-#define SHADPS4_RCAS_LABEL_VN NULL
-#define SHADPS4_RCAS_INFO_0_VN NULL
-#define SHADPS4_RCAS_ATTENUATION_LABEL_VN NULL
-#define SHADPS4_RCAS_ATTENUATION_INFO_0_VN NULL
+#define SHADPS4_FSR_LABEL_VN "Nâng cấp độ phân giải FSR"
+#define SHADPS4_FSR_INFO_0_VN "Sử dụng công nghệ FidelityFX Super Resolution của AMD để nâng cấp hình ảnh trò chơi lên độ phân giải đầu ra thay vì dùng phương pháp lọc hình ảnh thông thường."
+#define SHADPS4_RCAS_LABEL_VN "Tăng độ sắc nét FSR"
+#define SHADPS4_RCAS_INFO_0_VN "Tăng độ sắc nét của hình ảnh sau khi nâng cấp bằng FSR. Không có tác dụng khi tính năng nâng cấp độ phân giải FSR bị tắt."
+#define SHADPS4_RCAS_ATTENUATION_LABEL_VN "Mức độ tăng độ sắc nét FSR"
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_VN "Điều chỉnh mức độ hạn chế hiệu ứng tăng độ sắc nét FSR: giá trị càng thấp thì hình ảnh càng sắc nét. Không có tác dụng khi tính năng tăng độ sắc nét FSR bị tắt."
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_VN NULL
 #define OPTION_VAL_125_VN NULL
 #define OPTION_VAL_250_VN NULL
@@ -21174,28 +29874,34 @@ struct retro_core_options_v2 options_val = {
 #define OPTION_VAL_1500_VN NULL
 #define OPTION_VAL_2000_VN NULL
 #define OPTION_VAL_3000_VN NULL
-#define SHADPS4_VBLANK_FREQUENCY_LABEL_VN NULL
-#define SHADPS4_VBLANK_FREQUENCY_INFO_0_VN NULL
+#define SHADPS4_VBLANK_FREQUENCY_LABEL_VN "Tần số VBlank"
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_VN "Tần số quét của máy chơi game được giả lập. 60 Hz là tần số thực tế. Giá trị cao hơn có thể khiến một số trò chơi chạy nhanh hơn hoặc đạt tốc độ khung hình cao hơn, nhưng cũng có thể khiến những trò chơi khác hoạt động không chính xác."
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_VN NULL
 #define OPTION_VAL_60_VN NULL
 #define OPTION_VAL_90_VN NULL
 #define OPTION_VAL_120_VN NULL
 #define OPTION_VAL_144_VN NULL
 #define OPTION_VAL_240_VN NULL
-#define SHADPS4_READBACKS_LABEL_VN NULL
-#define SHADPS4_READBACKS_INFO_0_VN NULL
-#define OPTION_VAL_RELAXED_VN NULL
-#define OPTION_VAL_PRECISE_VN NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_VN NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_VN NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_VN NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_VN NULL
-#define SHADPS4_SHADER_CACHE_LABEL_VN NULL
-#define SHADPS4_SHADER_CACHE_INFO_0_VN NULL
-#define SHADPS4_SHOW_FPS_LABEL_VN NULL
-#define SHADPS4_SHOW_FPS_INFO_0_VN NULL
-#define SHADPS4_VOLUME_LABEL_VN NULL
-#define SHADPS4_VOLUME_INFO_0_VN NULL
+#define SHADPS4_READBACKS_LABEL_VN "Đọc ngược dữ liệu từ bộ xử lý đồ họa"
+#define SHADPS4_READBACKS_INFO_0_VN "Sao chép dữ liệu hình ảnh do bộ xử lý đồ họa tạo ra trở lại bộ nhớ của trò chơi. Một số trò chơi cần tính năng này để hiển thị đồ họa chính xác, nhưng nó làm giảm tốc độ xử lý. Chế độ chính xác chậm hơn nhưng cho kết quả chính xác hơn chế độ linh hoạt."
+#define OPTION_VAL_RELAXED_VN "Thư giãn"
+#define OPTION_VAL_PRECISE_VN "Chính xác"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_VN "Truy cập bộ nhớ trực tiếp"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_VN "Cho phép các chương trình tạo hiệu ứng hình ảnh đọc trực tiếp bộ nhớ của trò chơi. Có thể khắc phục lỗi đồ họa trong một số trò chơi nhưng cũng có thể khiến những trò chơi khác bị treo."
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_VN "Đọc ngược hình ảnh dạng tuyến tính"
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_VN "Sao chép hình ảnh do bộ xử lý đồ họa tạo ra trở lại bộ nhớ của trò chơi khi trò chơi đọc những hình ảnh đó. Giúp khắc phục lỗi đồ họa trong một số trò chơi nhưng làm giảm tốc độ xử lý."
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_VN "Sao chép bộ đệm của bộ xử lý đồ họa"
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_VN "Sao chép các bộ đệm lệnh của trò chơi khi chúng được gửi đi, nhờ đó trò chơi không thể ghi đè khung hình tiếp theo lên khung hình mà trình giả lập chưa kết xuất xong. Nếu tắt tính năng này, một số trò chơi có thể bị dừng do thứ tự chuyển đổi khung hình không chính xác. Làm giảm nhẹ tốc độ xử lý."
+#define SHADPS4_EXACT_FLAGS_LABEL_VN "Cờ trạng thái bộ xử lý chính xác"
+#define SHADPS4_EXACT_FLAGS_INFO_0_VN "Trên thiết bị sử dụng bộ xử lý ARM, mã lệnh x86-64 của trình giả lập được chuyển đổi trong khi chạy. Khi bật tùy chọn này, quá trình chuyển đổi sẽ tính toán chính xác các cờ trạng thái của bộ xử lý, điều mà một số trò chơi cần đến: nếu tắt, âm nhạc trong Sonic Mania sẽ không phát ra âm thanh. Tắt tùy chọn này giúp tăng tốc độ xử lý. Thay đổi có hiệu lực khi trò chơi khởi chạy."
+#define SHADPS4_GPU_FRAMES_LABEL_VN "Đồng bộ khung hình GPU"
+#define SHADPS4_GPU_FRAMES_INFO_0_VN "Hiển thị trực tiếp các khung hình hoàn chỉnh từ bộ xử lý đồ họa thay vì sao chép từng khung hình qua bộ nhớ hệ thống, giúp giảm chi phí xử lý ở độ phân giải đầu ra cao. Yêu cầu Driver video Vulkan của giao diện chính. Nếu không thể thực hiện, hình ảnh sẽ giữ nguyên màu đen và một thông báo sẽ cho biết điều đó."
+#define SHADPS4_SHADER_CACHE_LABEL_VN "Bộ nhớ đệm bộ tạo bóng"
+#define SHADPS4_SHADER_CACHE_INFO_0_VN "Lưu các quy trình xử lý bộ tạo bóng đã biên dịch vào ổ đĩa, giúp giảm tình trạng giật, khựng trong trò chơi ở lần khởi chạy tiếp theo."
+#define SHADPS4_SHOW_FPS_LABEL_VN "Hiển thị bộ đếm tốc độ khung hình"
+#define SHADPS4_SHOW_FPS_INFO_0_VN "Hiển thị bộ đếm tốc độ khung hình của trình giả lập trực tiếp trên hình ảnh."
+#define SHADPS4_VOLUME_LABEL_VN "Âm lượng"
+#define SHADPS4_VOLUME_INFO_0_VN "Âm lượng âm thanh của trò chơi trước khi đi qua mức âm lượng riêng của giao diện chính. Khi vượt quá 100%, âm thanh sẽ được khuếch đại và có thể bị méo tiếng."
 #define OPTION_VAL_0_SHADPS4_VOLUME_VN NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_VN NULL
 #define OPTION_VAL_20_SHADPS4_VOLUME_VN NULL
@@ -21213,31 +29919,31 @@ struct retro_core_options_v2 options_val = {
 #define OPTION_VAL_300_VN NULL
 #define OPTION_VAL_400_VN NULL
 #define OPTION_VAL_500_SHADPS4_VOLUME_VN NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_VN NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_VN NULL
-#define SHADPS4_TROPHY_POSITION_LABEL_VN NULL
-#define SHADPS4_TROPHY_POSITION_INFO_0_VN NULL
-#define OPTION_VAL_LEFT_VN NULL
-#define OPTION_VAL_RIGHT_VN NULL
-#define OPTION_VAL_TOP_VN NULL
-#define OPTION_VAL_BOTTOM_VN NULL
-#define SHADPS4_TROPHY_DURATION_LABEL_VN NULL
-#define SHADPS4_TROPHY_DURATION_INFO_0_VN NULL
-#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_VN NULL
-#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_VN NULL
-#define SHADPS4_LOG_INFO_0_VN NULL
-#define SHADPS4_LOG_SEPARATE_LABEL_VN NULL
-#define SHADPS4_LOG_SEPARATE_INFO_0_VN NULL
-#define SHADPS4_LOG_SYNC_LABEL_VN NULL
-#define SHADPS4_LOG_SYNC_INFO_0_VN NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_VN "Thông báo danh hiệu"
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_VN "Hiển thị thông báo trên hình ảnh khi đạt được danh hiệu."
+#define SHADPS4_TROPHY_POSITION_LABEL_VN "Vị trí thông báo danh hiệu"
+#define SHADPS4_TROPHY_POSITION_INFO_0_VN "Vị trí bên cạnh hình ảnh nơi hiển thị thông báo danh hiệu."
+#define OPTION_VAL_LEFT_VN "Trái"
+#define OPTION_VAL_RIGHT_VN "Phải"
+#define OPTION_VAL_TOP_VN "Trên cùng"
+#define OPTION_VAL_BOTTOM_VN "Dưới cùng"
+#define SHADPS4_TROPHY_DURATION_LABEL_VN "Thời lượng thông báo danh hiệu"
+#define SHADPS4_TROPHY_DURATION_INFO_0_VN "Khoảng thời gian thông báo danh hiệu được hiển thị trên hình ảnh."
+#define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_VN "1 giây"
+#define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_VN "2 giây"
+#define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_VN "3 giây"
+#define OPTION_VAL_4_SHADPS4_TROPHY_DURATION_VN "4 giây"
+#define OPTION_VAL_5_SHADPS4_TROPHY_DURATION_VN "5 giây"
+#define OPTION_VAL_6_SHADPS4_TROPHY_DURATION_VN "6 giây"
+#define OPTION_VAL_7_SHADPS4_TROPHY_DURATION_VN "7 giây"
+#define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_VN "8 giây"
+#define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_VN "9 giây"
+#define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_VN "10 giây"
+#define SHADPS4_LOG_INFO_0_VN "Ghi nhật ký của trình giả lập vào thư mục system/shadPS4/log/. Tắt tùy chọn này có thể giúp tăng tốc độ đôi chút; cần có nhật ký để báo cáo sự cố."
+#define SHADPS4_LOG_SEPARATE_LABEL_VN "Các tập tin nhật ký riêng biệt"
+#define SHADPS4_LOG_SEPARATE_INFO_0_VN "Ghi nhật ký của từng trò chơi vào một tập tin riêng, được đặt tên theo mã định danh của trò chơi, thay vì ghi chung vào tập tin shadps4.log."
+#define SHADPS4_LOG_SYNC_LABEL_VN "Đồng bộ nhật ký"
+#define SHADPS4_LOG_SYNC_INFO_0_VN "Ghi ngay từng dòng nhật ký để không bị mất dữ liệu khi xảy ra sự cố khiến trình giả lập bị đóng đột ngột. Khi tắt tùy chọn này, nhật ký được ghi ở chế độ nền, giúp hoạt động nhanh hơn."
 
 struct retro_core_option_v2_category option_cats_vn[] = {
     {
@@ -21388,6 +30094,20 @@ struct retro_core_option_v2_definition option_defs_vn[] = {
         "disabled"
     },
     {
+        "shadps4_pkg_content",
+        SHADPS4_PKG_CONTENT_LABEL_VN,
+        NULL,
+        SHADPS4_PKG_CONTENT_INFO_0_VN,
+        NULL,
+        "system",
+        {
+            { "run",     OPTION_VAL_RUN_VN },
+            { "install", OPTION_VAL_INSTALL_VN },
+            { NULL, NULL },
+        },
+        "run"
+    },
+    {
         "shadps4_controllers",
         SHADPS4_CONTROLLERS_LABEL_VN,
         NULL,
@@ -21418,20 +30138,26 @@ struct retro_core_option_v2_definition option_defs_vn[] = {
         "disabled"
     },
     {
-        "shadps4_resolution",
-        SHADPS4_RESOLUTION_LABEL_VN,
+        "shadps4_game_resolution",
+        SHADPS4_GAME_RESOLUTION_LABEL_VN,
         NULL,
-        SHADPS4_RESOLUTION_INFO_0_VN,
+        SHADPS4_GAME_RESOLUTION_INFO_0_VN,
         NULL,
         "video",
         {
+            { "default",   OPTION_VAL_DEFAULT_VN },
+            { "320x180",   OPTION_VAL_320X180_VN },
+            { "480x270",   OPTION_VAL_480X270_VN },
+            { "640x360",   OPTION_VAL_640X360_VN },
+            { "800x450",   OPTION_VAL_800X450_VN },
+            { "960x540",   OPTION_VAL_960X540_VN },
             { "1280x720",  OPTION_VAL_1280X720_VN },
             { "1920x1080", OPTION_VAL_1920X1080_VN },
             { "2560x1440", OPTION_VAL_2560X1440_VN },
             { "3840x2160", OPTION_VAL_3840X2160_VN },
             { NULL, NULL },
         },
-        "1280x720"
+        "default"
     },
     {
         "shadps4_fsr",
@@ -21535,6 +30261,59 @@ struct retro_core_option_v2_definition option_defs_vn[] = {
         SHADPS4_READBACK_LINEAR_IMAGES_LABEL_VN,
         NULL,
         SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_VN,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "disabled"
+    },
+    {
+        // On by default, unlike the standalone's setting. The core's picture reaches the
+        // frontend a frame or two after the game flipped it, so a game's command buffer
+        // regularly waits in the GPU thread while the game already builds its next frame in
+        // the same memory, and the flip that follows is for the wrong buffer ("Out of order
+        // flip IRQ", Sonic Mania on entering Mania Mode).
+        "shadps4_copy_gpu_buffers",
+        SHADPS4_COPY_GPU_BUFFERS_LABEL_VN,
+        NULL,
+        SHADPS4_COPY_GPU_BUFFERS_INFO_0_VN,
+        NULL,
+        "video",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#if defined(__aarch64__) && !defined(SHADPS4_ENABLE_FEX_GUEST_CPU)
+    {
+        // On by default: without it Sonic Mania's music, which the game decodes itself, was
+        // silent while its sound effects played. Only the ARM build translates the emulator.
+        "shadps4_exact_flags",
+        SHADPS4_EXACT_FLAGS_LABEL_VN,
+        NULL,
+        SHADPS4_EXACT_FLAGS_INFO_0_VN,
+        NULL,
+        "system",
+        {
+            { "disabled", NULL },
+            { "enabled", NULL },
+            { NULL, NULL },
+        },
+        "enabled"
+    },
+#endif
+    {
+        // Off by default: when it cannot be done there is no picture at all, as a frontend
+        // that was asked for a Vulkan context takes no other kind of frame.
+        "shadps4_gpu_frames",
+        SHADPS4_GPU_FRAMES_LABEL_VN,
+        NULL,
+        SHADPS4_GPU_FRAMES_INFO_0_VN,
         NULL,
         "video",
         {
