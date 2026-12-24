@@ -7129,45 +7129,45 @@ struct retro_core_options_v2 options_da = {
 #define CATEGORY_TROPHIES_INFO_0_DE NULL
 #define CATEGORY_LOGGING_LABEL_DE "Protokollierung"
 #define CATEGORY_LOGGING_INFO_0_DE NULL
-#define SHADPS4_NEO_MODE_LABEL_DE NULL
+#define SHADPS4_NEO_MODE_LABEL_DE "PS4-Pro-Modus"
 #define SHADPS4_NEO_MODE_INFO_0_DE NULL
-#define SHADPS4_CONSOLE_LANGUAGE_LABEL_DE NULL
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_DE "Konsolensprache"
 #define SHADPS4_CONSOLE_LANGUAGE_INFO_0_DE NULL
 #define OPTION_VAL_1_DE "Englisch (Vereinigte Staaten)"
 #define OPTION_VAL_18_DE "Englisch (Vereinigtes Königreich)"
-#define OPTION_VAL_21_DE NULL
-#define OPTION_VAL_23_DE NULL
+#define OPTION_VAL_21_DE "Arabisch"
+#define OPTION_VAL_23_DE "Tschechisch"
 #define OPTION_VAL_14_DE "Dänisch"
 #define OPTION_VAL_6_DE "Niederländisch"
 #define OPTION_VAL_12_DE "Finnisch"
-#define OPTION_VAL_22_DE NULL
-#define OPTION_VAL_2_DE NULL
+#define OPTION_VAL_22_DE "Französisch (Kanada)"
+#define OPTION_VAL_2_DE "Französisch (Frankreich)"
 #define OPTION_VAL_4_DE "Deutsch"
-#define OPTION_VAL_25_DE NULL
-#define OPTION_VAL_24_DE NULL
-#define OPTION_VAL_29_DE NULL
+#define OPTION_VAL_25_DE "Griechisch"
+#define OPTION_VAL_24_DE "Ungarisch"
+#define OPTION_VAL_29_DE "Indonesisch"
 #define OPTION_VAL_5_DE "Italienisch"
 #define OPTION_VAL_0_DE "Japanisch"
 #define OPTION_VAL_9_DE "Koreanisch"
-#define OPTION_VAL_15_DE NULL
+#define OPTION_VAL_15_DE "Norwegisch (Bokmål)"
 #define OPTION_VAL_16_DE "Polnisch"
 #define OPTION_VAL_17_DE "Portugiesisch (Brasilien)"
 #define OPTION_VAL_7_DE "Portugiesisch (Portugal)"
-#define OPTION_VAL_26_DE NULL
+#define OPTION_VAL_26_DE "Rumänisch"
 #define OPTION_VAL_8_DE "Russisch"
 #define OPTION_VAL_11_DE "Vereinfachtes Chinesisch"
-#define OPTION_VAL_20_DE NULL
-#define OPTION_VAL_3_DE NULL
+#define OPTION_VAL_20_DE "Spanisch (Lateinamerika)"
+#define OPTION_VAL_3_DE "Spanisch (Spanien)"
 #define OPTION_VAL_13_DE "Schwedisch"
-#define OPTION_VAL_27_DE NULL
+#define OPTION_VAL_27_DE "Thailändisch"
 #define OPTION_VAL_10_DE "Traditionelles Chinesisch"
 #define OPTION_VAL_19_DE "Türkisch"
-#define OPTION_VAL_30_DE NULL
-#define OPTION_VAL_28_DE NULL
-#define SHADPS4_DEV_KIT_LABEL_DE NULL
-#define SHADPS4_DEV_KIT_INFO_0_DE NULL
-#define SHADPS4_EXTRA_MEMORY_LABEL_DE NULL
-#define SHADPS4_EXTRA_MEMORY_INFO_0_DE NULL
+#define OPTION_VAL_30_DE "Ukrainisch"
+#define OPTION_VAL_28_DE "Vietnamesisch"
+#define SHADPS4_DEV_KIT_LABEL_DE "Devkit-Konsolen-Modus"
+#define SHADPS4_DEV_KIT_INFO_0_DE "Führt das Spiel wie auf einem Entwicklungskit aus, das über mehr Speicher als eine handelsübliche Konsole verfügt. Einige Spiele und die meisten Homebrew-Debugging-Tools benötigen diesen Modus."
+#define SHADPS4_EXTRA_MEMORY_LABEL_DE "Zusätzlicher Speicher"
+#define SHADPS4_EXTRA_MEMORY_INFO_0_DE "Weist dem Spiel mehr Speicher zu, als der Konsole zur Verfügung steht. Hilft bei Spielen, denen unter der Emulation der Speicher ausgeht. Andernfalls auf „Keine“ belassen."
 #define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_DE "Nein"
 #define OPTION_VAL_512_DE NULL
 #define OPTION_VAL_1024_DE NULL
@@ -7177,47 +7177,47 @@ struct retro_core_options_v2 options_da = {
 #define OPTION_VAL_6144_DE NULL
 #define OPTION_VAL_8192_DE NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_DE "Bestätigungstaste"
-#define SHADPS4_CONFIRM_BUTTON_INFO_0_DE NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_DE "Legt fest, welche Taste in Systemdialogen als Bestätigungstaste verwendet wird. Kreuz entspricht der westlichen Tastenbelegung, Kreis der japanischen."
 #define OPTION_VAL_CROSS_DE "Kreuz"
 #define OPTION_VAL_CIRCLE_DE "Kreis"
-#define SHADPS4_NETWORK_LABEL_DE NULL
+#define SHADPS4_NETWORK_LABEL_DE "Mit Netzwerk verbunden"
 #define SHADPS4_NETWORK_INFO_0_DE NULL
-#define SHADPS4_PKG_CONTENT_LABEL_DE NULL
+#define SHADPS4_PKG_CONTENT_LABEL_DE "PKG-Inhalt"
 #define SHADPS4_PKG_CONTENT_INFO_0_DE NULL
-#define OPTION_VAL_RUN_DE NULL
-#define OPTION_VAL_INSTALL_DE NULL
+#define OPTION_VAL_RUN_DE "Von PKG ausführen"
+#define OPTION_VAL_INSTALL_DE "Installieren"
 #define SHADPS4_CONTROLLERS_LABEL_DE "Controller"
 #define SHADPS4_CONTROLLERS_INFO_0_DE NULL
-#define SHADPS4_SHOW_SPLASH_LABEL_DE NULL
+#define SHADPS4_SHOW_SPLASH_LABEL_DE "Startbildschirm anzeigen"
 #define SHADPS4_SHOW_SPLASH_INFO_0_DE NULL
 #define SHADPS4_GAME_RESOLUTION_LABEL_DE "Auflösung"
 #define SHADPS4_GAME_RESOLUTION_INFO_0_DE NULL
-#define OPTION_VAL_DEFAULT_DE NULL
-#define OPTION_VAL_320X180_DE NULL
-#define OPTION_VAL_480X270_DE NULL
-#define OPTION_VAL_640X360_DE NULL
-#define OPTION_VAL_800X450_DE NULL
-#define OPTION_VAL_960X540_DE NULL
-#define OPTION_VAL_1280X720_DE NULL
-#define OPTION_VAL_1920X1080_DE NULL
-#define OPTION_VAL_2560X1440_DE NULL
-#define OPTION_VAL_3840X2160_DE NULL
-#define SHADPS4_FSR_LABEL_DE NULL
+#define OPTION_VAL_DEFAULT_DE "Standard (Spielauflösung)"
+#define OPTION_VAL_320X180_DE "320 × 180"
+#define OPTION_VAL_480X270_DE "480 × 270"
+#define OPTION_VAL_640X360_DE "640 × 360"
+#define OPTION_VAL_800X450_DE "800 × 450"
+#define OPTION_VAL_960X540_DE "960 × 540"
+#define OPTION_VAL_1280X720_DE "1280 × 720 (720p)"
+#define OPTION_VAL_1920X1080_DE "1920 × 1080 (1080p)"
+#define OPTION_VAL_2560X1440_DE "2560 × 1440 (1440p)"
+#define OPTION_VAL_3840X2160_DE "3840 × 2160 (4K)"
+#define SHADPS4_FSR_LABEL_DE "FSR-Upscaling"
 #define SHADPS4_FSR_INFO_0_DE NULL
 #define SHADPS4_RCAS_LABEL_DE NULL
 #define SHADPS4_RCAS_INFO_0_DE NULL
 #define SHADPS4_RCAS_ATTENUATION_LABEL_DE NULL
 #define SHADPS4_RCAS_ATTENUATION_INFO_0_DE NULL
-#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_DE NULL
+#define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_DE "0,000"
 #define OPTION_VAL_125_DE "0,125"
 #define OPTION_VAL_250_DE "0,250"
 #define OPTION_VAL_375_DE "0,375"
 #define OPTION_VAL_500_DE "0,500"
 #define OPTION_VAL_750_DE "0,750"
 #define OPTION_VAL_1000_DE "1,000"
-#define OPTION_VAL_1500_DE NULL
-#define OPTION_VAL_2000_DE NULL
-#define OPTION_VAL_3000_DE NULL
+#define OPTION_VAL_1500_DE "1,500"
+#define OPTION_VAL_2000_DE "2,000"
+#define OPTION_VAL_3000_DE "3,000"
 #define SHADPS4_VBLANK_FREQUENCY_LABEL_DE "VBlank-Frequenz"
 #define SHADPS4_VBLANK_FREQUENCY_INFO_0_DE NULL
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_DE NULL
@@ -7229,8 +7229,8 @@ struct retro_core_options_v2 options_da = {
 #define SHADPS4_READBACKS_LABEL_DE NULL
 #define SHADPS4_READBACKS_INFO_0_DE NULL
 #define OPTION_VAL_RELAXED_DE "Tolerant"
-#define OPTION_VAL_PRECISE_DE NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_DE NULL
+#define OPTION_VAL_PRECISE_DE "Präzise"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_DE "Direkter Speicherzugriff (DMA)"
 #define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_DE NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_DE NULL
 #define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_DE NULL
@@ -7284,10 +7284,10 @@ struct retro_core_options_v2 options_da = {
 #define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_DE NULL
 #define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_DE NULL
 #define SHADPS4_LOG_INFO_0_DE NULL
-#define SHADPS4_LOG_SEPARATE_LABEL_DE NULL
-#define SHADPS4_LOG_SEPARATE_INFO_0_DE NULL
-#define SHADPS4_LOG_SYNC_LABEL_DE NULL
-#define SHADPS4_LOG_SYNC_INFO_0_DE NULL
+#define SHADPS4_LOG_SEPARATE_LABEL_DE "Separate Protokolldateien"
+#define SHADPS4_LOG_SEPARATE_INFO_0_DE "Schreibt das Protokoll jedes Spiels in eine eigene Datei, die nach der Spiel-ID benannt ist, anstatt alle Einträge in shadps4.log zu speichern."
+#define SHADPS4_LOG_SYNC_LABEL_DE "Synchrone Protokollierung"
+#define SHADPS4_LOG_SYNC_INFO_0_DE "Schreibt jede Protokollzeile sofort, damit bei einem Absturz keine Einträge verloren gehen. Bei deaktivierter Option erfolgt die Protokollierung im Hintergrund, was schneller ist."
 
 struct retro_core_option_v2_category option_cats_de[] = {
     {
