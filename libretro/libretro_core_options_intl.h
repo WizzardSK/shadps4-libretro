@@ -2872,54 +2872,54 @@ struct retro_core_options_v2 options_bg = {
 /* RETRO_LANGUAGE_CA */
 
 #define CATEGORY_SYSTEM_LABEL_CA "Sistema"
-#define CATEGORY_SYSTEM_INFO_0_CA NULL
+#define CATEGORY_SYSTEM_INFO_0_CA "Configuració de la consola emulada."
 #define CATEGORY_VIDEO_LABEL_CA "Vídeo"
-#define CATEGORY_VIDEO_INFO_0_CA NULL
+#define CATEGORY_VIDEO_INFO_0_CA "Configuració de la imatge: la seva mida, l'escalat i la temporització dels fotogrames."
 #define CATEGORY_AUDIO_LABEL_CA "Àudio"
-#define CATEGORY_AUDIO_INFO_0_CA NULL
+#define CATEGORY_AUDIO_INFO_0_CA "Configuració del so."
 #define CATEGORY_TROPHIES_LABEL_CA "Trofeus"
-#define CATEGORY_TROPHIES_INFO_0_CA NULL
+#define CATEGORY_TROPHIES_INFO_0_CA "Configuració de les notificacions dels trofeus."
 #define CATEGORY_LOGGING_LABEL_CA "Registres"
-#define CATEGORY_LOGGING_INFO_0_CA NULL
-#define SHADPS4_NEO_MODE_LABEL_CA NULL
-#define SHADPS4_NEO_MODE_INFO_0_CA NULL
-#define SHADPS4_CONSOLE_LANGUAGE_LABEL_CA NULL
-#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_CA NULL
+#define CATEGORY_LOGGING_INFO_0_CA "Configuració del registre de l'emulador."
+#define SHADPS4_NEO_MODE_LABEL_CA "Mode PS4 Pro"
+#define SHADPS4_NEO_MODE_INFO_0_CA "Executa el joc tal com ho faria en una PS4 Pro. Els jocs amb compatibilitat per a Pro es poden renderitzar a una resolució o una taxa de fotogrames més elevades; alguns jocs són menys estables en aquest mode."
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_CA "Idioma de la consola"
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_CA "L'idioma del sistema que la consola comunica al joc. Els jocs que disposen d'aquest idioma l'utilitzen per als textos i les veus."
 #define OPTION_VAL_1_CA "Anglès (Estats Units)"
 #define OPTION_VAL_18_CA "Anglès (Regne Unit)"
-#define OPTION_VAL_21_CA NULL
-#define OPTION_VAL_23_CA NULL
+#define OPTION_VAL_21_CA "Àrab"
+#define OPTION_VAL_23_CA "Txec"
 #define OPTION_VAL_14_CA "Danès"
 #define OPTION_VAL_6_CA "Neerlandès"
 #define OPTION_VAL_12_CA "Finès"
-#define OPTION_VAL_22_CA NULL
-#define OPTION_VAL_2_CA NULL
+#define OPTION_VAL_22_CA "Francès (Canadà)"
+#define OPTION_VAL_2_CA "Francès (França)"
 #define OPTION_VAL_4_CA "Alemany"
-#define OPTION_VAL_25_CA NULL
-#define OPTION_VAL_24_CA NULL
-#define OPTION_VAL_29_CA NULL
+#define OPTION_VAL_25_CA "Grec"
+#define OPTION_VAL_24_CA "Hongarès"
+#define OPTION_VAL_29_CA "Indonesi"
 #define OPTION_VAL_5_CA "Italià"
 #define OPTION_VAL_0_CA "Japonès"
 #define OPTION_VAL_9_CA "Coreà"
-#define OPTION_VAL_15_CA NULL
+#define OPTION_VAL_15_CA "Noruec (Bokmål)"
 #define OPTION_VAL_16_CA "Polonès"
 #define OPTION_VAL_17_CA "Portuguès (Brasil)"
 #define OPTION_VAL_7_CA "Portuguès (Portugal)"
-#define OPTION_VAL_26_CA NULL
+#define OPTION_VAL_26_CA "Romanès"
 #define OPTION_VAL_8_CA "Rus"
 #define OPTION_VAL_11_CA "Xinès simplificat"
-#define OPTION_VAL_20_CA NULL
-#define OPTION_VAL_3_CA NULL
+#define OPTION_VAL_20_CA "Espanyol (Amèrica llatina)"
+#define OPTION_VAL_3_CA "Espanyol (Espanya)"
 #define OPTION_VAL_13_CA "Suec"
-#define OPTION_VAL_27_CA NULL
+#define OPTION_VAL_27_CA "Tailandès"
 #define OPTION_VAL_10_CA "Xinès tradicional"
 #define OPTION_VAL_19_CA "Turc"
-#define OPTION_VAL_30_CA NULL
-#define OPTION_VAL_28_CA NULL
-#define SHADPS4_DEV_KIT_LABEL_CA NULL
-#define SHADPS4_DEV_KIT_INFO_0_CA NULL
-#define SHADPS4_EXTRA_MEMORY_LABEL_CA NULL
-#define SHADPS4_EXTRA_MEMORY_INFO_0_CA NULL
+#define OPTION_VAL_30_CA "Ucraïnès"
+#define OPTION_VAL_28_CA "Vietnamita"
+#define SHADPS4_DEV_KIT_LABEL_CA "Mode de la consola de desenvolupador"
+#define SHADPS4_DEV_KIT_INFO_0_CA "Executa el joc tal com ho faria en un kit de desenvolupament, que disposa de més memòria que una consola comercial. Alguns jocs i la majoria d'eines de depuració de creació pròpia (*homebrew*) ho requereixen."
+#define SHADPS4_EXTRA_MEMORY_LABEL_CA "Memòria addicional"
+#define SHADPS4_EXTRA_MEMORY_INFO_0_CA "Proporciona al joc més memòria de la que té la consola. Ajuda en els jocs que es queden sense memòria durant l'emulació; en cas contrari, deixeu-ho a «cap»."
 #define OPTION_VAL_0_SHADPS4_EXTRA_MEMORY_CA "Cap"
 #define OPTION_VAL_512_CA NULL
 #define OPTION_VAL_1024_CA NULL
@@ -2929,22 +2929,22 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_6144_CA NULL
 #define OPTION_VAL_8192_CA NULL
 #define SHADPS4_CONFIRM_BUTTON_LABEL_CA "Botó de confirmació"
-#define SHADPS4_CONFIRM_BUTTON_INFO_0_CA NULL
+#define SHADPS4_CONFIRM_BUTTON_INFO_0_CA "Els diàlegs del sistema interpreten el botó corresponent com a confirmació. La Creu correspon a la disposició occidental, i el Cercle, a la japonesa."
 #define OPTION_VAL_CROSS_CA "Creu"
 #define OPTION_VAL_CIRCLE_CA "Cercle"
-#define SHADPS4_NETWORK_LABEL_CA NULL
-#define SHADPS4_NETWORK_INFO_0_CA NULL
-#define SHADPS4_PKG_CONTENT_LABEL_CA NULL
-#define SHADPS4_PKG_CONTENT_INFO_0_CA NULL
-#define OPTION_VAL_RUN_CA NULL
-#define OPTION_VAL_INSTALL_CA NULL
+#define SHADPS4_NETWORK_LABEL_CA "Connectat a la xarxa"
+#define SHADPS4_NETWORK_INFO_0_CA "Indica al joc que la consola està connectada a una xarxa. Alguns jocs ho necessiten per iniciar-se; d'altres esperen serveis en línia que no hi són."
+#define SHADPS4_PKG_CONTENT_LABEL_CA "Contingut PKG"
+#define SHADPS4_PKG_CONTENT_INFO_0_CA "Com s'executa un joc carregat com a PKG. L'execució des d'un PKG llegeix els fitxers directament del fitxer PKG i no requereix espai al disc. La instal·lació, en canvi, extreu el joc, les seves actualitzacions i el contingut addicional a la carpeta del sistema —això es fa la primera vegada— i l'executa des d'allà; aquest mètode permet una lectura més ràpida en unitats o equips lents, però ocupa l'espai que requereix el joc sencer."
+#define OPTION_VAL_RUN_CA "Executa des de PKG"
+#define OPTION_VAL_INSTALL_CA "Instal·la"
 #define SHADPS4_CONTROLLERS_LABEL_CA "Controladors"
-#define SHADPS4_CONTROLLERS_INFO_0_CA NULL
-#define SHADPS4_SHOW_SPLASH_LABEL_CA NULL
-#define SHADPS4_SHOW_SPLASH_INFO_0_CA NULL
+#define SHADPS4_CONTROLLERS_INFO_0_CA "Quants comandaments hi ha connectats a la consola, als ports de l'1 al 4 de la interfície? Cadascun inicia la sessió de l'usuari corresponent a aquell número de jugador —tal com passa en connectar un comandament—; alguns jocs modifiquen la seva manera d'iniciar-se quan n'hi ha més d'un de connectat."
+#define SHADPS4_SHOW_SPLASH_LABEL_CA "Mostrar pantalla de benvinguda"
+#define SHADPS4_SHOW_SPLASH_INFO_0_CA "Mostra la imatge de presentació del joc mentre s'inicia."
 #define SHADPS4_GAME_RESOLUTION_LABEL_CA "Resolució"
-#define SHADPS4_GAME_RESOLUTION_INFO_0_CA NULL
-#define OPTION_VAL_DEFAULT_CA NULL
+#define SHADPS4_GAME_RESOLUTION_INFO_0_CA "La mida de la imatge i del renderitzat del joc. Per defecte: el joc es renderitza a la seva pròpia resolució i la imatge té aquesta mida. Per sota de la resolució nativa, el joc es renderitza a la mida escollida, la qual cosa suposa una càrrega molt menor per a una GPU lenta; tanmateix, els efectes que requereixen la mida completa poden no visualitzar-se correctament. Per sobre, el joc es renderitza a la seva resolució nativa i la imatge s'escala. Requereix reiniciar."
+#define OPTION_VAL_DEFAULT_CA "Per defecte (resolució del joc)"
 #define OPTION_VAL_320X180_CA NULL
 #define OPTION_VAL_480X270_CA NULL
 #define OPTION_VAL_640X360_CA NULL
@@ -2954,12 +2954,12 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_1920X1080_CA NULL
 #define OPTION_VAL_2560X1440_CA NULL
 #define OPTION_VAL_3840X2160_CA NULL
-#define SHADPS4_FSR_LABEL_CA NULL
-#define SHADPS4_FSR_INFO_0_CA NULL
-#define SHADPS4_RCAS_LABEL_CA NULL
-#define SHADPS4_RCAS_INFO_0_CA NULL
-#define SHADPS4_RCAS_ATTENUATION_LABEL_CA NULL
-#define SHADPS4_RCAS_ATTENUATION_INFO_0_CA NULL
+#define SHADPS4_FSR_LABEL_CA "Escalat FSR"
+#define SHADPS4_FSR_INFO_0_CA "Escala la imatge del joc a la resolució de sortida mitjançant AMD FidelityFX Super Resolution, en lloc d'utilitzar un filtratge convencional."
+#define SHADPS4_RCAS_LABEL_CA "Enfocament FSR"
+#define SHADPS4_RCAS_INFO_0_CA "Afila la imatge després de l'escalat FSR. No té cap efecte si l'escalat FSR està desactivat."
+#define SHADPS4_RCAS_ATTENUATION_LABEL_CA "Força de l'enfocament FSR"
+#define SHADPS4_RCAS_ATTENUATION_INFO_0_CA "Quant de nitidesa FSR es frena: els valors més baixos s'aguditzen més. No té cap efecte mentre l'afinació FSR està desactivada."
 #define OPTION_VAL_0_SHADPS4_RCAS_ATTENUATION_CA NULL
 #define OPTION_VAL_125_CA "0,125"
 #define OPTION_VAL_250_CA "0,250"
@@ -2971,33 +2971,33 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_2000_CA NULL
 #define OPTION_VAL_3000_CA NULL
 #define SHADPS4_VBLANK_FREQUENCY_LABEL_CA "Freqüència de VBLANK"
-#define SHADPS4_VBLANK_FREQUENCY_INFO_0_CA NULL
+#define SHADPS4_VBLANK_FREQUENCY_INFO_0_CA "La freqüència d'actualització de la consola emulada. 60 Hz és la real. Uns valors més alts fan que alguns jocs funcionin més de pressa o amb una taxa de fotogrames superior, mentre que en d'altres provoquen errors."
 #define OPTION_VAL_30_SHADPS4_VBLANK_FREQUENCY_CA NULL
 #define OPTION_VAL_60_CA NULL
 #define OPTION_VAL_90_CA NULL
 #define OPTION_VAL_120_CA NULL
 #define OPTION_VAL_144_CA NULL
 #define OPTION_VAL_240_CA NULL
-#define SHADPS4_READBACKS_LABEL_CA NULL
-#define SHADPS4_READBACKS_INFO_0_CA NULL
+#define SHADPS4_READBACKS_LABEL_CA "Lectures des de la GPU"
+#define SHADPS4_READBACKS_INFO_0_CA "Copia el que ha dibuixat la GPU a la memòria del joc. Alguns jocs ho necessiten per mostrar els gràfics correctament; això comporta una pèrdua de velocitat. L'opció «Precisa» és més lenta i més exacta que la «Relaxada»."
 #define OPTION_VAL_RELAXED_CA "Relaxat"
-#define OPTION_VAL_PRECISE_CA NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_CA NULL
-#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_CA NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CA NULL
-#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CA NULL
-#define SHADPS4_COPY_GPU_BUFFERS_LABEL_CA NULL
-#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_CA NULL
-#define SHADPS4_EXACT_FLAGS_LABEL_CA NULL
-#define SHADPS4_EXACT_FLAGS_INFO_0_CA NULL
-#define SHADPS4_GPU_FRAMES_LABEL_CA NULL
-#define SHADPS4_GPU_FRAMES_INFO_0_CA NULL
-#define SHADPS4_SHADER_CACHE_LABEL_CA NULL
-#define SHADPS4_SHADER_CACHE_INFO_0_CA NULL
-#define SHADPS4_SHOW_FPS_LABEL_CA NULL
-#define SHADPS4_SHOW_FPS_INFO_0_CA NULL
+#define OPTION_VAL_PRECISE_CA "Precís"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_LABEL_CA "Accés directe a la memòria"
+#define SHADPS4_DIRECT_MEMORY_ACCESS_INFO_0_CA "Permet que els shaders llegeixin directament la memòria del joc. Corregeix els gràfics en alguns jocs, però pot provocar el bloqueig d'altres."
+#define SHADPS4_READBACK_LINEAR_IMAGES_LABEL_CA "Lectura d'imatges lineals"
+#define SHADPS4_READBACK_LINEAR_IMAGES_INFO_0_CA "Copia les imatges que la GPU ha generat de tornada a la memòria del joc quan aquest les llegeix. Corregeix problemes gràfics en alguns jocs, però comporta una pèrdua de velocitat."
+#define SHADPS4_COPY_GPU_BUFFERS_LABEL_CA "Copia la memòria intermèdia de la GPU"
+#define SHADPS4_COPY_GPU_BUFFERS_INFO_0_CA "Copia els buffers d'ordres d'un joc en el moment en què aquest els envia, de manera que el joc no pugui sobreescriure el fotograma següent sobre un que l'emulador encara no ha dibuixat. Sense això, alguns jocs s'aturen a causa d'una inversió en l'ordre dels fotogrames. Comporta una lleugera pèrdua de velocitat."
+#define SHADPS4_EXACT_FLAGS_LABEL_CA "Indicadors exactes de la CPU"
+#define SHADPS4_EXACT_FLAGS_INFO_0_CA "A l'arquitectura ARM, el codi x86-64 de l'emulador es tradueix durant l'execució. Amb aquesta opció activada, la traducció determina amb precisió els indicadors (flags) de la CPU —una cosa necessària per a alguns jocs—; sense ella, per exemple, el *Sonic Mania* es queda sense música. Si es desactiva, el rendiment és més ràpid. Els canvis s'apliquen en iniciar el joc."
+#define SHADPS4_GPU_FRAMES_LABEL_CA "Transferència de fotogrames a la GPU"
+#define SHADPS4_GPU_FRAMES_INFO_0_CA "Mostra els fotogrames acabats directament des de la GPU, en lloc de copiar-ne cadascun a través de la memòria del sistema; això resulta més eficient a resolucions de sortida elevades. Requereix el controlador de vídeo Vulkan de la interfície. En els casos en què no és possible, la imatge roman en negre i es mostra un missatge que ho indica."
+#define SHADPS4_SHADER_CACHE_LABEL_CA "Memòria cau de shaders"
+#define SHADPS4_SHADER_CACHE_INFO_0_CA "Manté al disc les canonades de shaders compilades, de manera que el joc presenta menys salts la propera vegada que s'inicia."
+#define SHADPS4_SHOW_FPS_LABEL_CA "Mostra el comptador de fotogrames per segon"
+#define SHADPS4_SHOW_FPS_INFO_0_CA "Dibuixa a la imatge el comptador de fotogrames per segon propi de l'emulador."
 #define SHADPS4_VOLUME_LABEL_CA "Volum"
-#define SHADPS4_VOLUME_INFO_0_CA NULL
+#define SHADPS4_VOLUME_INFO_0_CA "El volum del so del joc, abans del volum propi de la interfície. Per sobre del 100 %, el so s'amplifica i pot distorsionar."
 #define OPTION_VAL_0_SHADPS4_VOLUME_CA NULL
 #define OPTION_VAL_10_SHADPS4_VOLUME_CA NULL
 #define OPTION_VAL_20_SHADPS4_VOLUME_CA NULL
@@ -3015,16 +3015,16 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_300_CA NULL
 #define OPTION_VAL_400_CA NULL
 #define OPTION_VAL_500_SHADPS4_VOLUME_CA NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_CA NULL
-#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_CA NULL
-#define SHADPS4_TROPHY_POSITION_LABEL_CA NULL
-#define SHADPS4_TROPHY_POSITION_INFO_0_CA NULL
+#define SHADPS4_TROPHY_NOTIFICATIONS_LABEL_CA "Notificacions de trofeus"
+#define SHADPS4_TROPHY_NOTIFICATIONS_INFO_0_CA "Mostra una notificació a la imatge quan s'aconsegueix un trofeu."
+#define SHADPS4_TROPHY_POSITION_LABEL_CA "Posició de les notificacions de trofeus"
+#define SHADPS4_TROPHY_POSITION_INFO_0_CA "El costat on apareixen les notificacions de trofeus amb imatge."
 #define OPTION_VAL_LEFT_CA "Esquerra"
 #define OPTION_VAL_RIGHT_CA "Dreta"
 #define OPTION_VAL_TOP_CA "A dalt"
 #define OPTION_VAL_BOTTOM_CA "Part inferior"
-#define SHADPS4_TROPHY_DURATION_LABEL_CA NULL
-#define SHADPS4_TROPHY_DURATION_INFO_0_CA NULL
+#define SHADPS4_TROPHY_DURATION_LABEL_CA "Duració de les notificacions de trofeus"
+#define SHADPS4_TROPHY_DURATION_INFO_0_CA "Quant de temps es manté visible una notificació de trofeu."
 #define OPTION_VAL_1_SHADPS4_TROPHY_DURATION_CA NULL
 #define OPTION_VAL_2_SHADPS4_TROPHY_DURATION_CA NULL
 #define OPTION_VAL_3_SHADPS4_TROPHY_DURATION_CA NULL
@@ -3035,11 +3035,11 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_8_SHADPS4_TROPHY_DURATION_CA NULL
 #define OPTION_VAL_9_SHADPS4_TROPHY_DURATION_CA NULL
 #define OPTION_VAL_10_SHADPS4_TROPHY_DURATION_CA NULL
-#define SHADPS4_LOG_INFO_0_CA NULL
-#define SHADPS4_LOG_SEPARATE_LABEL_CA NULL
-#define SHADPS4_LOG_SEPARATE_INFO_0_CA NULL
-#define SHADPS4_LOG_SYNC_LABEL_CA NULL
-#define SHADPS4_LOG_SYNC_INFO_0_CA NULL
+#define SHADPS4_LOG_INFO_0_CA "Escriu el registre de l'emulador a system/shadPS4/log/. Desactivar-ho pot proporcionar un petit guany de velocitat; cal un registre per informar d'un problema."
+#define SHADPS4_LOG_SEPARATE_LABEL_CA "Fitxers de registre independents"
+#define SHADPS4_LOG_SEPARATE_INFO_0_CA "Escriu el registre de cada joc en un fitxer propi, anomenat segons l'identificador del joc, en lloc d'utilitzar un únic fitxer shadps4.log."
+#define SHADPS4_LOG_SYNC_LABEL_CA "Sincronització del registre"
+#define SHADPS4_LOG_SYNC_INFO_0_CA "Escriu cada línia de registre a l'instant, de manera que no es perd res en cas de fallada. Si està desactivat, el registre es duu a terme en segon pla, la qual cosa és més ràpida."
 
 struct retro_core_option_v2_category option_cats_ca[] = {
     {
@@ -9952,50 +9952,50 @@ struct retro_core_options_v2 options_eo = {
 /* RETRO_LANGUAGE_ES */
 
 #define CATEGORY_SYSTEM_LABEL_ES "Sistema"
-#define CATEGORY_SYSTEM_INFO_0_ES NULL
+#define CATEGORY_SYSTEM_INFO_0_ES "Los ajustes de la consola emulada."
 #define CATEGORY_VIDEO_LABEL_ES "Vídeo"
-#define CATEGORY_VIDEO_INFO_0_ES NULL
+#define CATEGORY_VIDEO_INFO_0_ES "Los ajustes de imagen: tamaño, reescalado y frecuencia de fotogramas."
 #define CATEGORY_AUDIO_LABEL_ES NULL
-#define CATEGORY_AUDIO_INFO_0_ES NULL
+#define CATEGORY_AUDIO_INFO_0_ES "Los ajustes de sonido."
 #define CATEGORY_TROPHIES_LABEL_ES "Trofeos"
-#define CATEGORY_TROPHIES_INFO_0_ES NULL
+#define CATEGORY_TROPHIES_INFO_0_ES "Los ajustes de las notificaciones de trofeos."
 #define CATEGORY_LOGGING_LABEL_ES "Registros"
-#define CATEGORY_LOGGING_INFO_0_ES NULL
-#define SHADPS4_NEO_MODE_LABEL_ES NULL
-#define SHADPS4_NEO_MODE_INFO_0_ES NULL
-#define SHADPS4_CONSOLE_LANGUAGE_LABEL_ES NULL
-#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_ES NULL
+#define CATEGORY_LOGGING_INFO_0_ES "Los ajustes del registro del emulador."
+#define SHADPS4_NEO_MODE_LABEL_ES "Modo PS4 Pro"
+#define SHADPS4_NEO_MODE_INFO_0_ES "Ejecuta el juego como si estuviera funcionando en una PS4 Pro. Los juegos con soporte Pro podrían renderizarse a resoluciones o velocidades de fotograma superiores, algunos juegos son más inestables en el modo Pro."
+#define SHADPS4_CONSOLE_LANGUAGE_LABEL_ES "Idioma de la consola"
+#define SHADPS4_CONSOLE_LANGUAGE_INFO_0_ES "El idioma del sistema declarado por la consola al juego. Los juegos mostrarán sus textos o voces en dicho idioma si lo tienen."
 #define OPTION_VAL_1_ES "Inglés (Estados Unidos)"
 #define OPTION_VAL_18_ES "Inglés (Reino Unido)"
-#define OPTION_VAL_21_ES NULL
-#define OPTION_VAL_23_ES NULL
+#define OPTION_VAL_21_ES "Árabe"
+#define OPTION_VAL_23_ES "Checo"
 #define OPTION_VAL_14_ES "Danés"
 #define OPTION_VAL_6_ES "Holandés"
 #define OPTION_VAL_12_ES "Finlandés"
-#define OPTION_VAL_22_ES NULL
-#define OPTION_VAL_2_ES NULL
+#define OPTION_VAL_22_ES "Francés (Canadá)"
+#define OPTION_VAL_2_ES "Francés (Francia)"
 #define OPTION_VAL_4_ES "Alemán"
-#define OPTION_VAL_25_ES NULL
-#define OPTION_VAL_24_ES NULL
-#define OPTION_VAL_29_ES NULL
+#define OPTION_VAL_25_ES "Griego"
+#define OPTION_VAL_24_ES "Húngaro"
+#define OPTION_VAL_29_ES "Indonesio"
 #define OPTION_VAL_5_ES "Italiano"
 #define OPTION_VAL_0_ES "Japonés"
 #define OPTION_VAL_9_ES "Coreano"
-#define OPTION_VAL_15_ES NULL
+#define OPTION_VAL_15_ES "Noruego (Bokmaal)"
 #define OPTION_VAL_16_ES "Polaco"
 #define OPTION_VAL_17_ES "Portugués (Brasil)"
 #define OPTION_VAL_7_ES "Portugués (Portugal)"
-#define OPTION_VAL_26_ES NULL
+#define OPTION_VAL_26_ES "Rumano"
 #define OPTION_VAL_8_ES "Ruso"
 #define OPTION_VAL_11_ES "Chino simplificado"
-#define OPTION_VAL_20_ES NULL
-#define OPTION_VAL_3_ES NULL
+#define OPTION_VAL_20_ES "Español (Latinoamérica)"
+#define OPTION_VAL_3_ES "Español (España)"
 #define OPTION_VAL_13_ES "Sueco"
-#define OPTION_VAL_27_ES NULL
+#define OPTION_VAL_27_ES "Tailandés"
 #define OPTION_VAL_10_ES "Chino tradicional"
 #define OPTION_VAL_19_ES "Turco"
-#define OPTION_VAL_30_ES NULL
-#define OPTION_VAL_28_ES NULL
+#define OPTION_VAL_30_ES "Ucraniano"
+#define OPTION_VAL_28_ES "Vietnamita"
 #define SHADPS4_DEV_KIT_LABEL_ES NULL
 #define SHADPS4_DEV_KIT_INFO_0_ES NULL
 #define SHADPS4_EXTRA_MEMORY_LABEL_ES NULL
